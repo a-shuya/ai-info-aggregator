@@ -1,8 +1,148 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-11-29T10:00:33.800573",
-  "total_articles": 8214,
+  "last_updated": "2026-11-29T18:39:42.586474",
+  "total_articles": 8228,
   "articles": [
+    {
+      "title": "FastAPI に PostgreSQL と SQLAlchemy 2.0 + Alembic を導入して詰まった点",
+      "url": "https://zenn.dev/ko_tech/articles/springboot-dev-fastapi-postgres-alembic",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T14:52:18Z",
+      "description": "前回は 1 ファイルだった API をレイヤード設計へ分割し、Protocol と Depends で依存を差し替えられる構成にしました。今回は PostgreSQL への永続化に向けた前段階として、次の 3 つを導入しました。 Docker（OrbStack）による PostgreSQL 環境 SQLAlchemy 2.0 を使った非同期の接続基盤とモデル定義 Alembic による初期マイグレ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Anki のデッキ(.apkg)を Python 標準ライブラリだけで作る",
+      "url": "https://zenn.dev/chukidx_dev/articles/anki-apkg-stdlib",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T14:07:22Z",
+      "description": "この記事でできること。 CSV(表・裏の2列)から Anki に取り込める .apkg ファイルを作る pip install をせず、Python に最初から入っている sqlite3 と zipfile だけで済ませる CSV を直して作り直しても、取り込み先のカードが重複しないようにする 単語帳や資格の問題集を、Anki 用に大量に作りたい方 会社の PC や配布先の環境で、追加のライブラリ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "openpyxl で「=」始まりを文字にしても、Excel で編集すると数式に戻る",
+      "url": "https://zenn.dev/shinsei99/articles/excel-formula-guard-needs-quoteprefix",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T12:44:25Z",
+      "description": "不動産管理の会社で、退去時の原状回復の精算書・見積書・請求書・誓約書を Excel で出す社内ツールを 作っています。帳票は入居者さんやオーナーさん、業者さんに渡り、相手の PC の Excel で開かれます。 作り直した後の一斉レビューで、こう指摘されました。 会社名に =1+1 と入れると、帳票の中で数式になる いわゆる CSV／数式インジェクションです。直すときに一度引っかかったので、その記...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "国税庁法人番号・gBizINFO・EDINET公式APIで作る日本企業調査MCP＆n8n自動分析ガイド",
+      "url": "https://zenn.dev/inemuri/books/japan-opendata-mcp-n8n-guide",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T12:07:08Z",
+      "description": "無断スクレイピングを一切使わず、日本政府の公式オープンデータAPI（国税庁法人番号・経産省gBizINFO・金融庁EDINET v2）をPython標準ライブラリのみで横断統合し、MCPサーバーとn8nワークフローとして安全に自動運用する実践レシピ集。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python標準ライブラリだけで作る、壊れない日本業務CSV集計パイプラインの設計",
+      "url": "https://zenn.dev/inemuri/articles/python-safe-csv-pipeline-guide",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T12:07:05Z",
+      "description": "日本の実務で扱う業務CSV（EC受注データ、基幹システム出力、Excel保存ファイルなど）は、単純な csv.reader や float() で書くと本番投入から数日で必ず壊れます。 この記事では、外部ライブラリを一切使わず Python標準ライブラリだけ で「文字コード混在・金額記号・重複行・異常行」を安全に処理し、集計レポートと異常リストを分離出力する実戦パターンを、テスト検証済みのコードと...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ワーシャル–フロイド法の仕組み｜4駅の最短時間表を一歩ずつ図解",
+      "url": "https://zenn.dev/student_blog/articles/floyd-warshall-all-pairs-python",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T12:02:49Z",
+      "description": "4つの駅のどの組み合わせでも、最短で何分かかるかを調べたいとします。直通の路線があるからといって、それが一番早いとは限りません。途中で乗り換えた方が早い場合もあります。 ワーシャル–フロイド法（Floyd–Warshall法）は、途中で経由してよい駅を1つずつ増やすことで、すべての駅間の最短時間をまとめて求める方法です。 今回の例では、最初は直通路線のなかったA駅からD駅へ、最短9分で移動できると...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Surfaceだから、雲には上げない ― 公認会計士が作った鑑定評価書の下書き機を、手元のAIに引っ越させる構想",
+      "url": "https://zenn.dev/koichikamachi/articles/a14b1d5c1bc07e",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T10:34:23Z",
+      "description": "不動産鑑定評価書の下書きを作るシステム Draftsman を作っています。鑑定評価書は外に出せない書類で、しかも所在や価格そのものが中身なので、「匿名化してクラウドのAIに渡す」手が使えません。 そこで、AIには数も判断も任せず、確定した事実を文にする役だけを与えました。そのうえで、仕事を「案件のデータに触れるかどうか」で振り分けています。 いまはクラウドのAIを、項目ごとの許可と紛れ込みの点検...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI にデータを丸ごと読ませてない？",
+      "url": "https://zenn.dev/motimotinotch/articles/afa2b7300c7680",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T10:32:36Z",
+      "description": "手元にリポジトリが24個ある（この記事の数字は、断りが無ければ 2026-11-27 時点のもの）。共通の道具を入れ替えるとき（たとえば Cloudflare の CLI を新しいものに替えるとき）に、どのプロジェクトが影響を受けるかを毎回記憶から組み立てていた。それをやめたくて、全部のリポジトリを走査して、何を使っているかをタグにして1つのファイルに書き出す小さなスクリプトを作った。 週に1回、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Wise・PayPal・海外銀行のPDF明細を弥生会計・freee・Excel用CSVへ1円検算で一発変換する設計（登録不要・RAM処理）",
+      "url": "https://zenn.dev/stmtverify/articles/92994348bc03b5",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T10:23:58Z",
+      "description": "越境ECや海外クライアントからの外貨受取（Wise / PayPal / Revolut / Payoneer / 米国銀行・日本のメガバンクPDF）を確定申告や月次経理で処理するとき、手作業や汎用PDF変換ツールが破綻する原因は大きく 3 つあります。 PayPal の「総額（Gross）・手数料（Fee）・純額（Net）」が 1 行に潰れて仕訳が合わない PDF の複数行摘要がズレて 1〜2 ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code のフックやスクリプトが動いているのに効かない。止まっていなかった8件と、届いたかを見る点検の型",
+      "url": "https://zenn.dev/maura/articles/ccfd2b6cbc1c83",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T10:18:30Z",
+      "description": "Git の同期をするスクリプトが、中で点検を呼んでいました。その点検は、切れた参照を9件見つけていました。終了コードも、異常を示す1でした。それでも、画面に出たのは関係のない1行だけです。行の頭には [OK] が付いていました。 Claude Code にフックや、決まった時刻に動く予定タスクを足していくと、こういう場面に出会います。エラーは出ていません。スクリプトは毎回動いています。それでも、結...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Spring Boot 開発者が FastAPI をレイヤード設計に分割して DI と例外ハンドリングを整理した話",
+      "url": "https://zenn.dev/ko_tech/articles/springboot-dev-fastapi-layered-di",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T09:22:36Z",
+      "description": "前回の記事では、1 ファイルに実装したドキュメント管理 API に対して pytest と TestClient で 27 ケースの自動テストを書きました。今回はそのテストで動作を確かめながら、これまで 1 ファイルにまとめていた src/practice/main.py をレイヤード設計へ分割しました。 あわせて、初期実装から持ち越していた関数名と OpenAPI の operationId の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "連作の画像生成で服や場所がコマごとに変わるのを、場面の状態から語を組み立てて防ぐ",
+      "url": "https://zenn.dev/maruhana/articles/stateful-panel-prompts",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T08:32:28Z",
+      "description": "ひとことで言うと：絵を 1 枚ずつ描かせて続き物を作ると、同じ場面なのに服の色や場所が絵ごとに変わってしまった。指示の文を絵ごとに手で書くのをやめ、場面ごとに決めた服と場所を、全部の絵の指示へ自動で書き込むようにした。比べてみると、自動で書き込んだ場合は 2 通りの試しのどちらでも服が揃い、手で書いた場合は、書き忘れた絵や言い換えた言葉のある絵で服が変わった。 先に、この記事の要約 1 コマずつ別...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "動画の題材が「幻想的の礼拝堂」になった。AI の検収が見つけた崩れた日本語を、機械の検査に移して自動で直すことにした",
+      "url": "https://zenn.dev/claire_ai/articles/keiyou-iriguchi",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T08:07:06Z",
+      "description": "作業用 BGM の動画を、スクリプトで作って出している。曲名から題材を組み、その題材から題名・説明文・タグを作る流れで、公開の前には AI の検収担当が文言を読んでいる。 🔑 具体的な中身（全体の作り・数字・直し方）は、こちらの記事に書いています この記事では概要だけを書いています👇 2026-09-13、題材が「幻想的の礼拝堂」になった。正しくは「幻想的な礼拝堂」。その10日前には「壮大の草原」...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python os.path 備忘録",
+      "url": "https://zenn.dev/konfi/articles/20261129_python_os_path_memo",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T07:35:28Z",
+      "description": "新しく書くなら pathlib を使えばよいが、古いコードでは今も os.path がよく使われている。読むとき・直すとき用のメモ。 os.path はパスを 文字列 のまま扱う。戻り値も文字列。 __file__ は相対パスのこともあるので、abspath() で絶対パスにしてから dirname() を取る。 シンボリックリンク経由で実行されても実体の場所を使いたいなら realpath() ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Kindle に入れる画像は先に自分で JPEG にすると変換後も同じバイトで残る——16 本の直し方と損得",
       "url": "https://zenn.dev/sora_proj/articles/d06798f33cd25f",
