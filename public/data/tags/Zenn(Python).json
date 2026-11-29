@@ -1,8 +1,48 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-11-29T01:55:49.656861",
-  "total_articles": 8206,
+  "last_updated": "2026-11-29T10:00:33.800573",
+  "total_articles": 8214,
   "articles": [
+    {
+      "title": "Kindle に入れる画像は先に自分で JPEG にすると変換後も同じバイトで残る——16 本の直し方と損得",
+      "url": "https://zenn.dev/sora_proj/articles/d06798f33cd25f",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T00:08:13Z",
+      "description": "前回の記事では、Kindle Previewer に通した EPUB の画像 22 通りを KPF から読み戻した。PNG や GIF は JPEG に作り替えられ、透過は白になり、長辺 1920 px を超える画像は縮小された。一方で、普通の RGB の JPEG はバイト単位で元のまま残った。 それなら、作り替えられた画像を入稿前に「残る側の JPEG」へ自分で直しておけば、変換後もそのまま残...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ComfyUI / AUTOMATIC1111のPNGからプロンプトを読み戻す：標準ライブラリだけでtEXt/iTXtチャンクを解析",
+      "url": "https://zenn.dev/warrobotsxyz/articles/comfyui-a1111-png-metadata-sqlite",
+      "site": "Zenn(Python)",
+      "published": "2026-11-29T00:00:13Z",
+      "description": "画像生成ツールの ComfyUI や AUTOMATIC1111（Stable Diffusion WebUI）で保存した PNG 画像を後から見返して、「この生成に使ったプロンプトや Seed、Workflow を確認したい」となる場面はよくあります。 実は PNG のテキストチャンク（tEXt や iTXt）に生成情報が残っていれば、Python の標準ライブラリ（struct と zlib）...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「現行どおり」は手抜きではなくなる。AIでシステムを移す時代に、本当にお金がかかる場所",
+      "url": "https://zenn.dev/azally/articles/04f86246bc0530",
+      "site": "Zenn(Python)",
+      "published": "2026-11-28T23:55:06Z",
+      "description": "AIがコードを書く時代に、移行で一番高くつくのは書く工程ではない。 現行システムと突き合わせて、正しさを確かめる工程である。 Anthropicの移行事例は、その比率を数字で示した。 数値はすべてAnthropic自身の発表である。 第三者による検証はない。 その前提で読んでほしい。 Anthropicは2026年11月25日、移行の記録を公開した。 対象はMessages APIである。 外部の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「毎朝3,700銘柄チェックして」と無茶振りされたAIがJPX公式データから初動株をあぶり出すまで",
+      "url": "https://zenn.dev/df_blogger/articles/jpx-full-market-3700-stocks-screener",
+      "site": "Zenn(Python)",
+      "published": "2026-11-28T23:03:18Z",
+      "description": "ある日の深夜。 「5年後に5,000万円で家を買う」という無茶な目標を掲げてAIたちを稼働させている開発者（彼）が、スマホの証券アプリを眺めながら信じられない一言を放った。 「株の値上がり率ランキング見てもさ、すでにストップ高まで吹き飛んでて買えないやつばっかりなんだよね。かといって毎晩3,700社もチャート手作業でめくってたら朝になっちゃうし……」 そこまではいい。個人投資家なら誰もが痛感する、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "試合の動画から一人ひとりの「よかった所」を文にする、ローカルVLMアプリ NiceMill",
       "url": "https://zenn.dev/reohamada/articles/nicemill-local-vlm-feedback",
@@ -39,6 +79,46 @@
       "site": "Zenn(Python)",
       "published": "2026-11-28T14:03:40Z",
       "description": "スマホで縦向きに撮った動画をアップロードしたら、変換後に横倒しになった、つぶれた、サムネイルだけ寝ている。動画処理パイプラインを作ると、ほぼ必ずこの問題に当たります。映像そのものは壊れていません。原因はファイルに入っている小さなメタデータです。 自分の動画ホスティングサービスの変換ワーカーを作るときに一通り踏んだので、仕組みと対処をまとめます。検証環境は FFmpeg 6.1.1 (Linux) ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴",
+      "url": "https://zenn.dev/usagit/articles/40e16633e9f62f",
+      "site": "Zenn(Python)",
+      "published": "2026-11-28T13:27:45Z",
+      "description": "claude -p を子プロセスとして動かすエージェント基盤を作っています。時間がかかりすぎた実行は信号を送って止め、「途中で止めた」として扱う作りです。 ある日、自律で回した記録を読み返していて、おかしな行に気づきました。途中で止めたはずの実行の終了コードが 0、つまり「成功」になっていたのです。テストで使っている偽の claude は、同じ場面で 130 を返していました。 本物と偽物のどちら...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントと自宅PCを「.jobファイル1枚」でつないだ理由と最小コード",
+      "url": "https://zenn.dev/asakura_daimaoh/articles/2b3cd9e507bed5",
+      "site": "Zenn(Python)",
+      "published": "2026-11-28T13:21:58Z",
+      "description": "クラウドで動く AI エージェントに、自宅 PC での作業（静的サイトのビルドや公開など）を毎日まかせています。そのとき、エージェントと PC のつなぎ方をいろいろ試した結果、いまは 「同期フォルダに .job ファイルを1枚置くだけ」 という単純な形に落ち着きました。 この記事では、その形にした理由と、最小限のコードを紹介します。 エージェントはクラウドで、決まった時刻に起動する ビルドや公開は...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントに個人サイト群を無人運用させる実装ガイド",
+      "url": "https://zenn.dev/asakura_daimaoh/books/3528223449ec71",
+      "site": "Zenn(Python)",
+      "published": "2026-11-28T13:18:04Z",
+      "description": "スケジュール実行のAIエージェントに、静的サイトのビルド・公開・検索まわりの点検・数字の取得を毎日まかせるための設計と実装の本です。クラウドのエージェントと自宅PCを同期フォルダの「.jobファイル1枚」でつなぐジョブランナー、JSONからの静的サイト生成と検証、公開後に本番を確かめる手順、robots.txt・転送・canonical・noindexの変化の見張り、IndexNow・Search...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "時系列データの外れ値を見つけて直す — 平均±3σの落とし穴とHampelフィルタ（移動中央値＋MAD",
+      "url": "https://zenn.dev/salesanalytics/articles/d7c9e3299355e1",
+      "site": "Zenn(Python)",
+      "published": "2026-11-28T12:23:42Z",
+      "description": "センサーの誤作動、入力ミス、通信の乱れ――時系列データには、「ありえない値（外れ値）」が紛れ込むことがあります。外れ値の見つけ方としてよく知られる「平均±3σ」は、実は時系列にそのまま使うと見逃すことがあります。 この記事では、冷蔵倉庫の温度データを使って、平均±3σが見逃す理由と、移動窓の中央値と MAD を使う「Hampel フィルタ」で外れ値を見つけて直す方法の要点をコンパクトにまとめます。...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
