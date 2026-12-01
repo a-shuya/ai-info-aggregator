@@ -1,14 +1,24 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-11-30T22:35:53.532342",
-  "total_articles": 7821,
+  "last_updated": "2026-12-01T11:12:00.601975",
+  "total_articles": 7820,
   "articles": [
     {
-      "title": "AI に安心して任せられる言語を目指して Almide を作った",
-      "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day01",
+      "title": "ローカル機を買わずにRunPodで自分専用LLM基盤を作り、並列コストを実測した",
+      "url": "https://zenn.dev/kewton/articles/01-runpod-vllm-fp8-nvfp4-mtp-bench",
       "site": "Zenn(LLM)",
-      "published": "2026-11-30T22:27:42Z",
-      "description": "この記事は Almide Advent Calendar 2026 の1日目です。 Almide（アルマイド）は AI に書かせるために作っている、静的型付きのプログラミング言語です。ネイティブ向けには Rust のコードを書き出して rustc でコンパイルしますが、所有権もライフタイムも書きません。どこで借りてどこで手放すかはコンパイラが決めて、その通りの Rust を書き出します。ガベージコ...",
+      "published": "2026-11-30T23:00:05Z",
+      "description": "手元のPCでOllamaなどを使い、オープンウェイトモデルを試し始めると「本格的に使い倒したい」と感じます。ただ、メモリ高騰もあって高価な専用マシンをいきなり買うのはリスクが大きく、踏み切りにくいのが現実です。 そこで私はローカル機の購入を見送り、クラウドGPUのRunPodで自分専用の推論基盤をオンデマンドに試しました。最大120多重で計測した結果、GPU 1枚でも意外と高い並列数で安定稼働し、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM ゲートウェイにもプロンプトを見せない：エンクレーブ終端の TLS を自分で検証する",
+      "url": "https://zenn.dev/trymorse/articles/8686475ec14165",
+      "site": "Zenn(LLM)",
+      "published": "2026-11-30T22:38:47Z",
+      "description": "この記事は Morse の開発チームが執筆しています。Morse は私たちが運営するサービスです。 HTTPS で守られるのは、TLS の鍵を持つ最初のマシンまでです。多くの API では、ロードバランサーや CDN（エッジ）が TLS を終端し、その後ろにあるルーティング・ログ・課金のシステムはプロンプトを平文で受け取ります。プライバシーポリシーはあくまで約束であり、利用者がそれを確かめる手段は...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -34,21 +44,11 @@
       "image_url": ""
     },
     {
-      "title": "推論に任せる前に、型を決める ― 配布する指示書は、想定外の操作でも安全に落ちるべき",
-      "url": "https://zenn.dev/wataru_fujita/articles/decide-the-type-before-inference",
+      "title": "あなたのAIエージェントは怠けている",
+      "url": "https://zenn.dev/novusedge/articles/168bfa61fb3309",
       "site": "Zenn(LLM)",
-      "published": "2026-11-30T17:56:54Z",
-      "description": "生成AIを業務で使うとき、「どこまでAIに任せ、どこからは固めるか」という線引きが、品質と責任の両方を決めます。 この記事は、生成AIを「個人の便利ツール」から「他の人にも配って使ってもらう仕組み」に変えていくときに、僕が大事にしている設計の考え方をまとめたものです。最後に、普段使っている小さなTips(実行前の3つの関門)も共有します。 先に、何度か出てくる三つの言葉を、職場の仕事に例えて整理し...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "LLMの回答をそのまま返していいのか？ 日本語の判定を小さなモデルに任せてみる",
-      "url": "https://zenn.dev/legacytoolsdev/articles/ef292d121f6799",
-      "site": "Zenn(LLM)",
-      "published": "2026-11-30T17:46:23Z",
-      "description": "銀行のチャットに、こんな質問が来たとします。 通院中で窓口に行けません。住所変更はスマホでもできますか？ この架空の銀行では、アプリから住所変更ができます。LLMが作った回答案はこちらです。 ご通院中とのことですが、住所変更はアプリからお手続きいただけます。 手続きの案内は合っています。でも「ご通院中とのことですが」は、 銀行からの回答にわざわざ書き戻す必要があるでしょうか。 僕なら、画面には後半...",
+      "published": "2026-11-30T16:57:10Z",
+      "description": "この記事は khimani.dev に掲載したブログ記事の日本語版です。図は元記事ではアニメーションで動きます。 エージェントにWeb検索や論文読みといったリサーチのタスクを任せると、「終わりました」と返ってくるものの、実際には全然終わっていないことがよくある。論文を読むように頼んでも、アブストラクトだけ読んでそれで終わり。PDF全体をダウンロードさせればもう少し読むかもしれないけれど、それにした...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -59,6 +59,16 @@
       "site": "Zenn(LLM)",
       "published": "2026-11-30T16:25:32Z",
       "description": "どの区画から訪ねるか。決める前に、町の全体を 1 枚で見たい 社員「部長、来月の訪問先の案です。SiC のウェハを見てもらえそうな会社を、20 社並べました」 部長「去年の展示会でもらった名刺と、同じ顔ぶれだな」 社員「はい。新しい会社も足したいんですが、どこが最近 SiC を始めたのか、調べる手がなくて」 部長「この 3 社は、いまも開発を続けてるのか」 社員「分かりません。5 年前に引き合いを...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "動画生成よりコード生成が視覚推論に強い、は本当か。自分のタスクで小さく再現してみた",
+      "url": "https://zenn.dev/matsushima_a/articles/day-062-vision-reasoning-code-vs-text",
+      "site": "Zenn(LLM)",
+      "published": "2026-11-30T14:50:56Z",
+      "description": "Solve Vision with Code(arXiv:2611.34813、Hugging Face Daily Papers 2026-11-27掲載)という論文を見つけた。 Nanyang Technological University・USC・UCSD・CMU・Johns Hopkins・UC Berkeley・CUHK等の共著である。 この論文は「最初のフレーム画像とプロンプトだけか...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -119,26 +129,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-11-30T12:45:13Z",
       "description": "Claude Code のトークンは何に使われたのか。筆者の 31 日分の記録で数え、手を入れた前と後も比べました。 額の 4 割（38%）は cache の読み込みです。応答のたびに文脈を読み直す分で、1 応答あたり約 152k トークンでした compact が多い session ほど高く、0 回なら平均 3.7 ドル、6 回以上なら 60 ドルでした 手を入れたあと、1 日の額は 313 ...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "【AIとシンギュラリティ④】AIはなぜ話せるようになったのか。作った人たちにも、実はまだ分からない",
-      "url": "https://zenn.dev/fx_hamrat/articles/f5251ad6becd47",
-      "site": "Zenn(LLM)",
-      "published": "2026-11-30T12:44:27Z",
-      "description": "MT4とMT5でEAとインジケーターを作っているFXハムラットです。AIとシンギュラリティについて考えたことを、8回に分けて書いています（技術の解説ではなく、歴史と考察の記事です）。 今回は、この連載でいちばん不思議で、いちばん大事な話です。 AIが人と自然に会話できるようになったのはなぜか。答えは「実は、まだはっきりとは分かっていない」です。 2022年11月30日、OpenAIがChatGPT...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "【AIとシンギュラリティ③】2012年、GPUがAIを目覚めさせた。データセンターが世界中に建つまで",
-      "url": "https://zenn.dev/fx_hamrat/articles/1f9df7705daa71",
-      "site": "Zenn(LLM)",
-      "published": "2026-11-30T12:12:23Z",
-      "description": "MT4とMT5でEAとインジケーターを作っているFXハムラットです。AIとシンギュラリティについて考えたことを、8回に分けて書いています（技術の解説ではなく、歴史と考察の記事です）。 前回は、倒産しかけたNVIDIAが、ゲームのためのGPUを磨き続けた話でした。 今回は、そのGPUとニューラルネットワークが出会い、世界が一気に動き出した瞬間の話です。 2012年、画像に何が写っているかを当てる世界...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
