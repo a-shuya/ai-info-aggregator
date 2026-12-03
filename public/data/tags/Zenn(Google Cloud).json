@@ -1,8 +1,108 @@
 {
   "site": "Zenn(Google Cloud)",
-  "last_updated": "2026-12-02T09:07:43.906537",
-  "total_articles": 2187,
+  "last_updated": "2026-12-03T11:30:43.904570",
+  "total_articles": 2197,
   "articles": [
+    {
+      "title": "PodのIPはなぜVPCに届かないのか。VXLANで包んで運ぶ仕組みをたどる",
+      "url": "https://zenn.dev/ukrocksre/articles/kubernetes-pod-network-vxlan",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T23:23:24Z",
+      "description": "前回の記事では、GCPのVM 3台にkubeadmでクラスタを組みました。今回は、そのクラスタの上で、Podの通信がどう届くのかを確かめます。 業務で触るKubernetesはマネージドのものだけなので、ネットワークの中身は見えません。自分で組んだクラスタなら、経路表やCalicoの設定まで、自分で確かめられます。 最初、私はVXLANがよく分かっていませんでした。「同じノードの中でも包むのでは？...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AntigravityとGemini 4 HydrogenでISUCON過去問5題をSpannerに移植・チューニングさせてみた",
+      "url": "https://zenn.dev/google_cloud_jp/articles/253d00f3332dfa",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T23:00:06Z",
+      "description": "ISUCON過去問5題（Go実装）のSpannerへの初期移植は、1問あたり約18〜36分・$1.00〜$2.01で完了しました。 移植時に書き換わった元コードは全体の3.7%（APIハンドラーのSQL変更に限れば0.5%〜4.0%）にとどまります。 続くパフォーマンスチューニングでは、全5題でテーブルのインターリーブを含む最適化が行われ、1問あたり$3.70〜$8.65でスコアが約14倍〜226...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【小ネタ】mp3音声分割をCloud Run化した（ffmpeg × Eventarc）",
+      "url": "https://zenn.dev/rrrrrrrrrrr/articles/mp3-splitter-cloudrun",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T15:30:28Z",
+      "description": "この記事は AI と一緒に書きました。 私が文字起こししたい録音は、長いと3時間ほどあります。 録音を GCS に置くと Cloud Run が文字起こしする仕組みはできていましたが、1時間ずつに切る作業だけが手作業で残っていました。 分割も Cloud Run に載せて、バケットに置けば文字起こしまで進むようにしました。 （文字起こしについては今回は触れません） 分割を終えたら、audio-sp...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GAS を標準の GCP プロジェクトにつないだら承認切れが続いたので、原因と数の管理のしかたを調べた",
+      "url": "https://zenn.dev/shogaku/articles/gas-oauth-refresh-token-limit",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T13:14:19Z",
+      "description": "Google Apps Script（GAS）は、ふつうに作ると Google Cloud（GCP）のプロジェクトを意識しません。GAS が裏で自動のプロジェクト（デフォルトのプロジェクト）を作って使うからです。 ログを Cloud コンソールで見たいなどの理由で、自分で作った GCP プロジェクト（標準のプロジェクト）に GAS をつなぐこともできます。GAS の「プロジェクトの設定」で、GCP...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【Google Cloud Pentest】Re:ゼロから始める攻撃生活",
+      "url": "https://zenn.dev/taksecbe/articles/202612-gcloud-enum",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T11:17:07Z",
+      "description": "これはRWPL Advent Calendar 2026の2日目の記事です 実は... RWPLの9/17のLTで話そうかと思ってた内容だったのですが、ちょうどこの日に外せない仕事が入ってしまったので、別の機会のLT「OffSecLab Meetup in 渋谷」で話した内容について、一部を記事にすることにしました。罪滅ぼしです。 この記事は、Google Cloudにおけるペネトレーションテスト...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Kubeflow Pipelines サンプルを 2026 年仕様へ全面刷新した話と、生成 AI 時代における MLOps 知識の行く末",
+      "url": "https://zenn.dev/asei/articles/kfp-v2-sample-pipelines-2026",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T11:15:43Z",
+      "description": "この記事は JP_Google Developer Experts Advent Calendar 2026 の 2 日目の記事です。 2022 年 5 月に公開して以来、何も更新できていなかった Palmer Penguins 分類タスクの Kubeflow Pipelines（KFP）サンプル実装 lab_sample_pipelines を、約 4 年ぶりに 2026 年仕様へアップデートし...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Borderless Context 入門：Snowflake・Databricks 指標定義を Knowledge Catalog で統合",
+      "url": "https://zenn.dev/google_cloud_jp/articles/3e28ea7421ff6c",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T06:07:39Z",
+      "description": "BigQuery の Borderless Lakehouse を使うと、Snowflake や Databricks 上のデータを移動せず横断クエリできます。しかし AI エージェントは、各ツール側にある指標の計算式や結合ルールが見えないと、売上などを独自に推測して誤答します。この課題に対し、Google Cloud の Knowledge Catalog（旧 Dataplex Universa...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "10年ぶりに刷新された『SRE本 第2版』から考える、AI協奏時代のSREと基盤設計",
+      "url": "https://zenn.dev/asurawill/articles/0b11abbe9fd52a",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T02:10:14Z",
+      "description": "この記事のポイント SREの基本思想は変わっていない。AI時代に合わせて、実践の範囲が広がった。 AIは「調べて提案する担当」、人は「承認する担当」と役割を分ける。 AIに任せる範囲は、操作の影響の大きさ（リスク）で決める。 2016年にGoogleのSREチームによる初版『Site Reliability Engineering』（通称：SRE本）がO'Reilly Mediaから刊行されてから...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Databricks の Genie に Slack から聞いてみました:BigQuery をコピーせずに",
+      "url": "https://zenn.dev/yuji_sakurai/articles/a983aba3dff8a3",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-02T02:00:06Z",
+      "description": "社内のデータが集まっている BigQuery を、Google Cloud 上の Databricks から複製せずに参照し、Genie に Slack から質問できる形にできるかを試してみました。環境は Terraform で管理し、反映は Cloud Build で行っています。 BigQuery は Lakehouse Federation で外部カタログとして参照し、Genie に見せるの...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "FirebaseとAntigravityで始めるガバナンスの効いたアプリ量産の仕組み",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-firebase-guardrail",
+      "site": "Zenn(Google Cloud)",
+      "published": "2026-12-01T23:45:05Z",
+      "description": "この記事は Google Cloud Japan Advent Calendar 2026 の 2 日目の記事です。 Google Cloud Japan でカスタマーエンジニアをしている 海沼玲史(@reizist) です。 本記事は、FirebaseとAntigravity を使ってガバナンスを効かせたアプリ量産体制を構築する方法を具体例と共にまとめたものです。主目的としては人間の手で人間に向...",
+      "category": "クラウド",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Geminiの回答、そのまま仕事で使っていませんか？検索代わりに使う人のための超入門ファクトチェック術",
       "url": "https://zenn.dev/densan_techblog/articles/ec72c76e2899b6",
