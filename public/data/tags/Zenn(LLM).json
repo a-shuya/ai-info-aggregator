@@ -1,8 +1,188 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-03T11:30:43.904570",
-  "total_articles": 7856,
+  "last_updated": "2026-12-04T07:23:02.582408",
+  "total_articles": 7874,
   "articles": [
+    {
+      "title": "🎄根性より仕組みで：CFエンジニアチームが、権限・AIインタビュー・モブ開発で学んだこと",
+      "url": "https://zenn.dev/u_zero/articles/4d3063af19a424",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T03:58:20Z",
+      "description": "こんにちは、エンジニアリング本部のJoyです。U-ZERO Advent Calendar 2026、2日目を担当します。 私は今年の春にU-ZEROに入社して、それからずっとコンストラクティブフィードバック（CF）のチームにいます。CFは、AIが社員一人ひとりにインタビューして、その声を組織が動ける形に変えるプロダクトです。プロダクトの話はきっとPdMチームの誰かが私より上手に書いてくれるので、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【第1回】本番運用に耐えうるAIエージェントの5層アーキテクチャ設計とトラブルシューティング指針",
+      "url": "https://zenn.dev/snafkin547/articles/68dbeabf5b0c87",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T03:56:08Z",
+      "description": "本記事は、本番環境（Enterprise / Production）で稼働するAIエージェントを設計・運用するための実践的なリファレンスシリーズ 『Agentic Workload Architecture』の第1回です。 エンタープライズ向けの本番環境で稼働するAIエージェントは、単なる「プロンプト文字列」ではなく、確率的に推論を行うコア（LLM）を中心に据えた分散システムです。 運用フェーズに...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "P40 2枚で、推論品質を落とさずどこまで速くできるか。Singulの計測と層内分割",
+      "url": "https://zenn.dev/qbu/articles/2c303652e3a0a2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T03:04:11Z",
+      "description": "Singulで、Tesla P40を2枚使ってDeepSeek V4.1 Flashを動かしています。推論の内訳を測ってみると、GPUが同時にカーネルを実行していた時間は全体の1.86%でした。そこで、層をGPU間で分ける構成に加え、同じ層の計算を2枚で分ける構成も試しました。最初の試作は、並列に動いていても、受け渡し込みでは速くなりませんでした。ここで紹介する速度は11月末から12月1日までの旧...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Orca と T3 Code を超える ADE は、この 5 つで作れる",
+      "url": "https://zenn.dev/ryoushi_s/articles/d62fed31a559cc",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T03:01:05Z",
+      "description": "ADE（Agentic Development Environment）は、複数のコーディングエージェントを PC とスマホから動かす開発環境です。並列・スマホ・worktree までなら、Orca でも T3 Code でも同じようにできます。差がつくのは、その先の 5 つの作りです。ログインのファイルを読まない・公式の CLI でトークンに触らない・ハーネスを測る・画像生成と読み上げ・許可の「...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMでLLMアプリの作り方を学ぶ（2）出力の形を決める・APIの形式をそろえる",
+      "url": "https://zenn.dev/972697325291316/articles/86b428954af2c1",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T02:58:47Z",
+      "description": "ローカルLLM（Ollama）でLLMアプリの作り方を学ぶシリーズの第2回です。モデルの出力をプログラムで扱いやすい形（JSON）にする方法と、OpenAI 形式・Anthropic 形式の API でも同じように呼び出せるようにする設計を扱います。最後に、ここまでの内容を LangChain で書き直して比べます。 この記事で分かること： 構造化出力：JSON スキーマで出力の形を決め、Pyda...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "古典的談話理論から考えるLLMのコンテキスト管理",
+      "url": "https://zenn.dev/linkers/articles/269ae9b3b1458d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T02:02:20Z",
+      "description": "本記事は、社内での勉強会で取り扱った内容をもとにしています。 製造業や金融機関向けに企業同士を繋げるマッチングサービスや、技術動向を調査するリサーチサービスを開発・運営しているリンカーズにて、AIや自然言語処理周りで開発を行っている佐藤と申します。 先日、社内勉強会で「古典的談話理論から考えるLLMのコンテキスト管理」というテーマで発表した。 きっかけは、業務でコーディングエージェントを使う中で、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "24GB MacのローカルLLMに任せる仕事と任せない仕事——実測の失敗から引いた線",
+      "url": "https://zenn.dev/mukuro696/articles/6304a2a305b92d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T01:51:15Z",
+      "description": "24GBのMacで小型のqwen2.5:7bに分類を任せると、外れた回答に要確認の印は付きませんでした。指示文の修正、モデルの差し替え、機械の検証、メモリの制約を実測の記録でたどり、下書きを任せる範囲と判断を渡さない線を整理します。 ローカルLLMへ仕事を回したかった理由は、トークンの節約です。結論を先に書くと、効率化には直接つながりませんでした。 私の環境は、Apple M4 Proでメモリ24...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "社内マニュアルの AI 検索で、改訂の再インデックスと差分通知を行う設計",
+      "url": "https://zenn.dev/pri_system_dev/articles/internal-manual-reindex-diff-notify",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T01:38:30Z",
+      "description": "社内マニュアルの AI 検索（RAG）では、マニュアルを改訂したときに、インデックスの再作成と、変更点の周知の両方が必要になります。当社の「マニュアルさん」では、改訂を同じマニュアルの新しいバージョンとして登録し、インデックスの完了後に旧版との差分を要約して Slack に通知しています。 本記事では、この処理の設計を、ジョブの順序・差分の計算・LLM による要約・通知の状態管理の順に記載します。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CERでは測れない：音声入力アプリの「整形」まで採点する日本語ベンチマークを作った",
+      "url": "https://zenn.dev/keijikumagai/articles/744fd202d5296c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T01:22:30Z",
+      "description": "利益相反の開示：筆者は Mac 向けの音声入力アプリ SayonaraType の開発元です。この記事で紹介するベンチマーク ja-dictation-bench は、自社の製品を含む比較に使っています。そのため、問題・採点基準・判定をすべて公開しています。 音声入力アプリに、こう話したとします（説明用の例です）。 えーと、明日の、じゃなくて明後日の会議ですが、たぶん行けます 3つの出力を、話した...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RAGの検索結果を「権限で絞ってから」LLMに渡す：マルチテナントSaaSで私が採る実装順",
+      "url": "https://zenn.dev/takumiengineer/articles/rag-permission-filter-before-llm",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T00:00:11Z",
+      "description": "ロール別の権限があるRAGでは、検索結果を権限で落とすのではなく、検索クエリの段階で権限条件を入れます。私はこの順序を基本にしています。理由は、権限外の文書が一度でも検索結果やプロンプトに入る経路を作らないためです。マルチテナントSaaSでRAGを作っているバックエンドエンジニア向けに、FastAPIとPostgreSQL（pgvector）での実装順とテストの組み込み方を示します。 よくある実装...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Orca Botsのコンテキスト肥大化への自前対策",
+      "url": "https://zenn.dev/i_shinya/articles/orca-bots-context",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-03T23:52:27Z",
+      "description": "前回の記事で紹介したOrca Botsを使い続けていると、トークンの減り方がやけに早いことに気づきました。こなしているタスクの量に比べて、減りすぎていました。 気になって、消費の内訳を調べてみました。この記事はその調査の記録です。あわせて、見つけた問題への対策を試して、改善を続けている途中の様子も書きます。 前提として、Orca Bots自体の仕組みは前回の記事「Orca Botsをざっくり紹介」...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python × FastAPI で作る OpenAI 互換 LLM ファイアウォール＆PII自動マスキングプロキシ「AegisLLM」",
+      "url": "https://zenn.dev/aman179102/articles/aegis_llm_firewall_python-2026",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-03T23:16:15Z",
+      "description": "本番環境で LLM（OpenAI / Gemini / Ollama など）を運用する際、エンジニアリングチームが直面する課題は大きく3つあります。 プロンプト経由の機密情報・PII漏洩：APIキー、JWT、メールアドレス、電話番号、クレジットカード番号などがそのまま外部APIへ送信されるリスク プロンプトインジェクション攻撃：ユーザー入力やRAGコンテキストを介したシステムプロンプトの乗っ取りや...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Snowflake Cortex AI_COMPLETE のプロンプトキャッシュを10モデルで検証してみた",
+      "url": "https://zenn.dev/snowflakejp/articles/e1675d14f1c6d4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-03T23:00:06Z",
+      "description": "著者はSnowflakeに所属しておりますが、本記事は個人の見解であり、所属する組織の公式見解ではありません。 結論から書きます。AI_COMPLETE で「長い共通の指示＋行ごとの短いデータ」という形のプロンプトを流すと、SQL を変えなくても入力トークンの大部分がキャッシュ料金になります。 100 行の分類クエリでは、2 回目の実行で入力の 99.8%（Claude）〜100%（OpenAI）...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIモデルにMBTI診断を70回解かせてみた",
+      "url": "https://zenn.dev/ts/articles/llm-mbti-7models-70runs",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-03T22:32:09Z",
+      "description": "あなたの普段使っているAIはどんなMBTIだと思いますか？ AIによって性格が違うという話も聞きますよね。 Claudeは理系っぽい、Codexは細かい、Geminiは頭が柔らかいなど・・・ ・・・ それ本当？ ということでいろんなAIにMBTI診断を受けさせてみました。 7モデルに日本語と英語でMBTI診断を受けさせて計測。一回だけだとたまたまだったりブレたりするかもしれないので、日英それぞれ5...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "今日の技術トレンド",
+      "url": "https://zenn.dev/bambampurin/articles/2026-10-01-tech-daily",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-03T22:02:50Z",
+      "description": "OpenAI DevDay 2026の開催やAWSによる「Strandsハーネス」のオープンソース公開など、AIエージェントの構築・運用基盤を巡る主導権争いが急速に展開しています。一方で、Next.jsにおけるサーバーコード実行に繋がる重大な脆弱性が報告されたほか、Python分野ではOpenAIによるAstral買収とuv/Ruffをはじめとする次世代ツールチェーンの標準化が加速しています。 O...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "さくらのAI Engineで4つのモデルを16問試してみた",
+      "url": "https://zenn.dev/shibatamago_dev/articles/sakura-ai-engine-hands-on",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-03T22:02:37Z",
+      "description": "さくらインターネットの「さくらAI Engine」で、2026年11月18日からパブリックプレビューが始まった2つのモデルを試してみました。 preview/DeepSeek-V4.1-Flash-1017 preview/GLM-5.3-Flash さくらAI Engineには基盤モデル無償プランがあり、チャット生成（chat completions）は月3,000リクエストまで無料で使えます。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Tech Watch 2026-12-04: エージェントの境界を設計する",
+      "url": "https://zenn.dev/laiken/articles/20261204-tech-watch",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-03T21:07:55Z",
+      "description": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: エージェントが読んではいけない文字列を読んだ瞬間に止める、という発想が気になった。鍵を使った後で検知するのとは、時間の向きが違う。境界を越えたかどうかを、モデルの判断だけに任せなくて済むのだろうか。 Containing AI agents with honeytokens Anthropicのハニートークンは、禁止領域に...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "一次情報どおり攻撃側に回って、AIエージェントへの指示注入をローカルLLMで実証してみた",
+      "url": "https://zenn.dev/mt4110/articles/ai-agent-prompt-injection-local-llm",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-03T18:06:27Z",
+      "description": "AIエージェントを業務や個人開発に組み込むとき、「プロンプトで注意すれば安全か」「ローカルで動かすモデルなら外部に出ないから安心か」と悩む場面は増えています。2026年11月後半には、AIエージェントとセキュリティをめぐる3つの対照的な事例が相次いで公開されました。 エージェントが攻撃される側：診断用エージェントへ偽の403応答を返し、システムプロンプトや認証情報を抜き取ろうとするサイト（Port...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Claude Code の「API換算コスト」を自分のログから出す | セッションJSONLの集計スクリプトを30行で書く",
       "url": "https://zenn.dev/yunisuta/articles/claude-code-api-jsonl-30-claudecode-6qjeyj",

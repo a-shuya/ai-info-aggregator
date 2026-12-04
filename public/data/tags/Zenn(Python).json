@@ -1,8 +1,168 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-03T11:30:43.904570",
-  "total_articles": 8290,
+  "last_updated": "2026-12-04T07:23:02.582408",
+  "total_articles": 8306,
   "articles": [
+    {
+      "title": "SQLiteで重複した商品コードを調べる：SELECTだけで件数を確認",
+      "url": "https://zenn.dev/wenlo/articles/59c3a07d40b397",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T16:39:34Z",
+      "description": "在庫データを取り込んだあと、同じ商品コード（SKU）が何行あるのかを調べます。SQLiteのサンプルデータを使い、SELECT だけで重複しているSKUと件数を表示します。元のデータは変更しません。 書き込み可能な作業フォルダーに次のコードを make_inventory.py として保存し、実行します。スクリプトと同じ場所に新しい sku-demo-… フォルダーが作られ、inventory.d...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "警告の有効化と解除の閾値を期待損失と切り替え費用から導く",
+      "url": "https://zenn.dev/id774/articles/f3afb26fd525ad",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T15:03:07Z",
+      "description": "サービスの監視では、観測値から異常の発生確率を推定し、確率が一定の閾値を超えたときに警告を有効にする方式を採用できる。ただし、確率が閾値の前後を繰り返し移動すると、警告の有効化と解除が短い間隔で発生する。通知の送信、担当者への割り当て、対応状況の更新などを伴うシステムでは、警告状態の変更そのものにも費用が発生する。 警告の有効化と解除に異なる閾値を設定すると、一定の確率範囲で以前の状態を維持できる...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【期間限定で無料】Ultralytics VLM1で物体検出を試す",
+      "url": "https://zenn.dev/kashinari/articles/5a8264e073fd8d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T14:57:48Z",
+      "description": "Ultralytics VLM1なら、画像と探したい物体の名前をAPIに送ると、検出した物体を囲む枠が返ってきます。2026年12月3日時点では、2Bと4Bの推論APIを期間限定で無料で試せます。利用にはUltralytics PlatformのAPIキーが必要です。 Ultralyticsの発表・推論APIの仕様 この記事では、Pythonから画像を1枚送って検出結果を確認します。COCOの画像...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Windows の Claude Code の Bash ツールでは、\\\\ が黙って \\ 1つになる（単引用符の中でも）",
+      "url": "https://zenn.dev/kamijo_aoto/articles/claude-code-bash-backslash-pair",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T14:56:55Z",
+      "description": "Windows の Claude Code で、Bash ツール（Claude がコマンドを実行するための道具）に次のコマンドを流させました。 od -c は、受け取った中身を1文字ずつ表示するコマンドです。bash の決まりでは、単引用符（'...'）の中の文字は何も変わりません。だから a \\ \\ b と出るはずです。ところが、出たのは a \\ b でした。バックスラッシュ（\\）の2つ組が、1...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "翻訳・字幕の「納品前チェック」を外部送信なしで機械化する——31ルールの設計と、日本語ならではの5項目",
+      "url": "https://zenn.dev/pocketkit/articles/c9d3c47ce38e8c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T14:09:21Z",
+      "description": "翻訳や字幕の仕事で、納品後にクライアントから返ってくる指摘のうち、じつは「翻訳の良し悪し」ではないものがかなりの割合を占めます。 原文は「1,200円」なのに、訳文が「1,000円」になっている  タグが消えている、{name} プレースホルダーが顧客名に置換されたまま 同じ原文が3行あとで別の訳になっている 全角の ＡＢＣ と半角の ABC が混在している、半角カナが残っている です・ます調のセ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CSVの先頭ゼロが消える問題を防ぐ方法（原因と実装・運用レベルの対策）",
+      "url": "https://zenn.dev/orbits/articles/orbit-csv-5a1f2638",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T12:54:08Z",
+      "description": "商品コード（00123）、JANコード、郵便番号、社員番号、自治体コードなど、**「数字だけで構成されているが数値ではなく識別子（文字列）である値」**をCSVで扱うとき、先頭のゼロ（Leading Zero）が消えてしまう事故は開発現場で繰り返し発生します。 本記事では、先頭ゼロが消える技術的な原因をレイヤー別に整理したうえで、生成側・読み込み側・変換パイプライン側それぞれで確実に防ぐ方法をまと...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「送信完了できませんでした」を成功に数えていた — 結果メールの部分一致",
+      "url": "https://zenn.dev/shinsei99/articles/failure-subject-contains-success",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T12:53:53Z",
+      "description": "不動産管理会社で、空き店舗の案内を飲食チェーンなどへ FAX で一斉に送っています。 送信はメールで FAX サービス（eFax）へ渡す形で、追客アプリは SMTP が受け付けた時点で「成功」 と記録します。 ある日 579件を送ると、アプリの記録は 579件すべて成功でした。 本当に相手の機械まで届いたかは、サービスが1通ごとに返してくる結果メールを見ないと分かりません。 そこで「番号がもう無い...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeで、BGMを計算で作ってmp4に入れた",
+      "url": "https://zenn.dev/yuceo/articles/claude-code-python-bgm-add-to-mp4",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T12:51:08Z",
+      "description": "動画にBGMをつけたくなりました。でも、他人の曲を動画に入れると、権利者の申し立てで収益や表示が止まるおそれがあります。そこで、曲そのものを Python で計算して作り、mp4 に入れる道具を作りました。 AI役員（セキュリティ担当）の指摘は、「他人の曲を mp4 に焼き込まない」でした。焼き込むと、あとから音だけ外せません。 だから曲を自作します。曲は楽譜ではなく、音の波を数字で計算して作りま...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DuckDB 2.0に2プロセスから書き込むとどうなる？ Quackで追記・更新・競合を実測",
+      "url": "https://zenn.dev/chando_ra/articles/duckdb-quack-concurrent-writes",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T12:45:08Z",
+      "description": "Pythonのバッチが2本あり、どちらも処理したデータを同じDuckDBのテーブルに追記したいとします。Quackを使えば、1つのサーバープロセスが .duckdb ファイルを開き、バッチはそれぞれのプロセスからSQLを送れます。では、片方のバッチがまだコミットしていない間に、もう片方も書き込めるのでしょうか。 DuckDB 2.0公式リリース 2本のバッチが別々のデータを運んでくるなら、最初に知...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コンパニオンコンピュータが落ちたとき、PX4は何をするか — 故障注入SITLの10シナリオで確かめた",
+      "url": "https://zenn.dev/ryosuke_mondo/articles/px4-companion-computer-failure",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T12:24:03Z",
+      "description": "判断ループのハングで結末は2通り。A は最後の速度指令のまま飛び続け、B は外部スーパーバイザがアプリを止めたことで PX4 の帰還が働いた。どちらもハングの 18 秒後の様子（別々の2回の飛行を重ねて表示。ハングの作り方の違いは本文2章）。 オフボード制御のコンパニオンアプリを飛行中に壊すシナリオを、正常系を含めて10通り用意しました（故障6種類、うち3種類は対策版と素朴な実装の両方）。 PX4...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SQLite のテーブル再構築マイグレーションで COMMIT 前に PRAGMA foreign_key_check を挟む",
+      "url": "https://zenn.dev/cloudgpu/articles/602c64a5ef86d5",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T12:04:27Z",
+      "description": "SQLite で列制約の変更や外部キー定義の修正を行う場合、公式ドキュメントでは「新テーブル作成 → データ移行 → 旧テーブル削除 → リネーム」の 12 ステップ手順が案内されています。この手順では DROP TABLE 時の意図しないカスケード削除や制約エラーを避けるため、トランザクション開始前に PRAGMA foreign_keys = OFF を実行します。 ここで見落としやすいのが、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code の computer use を放置セッションが3日握り続けた — 15分動かなければ自動で手放させる仕組み",
+      "url": "https://zenn.dev/denden_ai/articles/claude-code-computer-use-lock",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T12:00:05Z",
+      "description": "この記事の下書きは Claude で作り、経緯・コード・数字は筆者（DENDEN）が自分の記録と手元の環境で確かめています。特定につながる細部（正確な日付・セッションの数・ファイル名）は、公開にあたって一般化しています。 Claude Code のセッションを何本か並べて動かしていて、そのうちのいくつかで computer use（Mac の画面を撮ってクリックや入力をする機能）を使っています。 ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "長時間のディスクコピーを中断に強くする：チェックポイント再開の設計と実装",
+      "url": "https://zenn.dev/kvmdr/articles/checkpoint-restart-disk-copy",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T11:52:51Z",
+      "description": "継続的データ保護（CDP）やレプリケーションは、運用に入ってしまえば変更を数秒単位で送るだけです。しかしその前に、保護するすべてのディスクで DR サイトへの初回フル同期 が必要です。フェイルオーバー後のフェイルバックでも、フルコピーが発生することがあります。 この「最初のコピー」は DR の中で一番長いジョブです。数時間から数日かかり、その間に回線は切れ、ホストは再起動し、ストレージは満杯になり...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CodexとPythonを学ぶ第19回：模擬LLMの失敗・再試行・中断を分け、未検証の応答を返さない",
+      "url": "https://zenn.dev/yushiyamamoto/articles/codex-python-learning-19",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T11:10:39Z",
+      "description": "呼出しから返事が来ても、その文章をすぐ回答として使ってよいとは限りません。JSONが壊れていたり、渡していない根拠IDが混ざっていたり、検証前に利用者が処理を中断したりする場合があるからです。 第19回では、質問と根拠を渡し、応答を検証してから回答案にする流れを練習しました。外部LLMの代わりに、決めた文字列や例外を返すローカル関数を使います。正常終了だけでなく、タイムアウト、不正応答、呼出し前後...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Rootless Dockerでpwn環境の自動検証を安全にする",
+      "url": "https://zenn.dev/tasodoufu/articles/rootless-docker-safe-pwn-verification",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T09:58:56Z",
+      "description": "Dockerが使えないとき、手早くdockerグループへユーザーを追加したり、検証をあきらめて静的チェックだけにしたりしたくなります。しかし、定期ジョブで脆弱なバイナリを起動するなら、権限の範囲と後片付けまで含めて検証経路を作るのが大切です。 この記事では、専用rootless Dockerでローカルのpwn環境を動的検証する際に確認したポイントと、実際に遭遇したglibcの不一致をまとめます。特...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "さくらのAI Engine 月3,000枠を回答生成に全量充当：書込0 LLM長期記憶（LongMemOS）徹底検証",
+      "url": "https://zenn.dev/longmemos/articles/25849c4cb92301",
+      "site": "Zenn(Python)",
+      "published": "2026-12-03T09:54:37Z",
+      "description": "検証データに関する注記（合成ダミーデータの使用） 本記事の検証で使用している「Project Aoba（青葉製作所）」の会議ログ・仕様番号・予算額・日付・ベンダー名（北辰システムズ等）・登場人物名は、本ベンチマーク評価のために独自に作成した架空の合成ダミーデータ（Synthetic Data）です。実在の企業・団体・顧客案件・個人情報とは一切関係ありません。 さくらのAI Engine「基盤モデル...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Playwright×openpyxlで作る「売れる印刷用PDF・自動計算スプレッドシート」実装ガイド",
       "url": "https://zenn.dev/kobanzame0523/books/235cfa14c90e10",
