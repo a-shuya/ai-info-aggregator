@@ -1,8 +1,108 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-04T07:23:02.582408",
-  "total_articles": 7874,
+  "last_updated": "2026-12-04T16:19:03.759936",
+  "total_articles": 7883,
   "articles": [
+    {
+      "title": "vLLM で Qwen・DeepSeek 32B–70B を動かす VRAM 設計と OOM 対処（48GB / 80GB GPU）",
+      "url": "https://zenn.dev/cloudgpu/articles/18aff255d55db9",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T12:07:54Z",
+      "description": "vLLM で Qwen 2.5 / Qwen 3（14B・32B・72B） や DeepSeek 蒸留モデル をサービングするとき、起動直後の CUDA out of memory やスループット低下の原因は、ほとんどが「重みサイズだけで GPU を選び、KV Cache と CUDA Graph の消費分を見落としている」点にあります。 RTX 4090 48GB（48 GB）：14B BF16...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "質問に出てこない本人の事情を思い出す: ユーザーの事実に印を付けて別枠で返す",
+      "url": "https://zenn.dev/kaguraai/articles/mark-user-facts-separate-lane",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T11:51:25Z",
+      "description": "たとえば、ユーザーが会話の中で「肋骨を折っていて、仰向けに寝られない」と話していました。しばらくあとに「よく眠れる寝方は?」と聞かれます。エージェントは記憶を検索しますが、返ってくるのは睡眠の話をした記憶ばかりで、けがの記憶は出てきません。エージェントは、仰向けの寝方をすすめてしまいます。 記憶は保存されていました。届かなかっただけです。 この記事では、こういう質問に出てこない本人の事情を届けるた...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "個人開発と創作を軽量化する三層AI運用──ローカルLLM・Python・Unity・OBSを統合する10の設計原則",
+      "url": "https://zenn.dev/lucea_blue/articles/f7fc44ffcf64d5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T11:39:30Z",
+      "description": "個人開発とデジタル創作の領域において、AIや自動化ツールの導入が失敗する要因の一つは、技術力不足だけでは説明できない。ツールの無秩序な追加による管理負債の肥大化と、出力結果の確認・修正に追われる運用設計の破綻にある。 本記事は、ローカルLLM・Python・Unity・音声合成エンジン・OBSを一気通貫で接続する個人向け制作基盤の「全体設計仕様（アーキテクチャ構想）」を整理したものである。各モジュ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「席」で分けるハイブリッドLLM — 個人AIエージェントの振り分け設計と1週間の実測",
+      "url": "https://zenn.dev/semjin/articles/673eef432a14b4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T11:30:51Z",
+      "description": "個人で AI エージェントを毎日運用する中で、最上位モデル1つで回すのをやめた。詰まるのは性能ではなく、利用量の枠・機密・コストの3点だったからです（前提は自宅 PC・RTX 3070 Ti／VRAM 8GB での個人運用） 代わりに、仕事の要件で「席」を6つに分けました。判断／調査／下処理／ローカル頭脳／ローカル汎用／計算。下処理には、失敗したら次の席へ回すフォールバック順を持たせました 1週間...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI回答案の自動チェックで、正しい言い換えが落ちた｜CodexとPythonを学ぶ第20回",
+      "url": "https://zenn.dev/yushiyamamoto/articles/codex-python-learning-20",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T11:19:46Z",
+      "description": "「上限額は回答できません」を「上限額をお伝えすることはできません」に変えたら、4件中4件だった自動チェックの合格が3件に減りました。回答の意味も確認先も同じです。評価用のPythonコードが、元の語句をそのまま探していたためです。 全34回の個人学習の第20回では、このような評価の限界を、架空の備品購入手順を使って確かめました。前回は模擬応答のJSON形式と根拠IDを検証しました。今回はそこから一...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "モデルが変わると、律速の場所も変わる ― Qwen系最適化の実測記録",
+      "url": "https://zenn.dev/keithval/articles/qwen38-27b-optimization",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T11:05:04Z",
+      "description": "この記事は、筆者の実測記録をもとに、筆者と Muse が一緒に執筆しました。 火曜の記事では、GLM-5.3 Flash の最適化を時系列で並べました。部分コピー、配置と配分、融合、頻度選択コピー。小さな変更の積み重ねで約30 tok/sに届いた記録です。 今回は Qwen 系の記録です。進め方は同じで、物差しと測定条件を先に固定し、変更を一つずつ入れて前後を比べる。けれど、効く変更の顔ぶれは G...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIコーディング副業でエラー原因を最速で特定するプロンプト記述手順と検証テストの実装マニュアル",
+      "url": "https://zenn.dev/andyailab/articles/4c584829f52621",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T10:47:02Z",
+      "description": "AIに直してもらったコードを動かしたら、エラーが1つから3つに増えた。 副業のコーディング案件で納期が迫っているとき、この状況は本当に焦ります。 この記事の結論： AIにエラー文を読ませる際、ハルシネーション（嘘）を防ぐための「状況整理プロンプト」の書き方。 エラー文をただチャットに投げても、AIはプロジェクト全体の文脈を理解できません。 結果として、見当違いの修正コードが出力されてしまいます。 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【エージェントセキュリティ】GitHubのテキストに隠れたAIへの指示に注意",
+      "url": "https://zenn.dev/ykbone/articles/202612-security-ai-hidden-text-github",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T10:05:15Z",
+      "description": "GitHubのissueやREADMEを、AIエージェントに読ませる機会が増えています。そこに、人間が読む画面には出ないのに、エージェントには渡ってしまう指示が書かれているかもしれない、と考えたことはありますか。 先に結論をお伝えすると、気をつけたい隠し方の中心はHTMLコメントです。エージェントの権限を絞ること、外部の人が書いた隠しテキストを渡さないこと、モデルの判定だけで操作を通さないことの3...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「読むのはローカル、書くのはクラウド」ブロック線図→Simulinkを VRAM 8GB で試したら、符号1つで答えが1から1/3に変わった",
+      "url": "https://zenn.dev/hutian000/articles/4f2add5d6c271a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T09:57:31Z",
+      "description": "こんにちは、ふくろう先輩です🦉 理工系の院生で、研究まわりの作業を Claude で少しずつ自動化しています。 この記事では、制御のブロック線図の画像から構造を読み取り、Simulink のモデルを作って動かすまでを、手元の PC で動くローカルLLM と、クラウドの Claude で分担して試した結果をまとめます。 先に結論を3つ書きます。 きれいな画像なら、「画像を読むのはローカルの 8B、S...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "実装とテストコードから、AIに探索的テストのチャーターを作らせてみた",
+      "url": "https://zenn.dev/mumihatsu/articles/4eab8c0b5fa050",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-04T09:54:20Z",
+      "description": "探索的テストでは、どこを、何を見つけるために調べるか（テストチャーター）を、テストする人が経験から決めることが多いと思います。私もそうしてきました。 実装のコードと、テストコードを調べた結果があれば、このチャーターをAIに作らせることができます。主に調べるのは、コードが間違っていても、テストが失敗しない所です。AIはその所のコードを読み、気になる動作を手元で実行して確かめ、同じ種類の箇所が複数の操...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "🎄根性より仕組みで：CFエンジニアチームが、権限・AIインタビュー・モブ開発で学んだこと",
       "url": "https://zenn.dev/u_zero/articles/4d3063af19a424",
@@ -49,16 +149,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-04T02:58:47Z",
       "description": "ローカルLLM（Ollama）でLLMアプリの作り方を学ぶシリーズの第2回です。モデルの出力をプログラムで扱いやすい形（JSON）にする方法と、OpenAI 形式・Anthropic 形式の API でも同じように呼び出せるようにする設計を扱います。最後に、ここまでの内容を LangChain で書き直して比べます。 この記事で分かること： 構造化出力：JSON スキーマで出力の形を決め、Pyda...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "古典的談話理論から考えるLLMのコンテキスト管理",
-      "url": "https://zenn.dev/linkers/articles/269ae9b3b1458d",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-04T02:02:20Z",
-      "description": "本記事は、社内での勉強会で取り扱った内容をもとにしています。 製造業や金融機関向けに企業同士を繋げるマッチングサービスや、技術動向を調査するリサーチサービスを開発・運営しているリンカーズにて、AIや自然言語処理周りで開発を行っている佐藤と申します。 先日、社内勉強会で「古典的談話理論から考えるLLMのコンテキスト管理」というテーマで発表した。 きっかけは、業務でコーディングエージェントを使う中で、...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

@@ -1,8 +1,158 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-04T07:23:02.582408",
-  "total_articles": 8306,
+  "last_updated": "2026-12-04T16:19:03.759936",
+  "total_articles": 8321,
   "articles": [
+    {
+      "title": "Claude Code のセッションを Markdown で残し、ブランチごとの引き継ぎ書で続きから始める",
+      "url": "https://zenn.dev/shoutsu/articles/claude-code-session-log-handoff",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T14:57:37Z",
+      "description": "個人開発で、複数の PC を使い分けて Claude Code で作業しています。セッションや PC が変わっても前の続きから始められるように、Claude Code の Hook を使って次の 2 つを作りました。 セッションのログ: 会話を Markdown に書き出し、git-crypt で暗号化したリポジトリに自動で push する。 引き継ぎ書: ブランチごとに CONTEXT.md を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Google トレンドを Python で集計してキーワード調査する（カテゴリ指定で結論が変わる）",
+      "url": "https://zenn.dev/frankxie/articles/google-trends-keyword-research-python",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T13:58:33Z",
+      "description": "キーワード調査でまず開くのが Google トレンドです。このテーマは伸びているのか、2 つの名前のどちらがよく検索されているのか、急に検索され始めた関連キーワードは何か。1 回だけ確かめるなら Web 画面で十分ですが、比較が十数パターン、国が複数、来月も同じ表を作り直したい、となると途端に面倒になります。 Web 画面にはグラフごとにダウンロードボタンがあるので、手作業なら「比較条件を設定して...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【】の行を捨てるのをやめたら、見積の合計が二重になった",
+      "url": "https://zenn.dev/shinsei99/articles/bracket-row-is-subtotal-or-item",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T12:56:40Z",
+      "description": "業者から届いた見積書（PDF・Excel）を読み取り、自社の様式の見積書に組み替える社内の道具を作っています。PDFは Claude に表を読ませて JSON で受け取り、それを品目の一覧に直します。 この道具で、【】の付いた行を扱う決まりを1行変えたら、合計が区分の小計ぶん二重になりかけた話です。 業者の見積書には、こういう行が混ざります。 1行目は区分の見出し兼小計です。これを品目に入れると、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Web制作の納品前チェックを自動化：404・noindex残留・title重複・alt漏れを一括検査するPython設計",
+      "url": "https://zenn.dev/orbits/articles/web---------------404-noindex---title",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T12:54:30Z",
+      "description": "Webサイトの本番公開・クライアント納品直前に最もヒヤッとする事故が、「テスト環境の noindex を外し忘れた」「下層ページが 404 のまま公開されていた」「複数ページで title がコピペ重複していた」 という見落としです。 本記事では、Python 標準ライブラリ（urllib.request + html.parser + ipaddress）だけで、公開URLリストから納品前チェッ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "法人番号を無料で確かめる: 検査用数字の検算から国税庁 Web-API、gBizINFO まで",
+      "url": "https://zenn.dev/prometiam/articles/1248cd819ce701",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T11:26:22Z",
+      "description": "取引先から受け取った13桁の法人番号は、本当にその会社のものでしょうか。この記事では、お金をかけずに確かめる手段を、手元でできるものから順に整理します。通信なしの検算、国税庁 法人番号公表サイトでの確認、Web-API と全件データ、gBizINFO での補足の4つです。検査用数字の検算は Python で書き、2026年12月3日に実際に動かした出力を載せます。Web-API と gBizINF...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "要約が18件も失敗した朝 ― ログが教えてくれた本当の原因と、全滅したら公開しない仕組み",
+      "url": "https://zenn.dev/spaceman/articles/d8d86e2d1b90c5",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T11:06:48Z",
+      "description": "毎朝自動更新される宇宙ニュースサイト「宇宙の朝刊」を作っています。ある朝サイトを開いたら、表示24件のうち18件が「要約失敗」でした。前日も27件中8件が失敗していて、流れで「並列で投げすぎてサーバーが悲鳴を上げているのだろう」と見立て、並列数を絞る修正を入れたばかりでした。なのに悪化している。 この記事は、その朝にログを最初から読んで分かったことと、そこから入れた「守りの仕組み」の話です。 まと...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "アイスコーヒーがホットに勝つのは最高気温何℃から？ 全国16店舗×気象庁データを Microsoft Fabric で調べた",
+      "url": "https://zenn.dev/namiciro/articles/bbb3c585e61e8b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T10:57:24Z",
+      "description": "この記事は「Microsoft Fabric 記事投稿コンテスト 2026」の応募記事です。売上のデータはコンテストで配布された架空の会社（Contoso Coffee）のダミーデータで、実在の企業・人物・出来事とは関係ありません。気温は気象庁の実際の観測データを使っています。 全国16店舗の店頭ドリンクの販売データと、気象庁の日ごとの気温をつなげて、「アイスの杯数がホットを上回るのは最高気温が何...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "県の古いExcel（xls）をxlrdで読む：「20,000～36,000」の共益費と「非該当」の食費の扱い",
+      "url": "https://zenn.dev/hisyou_system/articles/aec38047528e97",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T10:51:43Z",
+      "description": "サービス付き高齢者向け住宅（サ高住）の月額を、市町村ごとに調べられるツールの神奈川県版を作りました。 老人ホーム費用チェック 神奈川県版 元のデータは、神奈川県が毎月更新している「県内サ高住一覧」です。 配られているのは拡張子が .xls の古い形式のExcelで、371件の住宅が載っています。 この記事では、このファイルを読み込んで月額を出すまでの手順と、決めごとにしたところを書きます。 pan...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Decision Model『Quyet』をGoogle ColabのCPUで試す：英語と日本語で質問に役立つ資料を選ぶ",
+      "url": "https://zenn.dev/nakanishitf/articles/dd04304f57b0c3",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T09:45:37Z",
+      "description": "これまで、Google ColabでいくつかのDecision Modelを試してきました。 Clefで画像の中の猫を判断する例など、画像や音声を入力するモデルも取り上げました。 今回は文章に戻り、質問に役立つ資料を選ぶ処理を試します。 例えば、社内マニュアルで「パソコンを交換したので、二段階認証を設定し直したい」と検索します。 検索結果には、パスワードを忘れたときの手順や、パソコンの購入申請も出...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「Pythonは型がないんですか？」と聞かれたら",
+      "url": "https://zenn.dev/riko111/articles/35953a4c6cb9bf",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T09:09:43Z",
+      "description": "この記事は無謀なひとりアドベントカレンダー企画「Riko111 Advent Calendar 2026」の4日目の記事です。 Pythonを使ったデータ分析や機械学習といった研修は最近人気です。 そして、Pythonは比較的簡単な言語だと言われることが多いので、他のプログラミング言語経験をお持ちの方が、「Pythonの基本文法が分かる」という前提のコースを、Python今日初めて書きますー、なん...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DuckDBでParquetを日付順に書くと、範囲検索はどこまで速くなる？",
+      "url": "https://zenn.dev/chando_ra/articles/duckdb-parquet-row-group-order",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T08:28:08Z",
+      "description": "1年分の売上を1本のParquetに保存して、あとから「7月1日だけ」の売上を集計するとします。書き出す前に日付順に並べておくと、この検索はどれくらい変わるのでしょうか。ソートに時間がかかるので、何回読むなら元が取れるかも気になります。 DuckDB 2.0.1で約299万行を使って測ると、1日分の集計は 18.36 msから1.84 ms になりました。30日分でも差が出ましたが、全期間ではほぼ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "構内 PHS の電話帳を Mac で読み書きしたい（3）電話帳転送の会話を解読する",
+      "url": "https://zenn.dev/wakimichidev/articles/um7700-phonebook-3-protocol",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T07:16:14Z",
+      "description": "この回は、Zenn の 24 時間あたりの投稿数の上限に当たったため、第 1 回・第 2 回より 1 日遅れての公開になりました。 OKI の構内 PHS 子機 UM7700 の電話帳を、Mac から読み書きできるようにした記録の最終回です。 前回までで、電話機と Mac のあいだに送る線と受ける線がそろい、電話機が 122500 baud で、行の末尾にバイトの和を付けて話すことが分かりました。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AST × 2段階LLMでFastAPI/Djangoの認可漏れ（BFLA/IDOR）を自動検知するSASTツール「authz-audit」",
+      "url": "https://zenn.dev/atto_t/articles/fbf9aee7aa4cb8",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T05:35:20Z",
+      "description": "Python 製 Web API（FastAPI / Django / Flask 等）の 認可漏れ（BFLA / IDOR / CWE-862） を自動検知する静的解析（SAST）CLI ツール authz-audit を MIT ライセンスで OSS 公開しました。 実際に複数の OSS プロジェクトに対してこのパイプラインを動かした結果、GitHub Security Advisory（GH...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "uvicorn を UNIX ソケットで使うとき、systemd 再起動後に接続が拒否される理由を計測で切り分ける",
+      "url": "https://zenn.dev/pavoai_notes/articles/a72af61855e0ae",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T05:10:30Z",
+      "description": "uvicorn を UNIX ソケットで起動していると、systemctl restart のあと数秒間だけ接続が拒否されることがあります。プロセスは 1 秒以内に置き換わるのに、Stop が「高速に終わった」ように見えるだけで、実際にはシャットダウンフックが最後まで走っていない、というパターンです。 uvicorn app:app --uds /run/app.sock --workers 2 ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMの「判断」をPythonコードに分離する：f_v5実装と公開反例4件の検証",
+      "url": "https://zenn.dev/gospel/articles/ilang-fv5-validator-and-empirical-gaps",
+      "site": "Zenn(Python)",
+      "published": "2026-12-04T04:40:48Z",
+      "description": "自律型 AI エージェントを本番環境に組み込むとき、最も厄介なのは「プロンプトで安全ルールを書いたのに、モデルが自分で例外を正当化して実行してしまう」問題です。 オープン仕様 iLang v5.1.3（github.com/ilang-ai/ilang-spec、MIT ライセンス、Concept DOI 10.5281/zenodo.21821452）は、この問題に対して**「LLM は状況を数...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "SQLiteで重複した商品コードを調べる：SELECTだけで件数を確認",
       "url": "https://zenn.dev/wenlo/articles/59c3a07d40b397",
