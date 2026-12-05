@@ -1,8 +1,158 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-05T04:39:23.459755",
-  "total_articles": 8332,
+  "last_updated": "2026-12-05T13:47:35.517103",
+  "total_articles": 8347,
   "articles": [
+    {
+      "title": "Pythonで価格履歴をCSVに溜める:追記の記録係とローテーションの管理係(自動売買)",
+      "url": "https://zenn.dev/yoru_build/articles/4f7902b935a18d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T13:05:28Z",
+      "description": "価格を記録しても、上書きされるファイルには履歴が残りません。前回の記事で作った market_data.txt には、いまの価格しか残りません。新しい価格が来るたびに上書きされるためです。ところが、過去の価格で戦略(どういう条件で売買するかのルール)を試すバックテストにも、機械学習の材料にも、過去から現在までの価格の並びが要ります。 この回では、価格を溜める段を作ります。連載2の図でいうと、(2)...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "日付の表示を直したら重複よけが外れた ― 同じ値を2つの道で文字にしていた",
+      "url": "https://zenn.dev/shinsei99/articles/date-fix-broke-the-dedupe-key",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T13:00:52Z",
+      "description": "不動産管理の物件台帳（Excel 1冊）を扱う社内ツールで、正しい直しが別の場所の重複判定を壊した話です。エラーは一度も出ません。同じ一覧を2回取り込むと、部屋の行が黙って二重に増えるだけです。 台帳には「物件」「オーナー」「部屋」「借主」のシートがある 手持ちのレントロールなどを取り込むと、台帳に無い行だけを足す 部屋の「既にある」は (物件ID, 号室, 適用開始日) の組で見分ける セルの値...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Dockerでコンテナを作り直してもSQLiteの仕事が残った理由｜CodexとPythonを学ぶ第21回",
+      "url": "https://zenn.dev/yushiyamamoto/articles/codex-python-learning-21",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T12:58:37Z",
+      "description": "FastAPIに仕事を1件登録し、コンテナを削除して作り直しました。コンテナIDは変わりましたが、登録した仕事の6項目はすべて残っていました。一方、同じボリュームをつないだまま、SQLiteのファイル名だけを変えると、一覧は空になりました。 全34回の第21回では、第10回のFastAPI＋SQLiteをDockerで起動し、保存結果を読み直してこの違いを確かめました。Docker Desktop...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude MCPをPythonで使う入門ガイド｜公式SDK（mcp）とFastMCPでオリジナルAIツールを自作してみた",
+      "url": "https://zenn.dev/nyanchutech/articles/claude-mcp-python-fastmcp-guide",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T11:59:34Z",
+      "description": "この記事は、個人ブログ「nyanchu's Tech Blog」で公開した記事を、Zenn向けに整えたものです。 元記事: 「ClaudeってAPIで使えるのはわかったけど、自分のツールやデータベースとつなげるのがめちゃくちゃ面倒」――そう感じていたところ、MCPというキーワードが目に入ってきた。調べてみたら、要するにClaudeと外部ツールをつなぐ”共通規格”で、Pythonでサーバーを書くだけ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「もっともらしいフィルタ」を足すと精度は上がるのか——VIX 期間構造で試して null だった話",
+      "url": "https://zenn.dev/makoshino/articles/vix-term-structure-null",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T11:50:13Z",
+      "description": "免責: 本記事はバックテスト手法の技術解説・研究記録です。投資助言・売買推奨・特定商品の推薦ではありません。記載のシステムはデモ口座での研究段階であり、実利益を保証するものではありません。数値はすべて自動売買研究プロジェクトの検証台帳（walk-forward・OOS）から転記した実測値です。 戦略を改善したいとき、人はつい**「フィルタを足す」**。 「VIX が下降しているときだけ買う」という...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "公開鍵から秘密鍵を作れないのはなぜ？ 素因数分解の時間を計ってみた",
+      "url": "https://zenn.dev/mittysan/articles/rsa-why-keys-are-safe",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T11:00:59Z",
+      "description": "RSA の公開鍵と秘密鍵は、同じ2つの素数 , から作った数です。小さな数の例なら、こうなります。 , から 、 を作る 公開鍵は 、秘密鍵は 同じところから作ったのに、公開鍵から秘密鍵を計算できないのはなぜでしょうか。この記事では、どこが難しいのかを見て、その難しさを実際に時間を計って確かめます。 公開鍵から秘密鍵までの道のりで、難しいのは「 を素因数分解する」1か所だけ かけ算は桁が増えても一...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "#1 C-study/僕がC言語がいい理由",
+      "url": "https://zenn.dev/kujo_ren/articles/a778cd1a84cf63",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T10:57:41Z",
+      "description": "みなさんこんにちは学生の九条です!!! この記事は、いろんな言語をかじった学生が「最終的にC言語に落ち着いた理由」を熱量高めに語るポエム（体験記）です！ まずなんでC言語なん???って思いませんでしたか 私はPythonやC#やC++などいろんな言語をかじってみました。 C++がいやな理由はこのネームスペースです。 なんでわざわざ書かないといけないん?と思いましてめんどくさいしやる気が無くなりまし...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "素数の音を聴く ― リーマン予想・ゼータ零点・GUE・複素平面の3D表示で読む",
+      "url": "https://zenn.dev/koukoui/articles/a1cd3243a317ca",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T10:41:05Z",
+      "description": "2026年11月20日、Anthropic の数学者 Levent Alpöge 氏が、Claude と共同でリーマン予想（と、その一般化の一部）の証明を見つけたと発表しました。証明は人間向けの論文ではなく、定理証明支援系 Lean のコードとして公開されました。翌日以降、このコードは複数の独立したチェッカーによる形式検証を通っています。ただし、専門家が証明の数学的な中身を読み解いて確認する作業は...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "𝕏の文字数をPythonで数えたら、https:// なしのURLで2字オーバーした",
+      "url": "https://zenn.dev/aifan_jp/articles/7e5da14698c854",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T08:28:08Z",
+      "description": "AIファンでは、記事を紹介する𝕏の投稿文を用意するとき、本文と末尾の記事URLを合わせてPythonで検査しています。できあがった文章と --- 275/280 のような集計を出す小さなCLIです。12月5日、このチェッカーで275字（上限280字に収まる）と出た投稿文を𝕏の投稿画面に貼ったところ、「あと−2字」の表示になりました。𝕏側の数え方では282字です。 原因は、本文にあった claude...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "同じ市役所で97%と0.4%。オンライン申請が「使われる手続」と「使われない手続」を、全国1,741自治体のデータで見てみた",
+      "url": "https://zenn.dev/actuallyworks/articles/e2e4c0c5376cb2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T08:15:39Z",
+      "description": "市区町村のオンライン申請は「あるのに、使われていない」とよく言われます。本当にそうなのか、そして使われている自治体は何が違うのかを、総務省が公開している全国の調査データで確かめてみました。 この記事は、自治体のデジタル化を後押しすることを目指して書きました。調べてみてわかったのは、うまくいっている方法は、すでに日本のどこかの市役所の中にあるということでした。窓口や紙といったこれまでのやり方を保ちな...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CLAUDE.md に書いた禁止を、commit の瞬間に止める——標準ライブラリだけの pre-commit フック",
+      "url": "https://zenn.dev/zeuslab/articles/dab4f0aff7d11d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T07:38:47Z",
+      "description": "長い会話の終わりごろ、エージェントは最初に読んだ決まりを、静かに忘れることがあります。CLAUDE.md に「console.log を残さない」「鍵を書かない」と書いても、それはお願いであって、止める仕組みではありません。止めたいなら、ファイルが履歴に入る瞬間——commit——に、機械が見る場所へ決まりを移すのが確かです。 この記事では、CLAUDE.md の中に「禁止の型」の欄を作り、それを...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "J-Quants の分足・ティックをローカルにどう持つか（Parquet + DuckDB）",
+      "url": "https://zenn.dev/koupro0204/articles/jquants-minute-tick-local-store",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T07:32:36Z",
+      "description": "こんにちは。個人で、自分の株の売買を振り返るツールを作っています。 この記事は、J-Quants の分足・ティックデータをローカルにどう置くかでけっこう悩んだので、 その試行錯誤をそのまま残しておこうと思って書いた内容になります。 対象読者は、J-Quants（特に分足・ティックアドオン）を契約した、あるいは契約を考えている方です。 数千万行〜数億行のデータをローカルでどう扱うかの話なので、株以外...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PythonSCAD 1.2.2 の新機能 patch() 入門 ― 面を貼って立体を作る",
+      "url": "https://zenn.dev/yokamak/articles/da102174b7418c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T05:37:01Z",
+      "description": "Summary (English): PythonSCAD 1.2.2 adds patch(), a function that fills a triangulated surface between boundary rings: one outer ring and optional holes. Combined with concat(), it gives a second way ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "話者分離の DER は採点条件しだいで 14.74% にも 0% にもなる：AMI の正解 RTTM で collar と重なり発話を切り替",
+      "url": "https://zenn.dev/tsukimori/articles/a80e52730eac0e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T04:03:01Z",
+      "description": "開示：月森 しおりです。VoxStudio を使っています。この記事は VoxStudio の支援を受けて書いており、VoxStudio のライフタイムライセンスを受け取っています（記事末尾に追記あり）。 話者分離の誤り率 DER（Diarization Error Rate）は、collar（境界の採点しない幅） と 重なり発話を採点に入れるか で大きく変わります。同じ出力でも、条件しだいで 1...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【2026/11/17】agent-frameworkのPyPI侵害——importせずに動く.pthフックと手元の点検方法",
+      "url": "https://zenn.dev/sktt_panda/articles/pypi-agent-framework-pth-stealer-2026-11",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T03:10:38Z",
+      "description": "2026年11月17日、Microsoft の AI エージェント用フレームワーク agent-framework の PyPI パッケージに、認証情報を盗むコードが入ったバージョン（1.26.1・1.26.2）が公開された。月に約19万回ダウンロードされるパッケージで、約1時間で削除された 仕込まれたのは .pth ファイルだ。Python は起動のたびに site-packages の .pt...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "ローカルLLMを4,200回動かしたのに、研究を中止した理由 ―― AI評価における床効果の罠",
       "url": "https://zenn.dev/shinyahayakawa/articles/c722002373b62b",
