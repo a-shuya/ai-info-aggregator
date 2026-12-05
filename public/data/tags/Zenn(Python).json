@@ -1,8 +1,118 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-05T13:47:35.517103",
-  "total_articles": 8347,
+  "last_updated": "2026-12-05T21:36:07.207218",
+  "total_articles": 8358,
   "articles": [
+    {
+      "title": "AI画像のC2PA来歴をPythonで確認する：iTXtと署名順序の落とし穴",
+      "url": "https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T20:07:34Z",
+      "description": "生成AIの画像を納品されて「これは本当にそのモデルが生成したのか」を確かめたい。ところが確認の実務は、ビューアで開いて終わりではありません。どの層に何が書かれていて、誰が署名し、どの順序で書き込まれたのかを読めないと、確認したつもりで何も確認できていません。 PNG の中には最低 2 種類の来歴が同居します。発行者が署名した C2PA マニフェストと、生成要求・判定を自分で残すテキストチャンクです...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "前回の記事に載せた文字化け、実はバイトが足りていなかった",
+      "url": "https://zenn.dev/tough913/articles/99b254f71dfbda",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T16:09:46Z",
+      "description": "前回の記事で、UTF-8 を Windows-1252 / Latin-1 として読んだ文字化けの例に、こう書きました。 この ãã¹ã は、実はバイトが足りていません。「テスト」は UTF-8 で 9 バイトですが、ãã¹ã から読み取れるのは 4 バイト分だけです。残りの 5 バイトは画面に出ないまま消えていました。 しかも前回は「Windows-1252 / Latin-1」とひとまとめにし...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonで構築する9波長光照射量バリデータとfacts.json仕様ゲート",
+      "url": "https://zenn.dev/getrecovana/articles/28cc0e2015cb29",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T15:45:51Z",
+      "description": "ハードウェア製品のスペック表やECサイトを静的生成するとき、価格改定や光学パラメータの転記ミスは大きな障害になります。本記事では、Python標準ライブラリのみで構築した光学エネルギー密度（J/cm2）検証ロジックと、facts.json単一ソースからのllms.txtシリアライズ手法を解説します。 対象としたのは、460〜1,060nmの9波長LEDパネルおよび4波長シリコンマスクの実稼働カタロ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonとpandasで価格を1分足に集計し、EMA・RSI・MACDを計算する(自動売買)",
+      "url": "https://zenn.dev/yoru_build/articles/3f947cc5e026db",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T15:45:21Z",
+      "description": "前回の記事で、価格を price_history.csv に溜める段を作りました。ただ、時刻と価格の並びだけでは、「いまの価格は最近の平均と比べて高いのか」「上げと下げでは、どちらの勢いが強いのか」は読み取れません。そこで、並びから計算して作る目印が指標でした。前回の終わりに書いたとおり、指標の計算も機械学習も、材料はこのファイルの並びです。 この回では、価格の並びを指標に変える段を作ります。連載...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code を Python から「関数」として呼ぶ：claude -p で JSON Schema どおりの出力を得る",
+      "url": "https://zenn.dev/zyunn93/articles/c36a2a671ee63f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T15:19:29Z",
+      "description": "Claude Code は対話して使うツールですが、claude -p（ヘッドレスモード）を使うと、Python から関数のように呼び出して、決まった形の JSON を受け取ることができます。 私は日本株デイトレードの売買判断を Claude にさせる検証システムを作っていて、バックテストのたびに判断を数百回呼び出しています。そこで、Claude Code を「判断を返すだけの関数」として使う方法...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "証拠の「手掛かり」と「決定結果」を混同しないためのグラフスキーマ",
+      "url": "https://zenn.dev/lmlegalmark/articles/8affcb1f123404",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T14:36:39Z",
+      "description": "調査で見つけた関係と、行政機関が下した結論は、同じ種類のエッジではありません。TATUUM の中国商標事例では、不使用取消手続の使用資料が関連主体の調査につながり、その後、第18類登録第17254873号について無効決定が報告されました。二つの意味をデータ上でも分離します。 ここで reported_lead は「資料が調査の端緒になった」という意味です。「その資料だけで登録が無効になった」とは表...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントの切り戻し、いつまでに決める？ ― 処理件数と担当者数から判断期限を逆算する",
+      "url": "https://zenn.dev/agent_dev_field/articles/8e6bbccad512ae",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T14:28:52Z",
+      "description": "15時までに95件の注文を受注登録する必要があります。AIエージェントが順調に登録を進めていたとしても、途中で問題が見つかったら、何時までに人の手入力に戻すと決めれば間に合うでしょうか。 「問題があれば切り戻す」とだけ決めていても、戻すための時間が足りなくなるかもしれません。 noteの記事「テスト合格でも本番移行を見送るとき、決め手は「不具合の数」ではない」では、本番移行時の切り戻しの判断期限を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonの型システムとオブジェクト指向設計：規範的AIエージェントの基礎",
+      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-03",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T14:23:29Z",
+      "description": "LogicKitの第3回です。第1回で有限モデルによるOWPの意味論を実装し、第2回で開発環境の設定を整備しました。今回は、その推論機構をエージェントから利用するために、Pythonの型ヒント、データクラス、Protocolを用いた設計を行います。 ソースコード：normative_ai/agent.py エージェントが行為候補を生成する機能と、その候補を規範に照らして評価する機能は異なります。L...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PythonによるAI研究開発環境の構築：uv・pyproject.toml・Ruff",
+      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-02",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T14:23:16Z",
+      "description": "LogicKitの研究開発記録、第2回です。第1回では、最弱許可としての義務（OWP）の有限モデルをPythonで実装しました。今回は、その実装を継続的に発展させるための開発環境を設計します。 AI研究開発では、コードが一度動くことと、別の環境でも同じ手順で動くことは異なります。依存ライブラリのバージョン、Pythonのバージョン、実行手順、評価用データなどを管理しなければ、実験の失敗がアルゴリズ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Valenfind (TryHackMe: lafb2026e10)",
+      "url": "https://zenn.dev/takumiooo/articles/510778e907f7e6",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T14:20:56Z",
+      "description": "ターゲットは TryHackMe のルーム Valenfind（lafb2026e10、ターゲット IP: 10.146.171.254）であり、Ubuntu Linux 上で Python 3.12.3 および Werkzeug 3.0.1（Flask ベース）を用いたマッチング Web アプリケーションがポート 5000/tcp で稼働している環境である。本チャレンジの目標は、アプリケーション...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "何日も先まで予測すると誤差はどう増える？ 多段階予測の再帰型と直接型を比べる",
+      "url": "https://zenn.dev/salesanalytics/articles/30f7570f18beb5",
+      "site": "Zenn(Python)",
+      "published": "2026-12-05T13:56:21Z",
+      "description": "在庫の手配や人の配置を考えるときは、明日だけでなく、2日先、3日先と何日も先まで予測したいことがよくあります。これを「多段階予測」と呼びます。やり方は大きく2つです。 再帰型：明日を予測するモデルを1つ作り、くり返し使う 直接型：1日先用、2日先用……と、先の日ごとに別のモデルを作る この記事では、倉庫の出荷数の時系列データで2つのやり方を比べた要点を、コンパクトにまとめます。結論は次の3つです。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Pythonで価格履歴をCSVに溜める:追記の記録係とローテーションの管理係(自動売買)",
       "url": "https://zenn.dev/yoru_build/articles/4f7902b935a18d",
