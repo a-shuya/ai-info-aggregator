@@ -1,8 +1,148 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-06T10:58:50.153921",
-  "total_articles": 7916,
+  "last_updated": "2026-12-06T19:11:07.571007",
+  "total_articles": 7930,
   "articles": [
+    {
+      "title": "【KaniVolcanoEngine】LLMに自作ゲームエンジンでローグライクゲームを作らせる",
+      "url": "https://zenn.dev/otinpan/articles/4a134b7eb3a2f3",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T11:27:27Z",
+      "description": "Rust・Vulkan・ECSを採用した自作ゲームエンジンKaniVolcanoEngineを使って、PlanetPlanetPlanetというローグライクゲームを制作しました。 PlanetPlanetPlanetは、惑星から惑星へ移動しながら敵を倒し、スキルを獲得してプレイヤーを強化しながら、惑星系の中心にある恒星を目指すFPSゲームです。 今回の開発では、ゲームのコードをすべてLLMエージェ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMのTemperatureをSoftmaxの数式から理解する",
+      "url": "https://zenn.dev/jun_design/articles/llm-softmax-temperature",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T09:19:05Z",
+      "description": "Temperatureは直訳すると温度だし、 温度が高ければ分子は活発に動き、ランダム性が増す…。 みたいなイメージで考えていました。 Softmaxの式に登場するので、式からもう少し掴んでみたいと思いました。 TemperatureはSoftmax関数の指数部に係数として作用し、Logit間の差を調整します。 は正の値であるため、Logit同士の大小関係は変わりません。 Logitsは、各トーク...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SQLを実行せずにLLMへ渡したら、判断精度は上がるのか？",
+      "url": "https://zenn.dev/shinyahayakawa/articles/1e171c8bab87b5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T07:52:39Z",
+      "description": "SQLは、データベースから必要な情報を取り出すために使われます。 では、SQLを実際には実行せず、LLMへの指示としてだけ使った場合にも意味があるのでしょうか。 例えば、次のようなSQLです。 データベースに対して実行するのではなく、このSQLと対象となるデータをLLMに渡し、該当するIDを選ばせます。 日本語で同じ条件を伝えた場合と比べて、より正確な判断ができる可能性はないのでしょうか。 今回は...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "1つの質問を13のAIに聞く実験・第2弾:AIチーム編成とオーケストレーション【最終回: 統合したAIチーム設計と、採用する順番】",
+      "url": "https://zenn.dev/mt_yutto/articles/86b4aa11427da8",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T07:24:21Z",
+      "description": "第1回で実験のやり方を、第2回で13件の回答比較を書いた。最終回は考察と、元の質問への答えの総和である。一番の成果である最終集計表は、この記事の最後に置く。 13者の回答は、骨格が一致した。台帳を唯一の正本にする、成果物はファイル＋共通形式で受け渡す、Web UIは主経路に置かない、重要な役割の利用枠は予約する。前回の「検証の設計」でも骨格は一致したが、今回は割れ目もはっきりしていた。 割れたのは...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "生の文は手元のLLMにだけ見せる ― クラウドAIに貼る前の伏せ字で、漏れる名前を35か所から2か所に",
+      "url": "https://zenn.dev/viewsengineer/articles/fuseru-local-llm-names",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T06:56:27Z",
+      "description": "議事録をAIに貼る前に電話番号やメールアドレスを伏せても、名前はよくすり抜けます。 「森」と「林」は、次の打ち合わせに呼ぶ人の名字です。名前には、電話番号のような決まった形がありません。私が作った伏せ字のページ「伏せる」は、番号の形や「〜さん」のような手がかりを探すルールで伏せるので、この2人を素通りさせます。私が中身を見ていない75件のテスト文では、伏せそこねた所の8割が名前でした。 名前かどう...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントに「嘘のベンチマーク」を書かせない2層ガードレール実装（Python × Antigravity Skills）",
+      "url": "https://zenn.dev/hissan1983/articles/advent-agent-two-layer-guardrails",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T06:38:39Z",
+      "description": "AIエージェントに技術検証から記事ドラフト作成までを任せる場合、プロンプトの指示だけでは次の3つの事故が起きやすくなります。 数値のハルシネーション：実測していない速度（tok/s）や VRAM 使用量を補完して表に書いてしまう ローカル環境・秘匿情報の漏洩：記事や実験コードに OS のユーザー名入りパスや API トークンが混入する 無断リソース消費・誤公開：数十 GB のモデルを勝手に oll...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカル LLM の Qwen4 に絵のまちがい探しをさせたら、考えるモードで「正しい」と言えた",
+      "url": "https://zenn.dev/lecto/articles/7065a47e66085f",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T06:18:13Z",
+      "description": "canvas で 2D のアニメを描いていると、入れ物と中身の重なりの順をまちがえることがあります。小さな画面ではほとんど見えないので、画像を読める LLM に見てもらえたら助かります。 ところが、画像を読める LLM に「まちがいはないか」と聞くと、正しい絵まで「まちがい」と答えることがよくあります。前回の記事で、同じテストをローカル LLM の Bonsai (Ternary Bonsai 2...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "`harness-eval:harness-review` から正しいハーネス像を学ぶ",
+      "url": "https://zenn.dev/hctaw_srp/articles/ab6f1507c8783f",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T06:15:38Z",
+      "description": "一部情報整理に関してはLLMの力を借りています。ご了承下さい。 正しく整備されたハーネスとは一体何か、なかなか物差しになるチェックツール等が無く地味に困っていたのですが、Red Hatコミュニティで作られている harness-eval なるツールを先日発見しました。 試した限りは特に harness-review がニーズに合致した評価をしてくれる印象ですが、チェックの妥当性をちゃんと確認した上...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "話題のChatMateの添付攻撃をOpenClawで試してみた (2) shadowing 対策を追加",
+      "url": "https://zenn.dev/petittomato/articles/openclaw-attachment-read-vs-execute",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T05:54:41Z",
+      "description": "この記事は、AIエージェントを活用して仕事の効率化を図っているのだけど、セキュリティにも興味がある人に向けたものです。OpenClawを実験台に、何が起きたか、なぜエージェントの判断では止まらないか、どこまでならAIに頼めるかを書きます。 前回の記事（話題のChatMateの添付攻撃をOpenClawで試してみた）では、ChatMate型の添付攻撃をOpenClawで試し、DeepSeekがどの条...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM Wiki のニュース収集からスマホ閲覧まで、Grok Bot と Muse の Space 機能で試してみた",
+      "url": "https://zenn.dev/biscuit/articles/llm-wiki-muse-grokbot-trial",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T05:32:50Z",
+      "description": "これまで私は、AI・テクノロジー系のニュース収集と知識蓄積の仕組み「LLM Wiki」を、Claude Code の Routines + Obsidian + GitHubリポジトリ（Git） という構成で回してきました。GitHubリポジトリにMarkdownファイルを置いてGitで管理し、定期実行の Claude Code の Routines で収集・蓄積して、読むときは Obsidian...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Jetson Orin Nano のローカルLLMに、スマホからどこでも：Ollama・Lemonade × ISEKAI Link",
+      "url": "https://zenn.dev/seera/articles/e4125f82a7ca80",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T05:04:31Z",
+      "description": "私たちセーラ・ネットワークスは、NVIDIA Jetson Orin Nano の上で Ollama を使ってローカル LLM を動かし、それを自社の ISEKAI Link でスマートフォンからどこでも使えるようにする取り組みを進めています。 ローカル LLM の良さは、モデルもデータも自分の手元に置いたままにできることです。一方で、家やオフィスの外に出た途端に使えなくなるという弱点があります。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "open-weightモデルに、マネージドAPIの保護は付いてこない",
+      "url": "https://zenn.dev/heftykoo/articles/7d52d1a26b16a1",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T04:20:27Z",
+      "description": "マネージドAPIで使っていたモデルの重みが公開されたので、自前のサーバーへ移すとする。「同じモデルを社内で動かすのだから、保護も同じか、それ以上だろう」と考えたくなる。 だが、入力を保存しないというサービスの方針は、重みに埋め込まれているわけではない。入力をどこに残すか、誰がアクセスできるか、エージェントがどこへ書き込めるかは、置き場所を変えただけでは決まらない。 open-weightモデルの採...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PDFを「GUIで手直しできるMarkdown」へ。ローカルLLMで動く変換ツール pdf2md を作った",
+      "url": "https://zenn.dev/solab/articles/4dc54c19635886",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T03:15:10Z",
+      "description": "論文や資料のPDFを、もっと扱いやすいMarkdownやHTMLの形で手元に置いておきたい。これが出発点でした。 論文にとって数式や図表は本文と同じくらい重要です。これらまで含めてMarkdownにできれば、資料の収集や保存がぐっと楽になります。Obsidianで読み返したり、全文検索したり、LLMに渡したりするのも簡単です。 そこで、Vision LLMでPDFをMarkdownに変換し、その結...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RAM 16GB・VRAM 4GBのWindowsノートで『ローカルAI社員』を作ろうとして分かった、小型LLMの限界と設計のピボット",
+      "url": "https://zenn.dev/colorfulwave/articles/477a5284702f0e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-06T03:14:21Z",
+      "description": "「NDA対象の会議録や社内PDFを一切クラウドに出さず、手元のWindowsノートPCだけで文字起こし・OCR・過去資料の横断検索・定型業務まで完結させたい」 この要件でローカルAIアプリ（LocalStaff AI）およびそのワークフロー基盤（local-ai-employee）を開発する中で、理論上はいけそうに見えて、実機で試すとそのままでは使えない設計に何度もぶつかりました。 本コンテストは...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Claudeの代わりになるモデルづくりを、Claudeに頼れるか？",
       "url": "https://zenn.dev/keiji_ai_japan/articles/84e5f4d08801c3",

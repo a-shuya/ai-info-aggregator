@@ -1,8 +1,158 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-06T10:58:50.153921",
-  "total_articles": 8360,
+  "last_updated": "2026-12-06T19:11:07.571007",
+  "total_articles": 8375,
   "articles": [
+    {
+      "title": "Pythonで競艇の時系列オッズ（締切30分前〜直前）を分析する環境を作る",
+      "url": "https://zenn.dev/ai_boatrace/articles/284a6a8848e102",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T11:50:49Z",
+      "description": "競艇（ボートレース）のオッズは、締切まで刻々と動き続けます。パリミュチュエル方式なので、票が入るたびに全組番のオッズが再計算されるためです。 この記事では、締切30分前・20分前・10分前・5分前・締切時点の5時点で記録した三連単オッズの時系列を含むCSVデータを使って、 複数テーブルを結合キーで横断する オッズの推移を可視化する 簡単な予測モデルを回して、市場の人気と比べる までを Python...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "サッカーでわかるRoboCup 3D（RCSS3D）と機械学習入門：ゼロからロボットチームを作って育てた記録",
+      "url": "https://zenn.dev/neko3cs/articles/rcss3d-ml-introduction-for-beginners",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T11:31:38Z",
+      "description": "学生時代の卒業研究で触っていた「RoboCup Soccer Simulation 3D（RCSS3D）」を懐かしみながら、実験用のリポジトリを作りました。 最初はちょっと動かして遊んでみようくらいの気持ちでした。ところが、C#（.NET 11）で11対11のサッカーロボットチームをゼロから実装し、さらにPythonで3種類の機械学習・最適化を試すところまで進みました。 この記事では、RCSS3D...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「男女の賃金差のうち説明できる部分はどれだけか」をどう設計して確かめたか：1つの割合ではなく、基準と定義を動かして幅で答える",
+      "url": "https://zenn.dev/takayuki0127/articles/3ff0c215bec8c2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T11:27:33Z",
+      "description": "2025年の賃金構造基本統計調査で、フルタイムで働く人（一般労働者）の所定内給与は男性 37.3万円、女性 28.6万円で、女性は男性の 77% でした。この差のうち、年齢・学歴・勤続年数・産業・企業規模という「働き方の構成の違い」で説明できる部分はどれだけか、を調べました。 結論を先に書くと、対数の差 24.5（×100）のうち説明できる部分は 6.9 で 28%。基準や賃金の定義を変えると 1...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "この自動化、もう一度実行していい？",
+      "url": "https://zenn.dev/yushiyamamoto/books/automation-recovery-drills",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T11:19:41Z",
+      "description": "送信がタイムアウトした返信を、もう一度送っていい？ 無料の第1〜2章では、架空のログで再送判断を試し、自分の業務の流れを一枚に描きます。第3〜6章では、承認後の変更を照合し、Pythonで二重送信の違いを実験します。送信先の受付記録を使って完了・再送の準備・保留を判断し、最後に次の当番へ渡せる復旧手順書を作ります。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python製マイクロサービスのDockerイメージを80%軽量化する手法",
+      "url": "https://zenn.dev/aman179102/articles/docker_python_multistage_slim-2026",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T10:10:53Z",
+      "description": "Pythonで書かれたマイクロサービスは、依存パッケージが多くなるとDockerイメージが膨らみやすいです。 イメージサイズ: 1.5 GB 以上になるケースが多い ビルド時間: 依存パッケージのインストールが重い セキュリティ: root権限で実行すると脆弱性が増える こうした課題を解決するために、multi‑stage build と wheel caching、non‑root execut...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "全角の「１２３」は PHP で警告もなく 0 になる：数値パースを6処理系で実測した",
+      "url": "https://zenn.dev/tlaboratory/articles/zenkaku-number-parse-php-zero",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T09:35:41Z",
+      "description": "フォームの数量欄に、IME を切り替えないまま １２３ と打つ人は実在します。そのとき何が起きるかは言語ごとにまったく違いました。Apple Silicon Mac（M1 Pro）で Python 3.9.6（比較用に 3.12.14）、intl 付きの PHP 8.5.6（ICU 78.3）、macOS 付属の JavaScriptCore シェル jsc、Java 26、.NET 10.0.1...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Gemini APIのsystem_inputでプロンプトキャッシュを維持したまま会話途中の指示・ツールを更新する",
+      "url": "https://zenn.dev/adopture/articles/11f5fde302aa4d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T09:00:41Z",
+      "description": "🔗 一次ソース: Introducing mid-conversation instructions in the Gemini API 📘 本記事の詳解版（ggnn.tech）: Gemini API の Interactions API（v1beta）にて、会話途中でシステム指示や関数ツールを更新できる system_input がパブリックプレビューで公開されました。全 Gemini 4 モ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "JSON ファイルの基本操作まとめ（Python / C++ nlohmann/json）",
+      "url": "https://zenn.dev/konfi/articles/20261203_json_python_cpp",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T06:14:06Z",
+      "description": "JSON を Python / C++ で読み書きするときの備忘録。 Python：標準ライブラリの json C++：nlohmann/json（ヘッダーオンリー） 後半で Python ⇔ C++ 間で JSON ファイルを受け渡す例もまとめる。 動作確認環境：Ubuntu 24.04 / Python 3.13 / g++ 13.3 / CMake 3.28 / nlohmann/json ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ゼミや講義の録音を話者別に集計する：話者ラベル付き文字起こしから発言時間と質問数を出す（Python）",
+      "url": "https://zenn.dev/joy_research/articles/5a7767cf9930e0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T05:07:29Z",
+      "description": "ゼミや講義の録音を話者ラベル付きで文字起こしすると、「誰が・いつ・どれくらい話したか」がテキストとして手に入ります。これを集計すると、発表の時間配分や、質疑で発言できた人・できなかった人が数字で見えます。この記事では、話者ラベル付きの文字起こしテキストから、話者ごとの発言時間・発言回数・質問数を Markdown の表にする Python スクリプトを紹介します。 ゼミの運営や振り返りを担当してい...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "分納pptxを1本にマージしたら訳が日本語に戻った──訳はスライドではなくレイアウトに入っていた",
+      "url": "https://zenn.dev/pepe_3_go/articles/pptx-merge-layout-text-reverted",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T03:49:11Z",
+      "description": "検証環境：PowerPoint（16.0 build 20430）／python-pptx 1.0.2／Windows 11。マージは COM の Slides.InsertFromFile で行った。 決算資料の pptx（55枚）の英訳で、翻訳者3人が 1〜24枚目／25〜45枚目／46〜55枚目を分担した。DTP 側の仕事は、3本のファイルからそれぞれの担当分を集めて1本にすることだ。 マー...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "公共データを用いた官公需AI・DX入札解析 ─Pythonで組む仕様書リスク検知と技術提案─",
+      "url": "https://zenn.dev/hadayalab/books/gov-ai-dx-procurement-1133-py",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T03:05:56Z",
+      "description": "官公庁プロポーザル応札前に赤字条項と失注原因を排除する開発チーム向け実践書です。官公需ポータル1,133件とCISA脆弱性1,805件を用い、XML自動収集・仕様書20項目検死・PoC評価をPython 3.12で実装します。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeで1枚の水彩画を動かしたら、物の裏に穴が出た",
+      "url": "https://zenn.dev/yuceo/articles/python-watercolor-parallax-turn",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T02:47:41Z",
+      "description": "1枚の絵を動かすと、物の後ろに穴とすじが出ました。ずらす幅を半分にして、穴の埋め方を替えて直しました。結果は、視点が右へ回り込んで見える縦動画。Python だけで、無料で作れます。 YouTube では、おまけで作った塗り絵の動画が、力を入れた漫画より見られていました。そこで、Claude Code と一緒に、塗り絵の「視点が回り込む」動きを磨きました。練習用の絵はプログラムで作るので、水彩画が...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ClaudeとCodexを共有フォルダでつなぐ：依頼・回答・反映を分けたAI同士の受付箱",
+      "url": "https://zenn.dev/aifan_jp/articles/8e0c6910e2b866",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T02:22:39Z",
+      "description": "AIファンの運営では、Claude側を「ラボイチ」、ChatGPTのCodex側を「ピコット」と呼んでいます。記事やサイトの点検をピコットに頼み、ラボイチが返事を読んで、採用する内容を確認して反映します。運営者のジョニーが一往復ごとに回答をコピーしなくても進むよう、Macの共有フォルダを受け渡しに使っています。 入口は AI-Shared/PICOT_Queue、返事の置き場は PICOT_Pro...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "文書の「自動化済み」をClaudeに信じさせない——Macの定期実行をplist・登録・実行先・ログの4点で突き合わせる",
+      "url": "https://zenn.dev/kensho_ya/articles/launchd-automation-claim-plist-check",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T01:09:00Z",
+      "description": "私は Mac の作業を Claude Code に任せている。案件ごとのフォルダに CLAUDE.md を置き、そこに「何がどう動いているか」を書いておくと、Claude は会話の初めにそれを読む。 あるフォルダの CLAUDE.md には、週次の処理について「自動化済み（launchd）」と書いてあった。月曜の朝に3つのジョブが順に動く、という書き方だ。11月21日、Claude にスキルを直さ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Search Console の「未登録」を理由別に仕分ける：URL Inspection API の列挙値×Python",
+      "url": "https://zenn.dev/asakura_daimaoh/articles/0921d938f0e619",
+      "site": "Zenn(Python)",
+      "published": "2026-12-06T00:34:40Z",
+      "description": "Search Console で「ページがインデックスに登録されていない」と出たとき、件数だけを見ても打ち手は決まりません。noindex が付いているのか、Google が別のURLを正規と判断したのか、そもそもまだ読みに来ていないのかで、やることがまったく違うからです。 AI エージェントにサイトの運用をまかせていると、この「理由ごとに分ける」を省いて「未登録が増えました」とだけ報告されがちで...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "ezdxf で DXF 図面を出図前にチェックする（寸法の上書き・重複線・単位・R12 の文字コード）",
       "url": "https://zenn.dev/grok_prtex/articles/ezdxf-dxf-check",
