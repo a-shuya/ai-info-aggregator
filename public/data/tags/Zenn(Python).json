@@ -1,8 +1,128 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-07T09:58:28.237433",
-  "total_articles": 8402,
+  "last_updated": "2026-12-07T23:45:01.821563",
+  "total_articles": 8414,
   "articles": [
+    {
+      "title": "Cloud Run のビルドコンテキストを 761MB → 0.8MB に削減し、Cloudflare の古いキャッシュ事故を防いだ実践メモ",
+      "url": "https://zenn.dev/purple_maple/articles/4f0f41c0a7ce3f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T22:06:31Z",
+      "description": "個人開発で 10 個以上の静的サイトや軽量 Web アプリを Google Cloud Run + Cloudflare の構成で運用していると、ある日突然「デプロイが異様に遅い」「本番を更新したのに HTML や CSS が古いまま」という 2 大トラブルに必ず遭遇します。 実際、私のポートフォリオ兼ドキュメント基盤（ai-purplemaple.com）でも、Cloud Build の転送ソー...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自作のローカルAIエージェントにAgent Skillsを足したら、Qwen2.5-Coderだけ0回だった理由",
+      "url": "https://zenn.dev/eight_blog/articles/459268f336c7bc",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T21:44:22Z",
+      "description": "Claude Code などで使える「スキル」（Agent Skills・SKILL.md）を、llama-cpp-python で動かしている自作のローカル AI エージェントにも読めるようにしました。同じスキルを3つのローカルモデルに使わせると、Ministral 3 14B はほぼ毎回開いたのに、Qwen2.5-Coder 14B は 0 回でした。原因はモデルの賢さではなく、道具の呼び出し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "200戦を回し切らずに編成の1位を確定する：戦術AIの勝ち数に上下限を置く",
+      "url": "https://zenn.dev/kyusuya/articles/early-stop-team-ranking",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T20:30:34Z",
+      "description": "戦術RPGで、同じ敵100編成に対して味方の編成AとBを比べたい。全部回すと200戦だ。でも、知りたいのが「どちらが上か」だけなら、正確な勝率が分かるまで待つ必要はない。 決め手は、未実行の試合を予測しないことだ。むしろ、今の首位にとって一番不利な結果を残り全部に入れてみる。それでも首位が変わらなければ、そこで止められる。 敵の一覧を先に固定する。AとBを同じ敵に1回ずつ当て、勝利なら1点、敗北・...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Paint3Dで黄色いロボットを塗り直し、歩く姿を比べてみた",
+      "url": "https://zenn.dev/nakanishitf/articles/3091225e64747a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T15:01:10Z",
+      "description": "左のロボットは黄色い塗装がすっきりしている。 右は同じロボットなのに、額や胴体に使い込まれた機械のような表情がある。 Paint3Dで塗り直した方の使用感は面白い。 でも、歩き出したところを見ていると、私は左の方が好きだった。 歩行、走行、ジャンプの順。左右で同じ照明とカメラを使い、動作の再生位置を揃えた。ジャンプでは全身が入るように両側の画角を広げた。 前回の記事では、黄色いロボットのイラストを...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pistachio で宣言的にスキーマを管理しつつ FastAPI アプリを開発する",
+      "url": "https://zenn.dev/himkt/articles/e6f71b249f61a0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T15:00:07Z",
+      "description": "これは whywaita Advent Calendar 2026 8日目の記事です。今年 whywaita さんには日々 Hermes Agent やセルフホストの LLM について様々な議論に付き合っていただきました（ありがとうございました。来年もよろしくお願いします）。でも今日は FastAPI の話をします。 FastAPI 用に考えた宣言的なデータベース管理手法がいい感じだったので公開し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Remotion 4 × Three.js × librosa で「BGMビート同期3D縦動画」を自動量産するパイプライン構築",
+      "url": "https://zenn.dev/doyalore/articles/c3bcfb57d3b936",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T13:46:47Z",
+      "description": "個人開発の無料ブラウザゲーム DoyaLore（ドヤロア）（毎日5問のアニメ知識クイズ×3Dカード召喚RPG・日英対応）のプロモーション用ショート動画（1080×1920）を量産するにあたり、従来の Python PIL ベースのスクリプトから脱却し、Remotion 4 + Three.js + librosa を使った 「音ハメ3D動画自動生成パイプライン」 を構築しました。 本記事では、以下...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「郡」で切ると市が割れた — 所在から市区町村を正規表現で切り出す罠",
+      "url": "https://zenn.dev/shinsei99/articles/city-name-split-gun-trap",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T13:06:35Z",
+      "description": "登記簿の読み取り結果から、買取の案内状を送るための台帳を作る社内ツールがあります。 台帳には「市」と「所在」の列があり、登記簿の所在（1本の文字列）を頭で2つに切って入れます。 この切り出しで、2回続けて地名を割りました。1回目は町名にある「郡」の字、 2回目はその直しが、郡の名前にある「市」の字を割った形です。 都道府県を落としたあと、正規表現を3つの型の「または」で並べていました。 〇〇市〇〇...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PowerPoint のノートを台本にして、Amazon Polly と ffmpeg で講義動画を作る（Python）",
+      "url": "https://zenn.dev/akisawa_takashi/articles/e91518be679234",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T12:59:01Z",
+      "description": "教員として、高校生物（生物基礎）の授業資料を PowerPoint で作っています。各スライドの「ノート」には、授業で話す内容をほぼそのまま書いてあります。 これを Udemy の講義動画にしようと考えたとき、最初は「スライドショーを画面収録して、マイクで話す」つもりでした。ただ、収録計画を立ててみると、42 レクチャーを 183 本に分けて合計約 8 時間になりました。全部を録るのは現実的ではあ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "広告運用者のためのPython自動化 ── Google広告・Meta広告のAPIで日次集計・異常検知・週次レポート",
+      "url": "https://zenn.dev/asakura_daimaoh/books/80db8bde0f1084",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T12:26:27Z",
+      "description": "Google 広告 API（GAQL）と Meta マーケティング API（Insights）から、キャンペーン単位の日別の費用・CV を Python で取得し、媒体をまたぐ1つの日別テーブルに冪等に貯める仕組みを作ります。そのテーブルを使って、毎朝の費用急増・CVゼロ・CPA悪化・配信停止の検知と通知、月曜の今週/先週比較表の Excel 出力、AI に数字の解釈だけを任せる所見の下書きと数字...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "TypeScript × Next.js 入門：初心者でも迷わない環境構築からコンポーネント作成まで完全ガイド",
+      "url": "https://zenn.dev/nyanchutech/articles/typescript-nextjs-introduction-guide",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T11:59:31Z",
+      "description": "この記事は、個人ブログ「nyanchu's Tech Blog」で公開した記事を、Zenn向けに整えたものです。 元記事: フロントエンドの勉強を始めてしばらく経ったころ、「Next.jsをTypeScriptで書くといい」という話をよく目にするようになりました。ただ、いざ調べてみると情報が多すぎてどこから手をつければいいのかわからない。この記事は、そのときの自分と同じような状況にいる初心者の方に...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「平均寿命は2070年にどこまで延びるか」をどう設計して確かめたか：予測の数字より先に、過去の外れ方を測る",
+      "url": "https://zenn.dev/takayuki0127/articles/6ae79d037349e4",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T11:27:50Z",
+      "description": "日本の平均寿命は、2024年で男性 81.09年、女性 87.15年です。この先どこまで延びるのかを、死亡率の長期の動きから予測しました。 ただ、50年近く先の予測は、答え合わせができません。そこで問いを2つに分けました。 これまでの動きが続くとしたら、2070年の平均寿命は何年か 同じ方法を過去に使っていたら、どれくらい、どちら向きに外れていたか 先に答えを書くと、1は男性 88.3年・女性 9...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "chocoZAPの無料BLE体重計（CM3-HM）をハックして乗るだけで自動記録する【Linux / Python / Bleak】",
+      "url": "https://zenn.dev/hifn/articles/ble-scale-cm3hm-chocozap",
+      "site": "Zenn(Python)",
+      "published": "2026-12-07T11:00:05Z",
+      "description": "コンビニジム「chocoZAP」に入会すると，スターターキットとして体組成計（体重計）が無償で届きます． この体重計（モデル名: CM3-HM）はBluetooth Low Energy（BLE）を内蔵しており，本来はスマホの公式アプリを開いて接続・同期しながら測定する設計になっています． しかし，毎朝の体重測定でわざわざスマートフォンを取り出し，アプリを起動して画面をタップするのは地味に面倒です...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "specなしのMagicMockが本番のAttributeErrorを隠す",
       "url": "https://zenn.dev/45395/articles/b6f53b3df21516",
