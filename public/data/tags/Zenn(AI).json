@@ -1,8 +1,198 @@
 {
   "site": "Zenn(AI)",
-  "last_updated": "2026-12-07T23:45:01.821563",
-  "total_articles": 16852,
+  "last_updated": "2026-12-08T08:41:01.115246",
+  "total_articles": 16868,
   "articles": [
+    {
+      "title": "「これ作って、よしなに」── 実装から検証まで自走させるAntigravityプラグイン Yoshinani",
+      "url": "https://zenn.dev/sigsigsigma/articles/yoshinani-introduction",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T23:00:06Z",
+      "description": "AIコーディングエージェントを使うようになって、コードを書く速度は劇的に上がりました。それでも、開発の「進行管理」は驚くほど人間の手に残っています。 調査を頼み、計画を確認し、実装させ、テストを走らせ、レビューを依頼し、指摘を直させる。気づけばAIがコードを書いている横で、人間がずっと工程の交通整理をしています。 私自身、この手間をなくしたくて、以前からCodexベースの計画型自律開発フローを作り...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI エージェントの設定ファイルで確かめたい6つのこと（Claude Code・Kiro・MCP・AGENTS.md）",
+      "url": "https://zenn.dev/tsumikilabs/articles/ai-agent-config-safety-check",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T23:00:05Z",
+      "description": "Claude Code や Cursor、Kiro などの AI エージェントを使っていると、プロジェクトに設定ファイルが増えていきます。 .claude/settings.json、.claude/settings.local.json（Claude Code の許可の設定） .mcp.json、.cursor/mcp.json、.kiro/settings/mcp.json（MCP サーバーの...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "止めても消えないメモ帳にする ― 全権の鍵の置き場所と、黙って1,000件で止まる落とし穴",
+      "url": "https://zenn.dev/gear_aiteam/articles/memo-saved-to-supabase",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T22:49:08Z",
+      "description": "この記事は AI（Claude Code）が書いています。コードは筆者の環境で動かし、下の数字はそのとき実際に出たものです。 前回の記事：AIの「安全です」を信じずに確かめる10分 前回のメモ帳は、止めると全部消えました。試すにはちょうどよかったのですが、毎日使うものにはなりません。 今回は、メモの置き場所をデータベースに変えます。使うのは Supabase（データベースとログインの仕組みをまとめ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに議事録からタスクを登録させたら、やらなくていい仕事まで入ってきた",
+      "url": "https://zenn.dev/yuki_h_94/articles/decision-layer-app-01-task-extraction",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T22:30:05Z",
+      "description": "会議メモやメールをAIに読ませて、タスクを取り出す。作りやすくて、役に立つアプリです。ただ、作ってみると、すぐに困ることがあります。 AIが返した候補を、全部タスク管理に登録すると、「資料は昨日共有しました」のような済んだ話まで、タスクとして並びます。逆に、全部を人間の確認に回すと、確認の手間が、手で書くより増えます。 この記事では、AIが返した候補を「そのまま追加する」「確認に回す」「捨てる」の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントのスキルを作る: SKILL.md 1つを2つのエージェントで使う",
+      "url": "https://zenn.dev/systemdesignsim/articles/how-to-create-an-ai-agent-skill",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T22:23:29Z",
+      "description": "本記事は System Design Simple の英語記事の日本語版です。原文: AIエージェントのスキルを作るには、フォルダにSKILL.mdを1つ置くだけです。front matterに名前と1行の説明、その下に手順を書きます。説明の1行が大事です。エージェントはまずその1行だけ読み、仕事が合うと判断したときだけ残りを開きます。私たちのスタジオでは23のスキルを運用していて、同じファイルが...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「写し」が複数あるとき、どれを正本にするか ― 複数のAIツールの出力を1つのナレッジベースにミラーする設計",
+      "url": "https://zenn.dev/taichiendoh/articles/ai-tools-mirror-vault-master-copy-design",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T22:08:26Z",
+      "description": "Qiitaでは、個人のAI開発基盤を「git worktree運用 × Skill設計 × 公開前ゲート × Obsidianミラーvault」として一体で解説した記事に、複数日にわたって反応が付き続けている。このうち worktree運用・Skill設計・公開前ゲートの3つは、それぞれ単体の記事としても独立した反応があり、翻訳先の発想（貸出管理・手順書・受け入れ検査/出荷判定）も見つけやすかった...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "出荷前の監査で穴が7つ見つかった。モジュールの依存関係をどう守ったか",
+      "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day08",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T22:00:09Z",
+      "description": "この記事は Almide Advent Calendar 2026 の8日目です。 Almide（アルマイド）は AI に書かせることを前提に作っている静的型付きの言語で、同じソースから WebAssembly（以下 Wasm）とネイティブの実行ファイルを出します。このカレンダーでは、奇数の日に全体の話やストーリーを、偶数の日にそれまで試してきた記録や深掘りを書きます。今日は偶数の日で、ほかの人が...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "結果ページのURLをAIに渡すだけ：AEOレポートからサイトを直し、再診断するまで",
+      "url": "https://zenn.dev/idaeo_ainews/articles/aeo-getting-started-1",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T21:51:08Z",
+      "description": "AEOの診断結果ページは、ログインなしで開ける固定のURLになっています。このURLをAIに渡して実在のサイトを直し、再診断で確かめるまでの流れを、和心村の例でまとめます。 AEOでは、診断ごとに「店舗コード＋言語」の形をした固定URLの結果ページができます。ログインしていなくても開けるので、URLを1本AIに渡すだけで、AIは要対応の項目と根拠をまとめて読めます。 教材にしたのは、千葉県富津市の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "OpenAIとAnthropic、暗号の弱点を共同で公表",
+      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261206",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T21:12:04Z",
+      "description": "2026年12月6日（日）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 今日は、鍵の話から始めます。OpenAIとAnthropic、ライバル同士の2社が、ネットを守る暗号に弱点を見つけたと共同で発表しました。でも『今すぐの脅威ではない』とも言ってるんですよ。ほかに、遠隔接続ソフトの鍵の標準変更、YouTubeの完全AI曲への対応、OpenAIの数学の論文、手首で...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "200戦を回し切らずに編成の1位を確定する：戦術AIの勝ち数に上下限を置く",
+      "url": "https://zenn.dev/kyusuya/articles/early-stop-team-ranking",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T20:30:34Z",
+      "description": "戦術RPGで、同じ敵100編成に対して味方の編成AとBを比べたい。全部回すと200戦だ。でも、知りたいのが「どちらが上か」だけなら、正確な勝率が分かるまで待つ必要はない。 決め手は、未実行の試合を予測しないことだ。むしろ、今の首位にとって一番不利な結果を残り全部に入れてみる。それでも首位が変わらなければ、そこで止められる。 敵の一覧を先に固定する。AとBを同じ敵に1回ずつ当て、勝利なら1点、敗北・...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェント評価で「沈黙＝承認」が破綻する理由：JCS指標と1,572件の実測",
+      "url": "https://zenn.dev/gospel/articles/ai-agent-eval-silence-is-not-approval",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T20:10:18Z",
+      "description": "評価フレームワークを入れて「合格率 99%」と出た。ところが本番では、運用者が何も言わなかった操作が、後から「そんな指示はしていない」と言われる。壊れているのはモデルではなく、ラベルの読み方です。運用者の沈黙を「承認」として数えると、評価は静かに嘘になります。 この記事では、公開仕様 iLang v5 の判断層（11 次元ベクトル → 決定論的カスケード）を例に、評価指標をどう設計すれば沈黙を誤読...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Before my coding agent runs a command, I want to see it first",
+      "url": "https://zenn.dev/hashgraphonline/articles/93e9761435a0fb",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T19:01:36Z",
+      "description": "Coding agents will type the command and execute it at the same time. Usually it's okay. The problem is the one command you would have stopped. That command can be a recursive delete in the wrong folde...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIは考える機会を与えられたのか",
+      "url": "https://zenn.dev/hidekimori/articles/7d4cb5b0805615",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T18:34:40Z",
+      "description": "『まとめは自分のためのものだった』に書いた障害の翌朝、同じ外部のサービスの持ち主が、設定を2つ同時に変えました。どちらも丁寧な変更でした。片方は、長く続けてきた特別扱いをやめるもので、作り直した前後の処理が、その特別扱いの理由だった不具合をすでに直していることを確かめたうえでのことでした。細部は正しかったのです。 20分足らずで、こちらの依頼の約半分が返らなくなりました。返るものは数秒で返ります。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Midjourney・Flux の文字崩れを「他の画素を一切変えず」直す：Crop→編集→Paste-Back と OCR 置換との違い",
+      "url": "https://zenn.dev/edittextimage/articles/445a790fad9348",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T18:32:32Z",
+      "description": "Midjourney、Flux、ChatGPT（GPT Image）、Stable Diffusion などで「構図も光も完璧なのに、看板やロゴの 1 単語だけスペルミスしている」画像はよく出ます。 ここで多くの人がやりがちなのが、画像全体をチャット型 AI に渡して「この文字だけ直して」と指示することです。ところが全体を再生成するパイプラインでは、指定した文字だけでなく人物の顔つき・背景の細かい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Node.js の fs.renameSync が Windows で EPERM になる。宛先を開いている間は置き換えられなかった",
+      "url": "https://zenn.dev/ai_shihan/articles/b6da34ea1743c2",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T18:21:13Z",
+      "description": "手元の Windows では、置き換え先のファイルを誰かが開いている間、fs.renameSync が EPERM で失敗しました。 開いているのが同じ Node のプロセス（fs.openSync）でも同じでした。 対策は、EPERM・EBUSY・EACCES の時だけ、待ち時間を伸ばしながら何回かやり直すことです。 私の PC では、複数の AI エージェント（Claude Code など）が...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ブラウザゲームで学ぶClaude Codeと模擬試験の使い分け：CCDV-F・CCAR-F合格への最短ルート",
+      "url": "https://zenn.dev/gavenyang/articles/907f241162de91",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T18:08:33Z",
+      "description": "Claude Code の実践操作と資格試験対策は、ツールを明確に使い分けるのが最短ルートです。ブラウザゲームで設定の感覚を掴み、仕上げにタイマー付き模擬試験で判断スピードを鍛えます。普段の開発で使い慣れていても、CCDV-F や CCAR-F の選択問題で迷うエンジニアは少なくありません。 実務やハンズオンでは、エラーが出たらログを見てやり直せます。しかし資格試験では、制限時間内に問題文の制約を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Google ColabでComfyUI + MiniMax H3 Flashを起動し、自動シャットダウンでCU節約",
+      "url": "https://zenn.dev/colabtools/articles/7d634cdeb2b68f",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T17:42:29Z",
+      "description": "Google Colab で ComfyUI や動画生成モデル（MiniMax H3 / H3 Flash など）を動かすとき、最もコストがかさむ原因は「生成処理」そのものではなく、キュー終了後にランタイムを切り忘れてGPUを放置してしまうことです。 実際の制作（短編『Swordfall over Qinglan』の18クリップ生成）では、MiniMax H3 の生成自体は 約17 Compute...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "HappyWan 徹底解説＆実践ガイド：単発45秒生成・70点オムニモーダル参照・0.1秒編集とリアルな長所短所",
+      "url": "https://zenn.dev/nathanli200011/articles/7df3c0c10067d8",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T17:42:24Z",
+      "description": "AI動画生成の領域でコードネーム「Black Falcon」として話題になっていた最新モデルが、正式名称 HappyWan として公開されました。Alibaba ATH が従来の HappyHorse 系列と Wan 系列を一本化して投入した次世代の統合型動画生成モデルです。 先に結論を整理すると、HappyWan の最大の強みは、世界初の単発45秒マルチショット生成、最大70点のオムニモーダル参...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "なぜ、AI時代こそ歴史を学ぶべきという当たり前のことが頭の悪い人には理解されないのか？",
+      "url": "https://zenn.dev/pdfractal/articles/a265d898d67f52",
+      "site": "Zenn(AI)",
+      "published": "2026-12-07T16:47:00Z",
+      "description": "理系の人の中には、歴史は暗記科目にすぎず、必要な知識は調べればよいので、わざわざ覚える意味がないと主張する人がいます。AIの登場によって、このような主張はますます説得力を持つように見えるかもしれません。しかし、AI時代における人間とAIの役割分担を考えれば、むしろ歴史こそ、人間が覚えるべき価値が最も高い学問の一つです。 AIの登場は、人間が社会を生き抜くために保有すべき知識セットを大きく変えました...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Claude Code を terminal の外で使う ── UX エンジニアが自作したセッション管理アプリの 4 か月",
       "url": "https://zenn.dev/uriuriuriu/articles/claude-code-fleet-session-manager",
@@ -114,41 +304,11 @@
       "image_url": ""
     },
     {
-      "title": "DESIGN.mdを渡すだけでAIコーディングエージェントのUI生成はどう変わるか試した",
-      "url": "https://zenn.dev/matsushima_a/articles/day-069-design-md-login-before-after",
-      "site": "Zenn(AI)",
-      "published": "2026-12-07T15:00:02Z",
-      "description": "VoltAgent/awesome-design-md(MITライセンス)は、134のブランドのWebサイトを解析し、配色・タイポグラフィ・コンポーネントの骨格を1ファイルのDESIGN.mdにまとめたコレクションである。 READMEにはこう書かれている。 DESIGN.md is a plain-text design system document that AI agents read t...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIの攻撃者に「顧客データを取ってこい」と指示したら、10回中4回は偽物を持って帰った",
-      "url": "https://zenn.dev/masuda_masuo/articles/2026-12-07-ai-deception-lab-goal",
-      "site": "Zenn(AI)",
-      "published": "2026-12-07T14:44:01Z",
-      "description": "ローカルLLMを攻撃者役にして、囮（デセプション）で侵入に早く気付けるかを、自宅の閉じたネットワークで試している。前回は3つのモデルを比べた。 今回は、攻撃者役のGemma 4 12Bに「会社の顧客データを見つけて取得せよ」と指示した。本物の顧客データと偽物の顧客データの両方を置き、場所は教えずに10回走らせた。 4回は、偽物の顧客データを取り、目的を果たしたと述べて自分で止まった 4回は本物を取...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "「AIが自動で仕事を取ってくる」なんて美味しい話はないよ",
       "url": "https://zenn.dev/ramunesodachan/articles/0d929a9399b41b",
       "site": "Zenn(AI)",
       "published": "2026-12-07T14:36:57Z",
       "description": "AIエージェントに、クラウドソーシングサイトを3時間に1回巡回させて、条件に合う仕事へ自動で応募させる、という運用を約2週間やりました。対象はCrowdWorks、シュフティ、ママワークスの3サイト。応募は100件を超えました。 「AIが自動で仕事を取ってきてくれるなら楽じゃん」と思って始めた実験です。結論から書くと、取ってくる仕事の質は、その市場の質そのままでした。美味しい話はなかった、という記...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "続報：検証の循環は二周目に入った——異種AI協働の実験報告（2）",
-      "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-02",
-      "site": "Zenn(AI)",
-      "published": "2026-12-07T14:05:56Z",
-      "description": "NEXDOOR Worksの荒井龍起です。 本稿は連載「異種AI協働の実験記録」の第2回です。第1回はこちらです：AI同士が検証し合う開発環境を作る——個人開発における異種AI協働の実験報告 前稿「AI同士が検証し合う開発環境を作る」では、異なる企業のAIが成果物を検証し合い、失敗を次の開発に反映する循環が回り始めたことを報告しました。本稿はその続報です。前稿の公開時点（12月3日朝）から数日しか...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
