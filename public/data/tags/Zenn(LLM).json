@@ -1,8 +1,138 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-08T08:41:01.115246",
-  "total_articles": 7958,
+  "last_updated": "2026-12-08T20:54:53.448205",
+  "total_articles": 7970,
   "articles": [
+    {
+      "title": "認識までローカルに —— Cohere Transcribe × LLMルーターで作るモノリシック音声ルーター",
+      "url": "https://zenn.dev/7thcode/articles/b7e3bc2a7b22c5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T12:22:21Z",
+      "description": "前回、「声でモデルを選ばせる —— AmiVoice × ローカルLLMルーターを、話者2人で測った」では、仕事の依頼を声で入力し、LLMルーターに振り分けさせる実験をしました。構成は、音声認識がクラウド（AmiVoice API）、判定役がローカル（gpt-oss:20b）という分業でした。結果は、音声経由でも一致率は落ちず（話者2名とも RAG 90%／履歴なし 85%）、外れた項目は話者間で...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか",
+      "url": "https://zenn.dev/onepiece/articles/e4d9405556825a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T11:37:51Z",
+      "description": "個人の学習として、マイPCと個人アカウントだけで試しました。業務とは関係ありません。テストに使った氏名や連絡先は、すべて架空です。 マイPCに、AIの会議室「AI-Team」を作りました。メンバーは4人。マイPCの中で動くローカルAIが1人、クラウドのAIが3人です。一度頼むと、4人が役割を分けて話し合い、案を出してくれます。 今回、会議室に下記依頼を出ました。 田中一郎さんへのクリスマスパーティ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ウェイトスペースプログラミングでLLMのオントロジー特化チューニングは可能なのか？",
+      "url": "https://zenn.dev/algomatic/articles/42903d4bcf6d4b",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T10:00:06Z",
+      "description": "こんにちは、株式会社Algomaticの伊藤です。 今回は、Algomaticのアドベントカレンダー6日目の記事として、最近話題となっているウェイトスペースプログラミングの応用可能性について検証する記事を書きました。 近年、企業内の AI エージェントやデータ活用基盤の設計において、業務の概念構造を整理して定義する オントロジー（Ontology） が注目されています。プロンプトごとに業務上の前提...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "フルートを聞いて、見て、合わせるタンバリンロボット「りんちゃん」を作った",
+      "url": "https://zenn.dev/fairydevices/articles/a7e04c811ae9f7",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T09:48:40Z",
+      "description": "こんにちは。Fairy Devices 株式会社 プロダクト開発部の tzw です。デバイス試作チームとして、当社のデバイスやライブラリを使った Android/THINKLET アプリの試作をしています。 当社には年に一度、自社の製品を使って自由に開発したものを発表する「フジノーベル賞」という社内の開発イベントがあります。今年の題材を考えていたころ、展示会などでフィジカル AI に触れて、ロボッ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントとMCPを導入しても業務が楽にならない理由：自律性という幻想を捨て、決定論的な制御プロトコルを設計する",
+      "url": "https://zenn.dev/kekkai3an/articles/ab65ccbbc8bfbd",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T09:12:21Z",
+      "description": "Model Context Protocol（MCP） の普及や、高度な AIエージェント の登場によって、開発や業務の自動化は新たなフェーズに入りました。複数の外部ツールやデータベースをLLMに直接接続し、自律的にタスクを完結させる構成が現在のトレンドです。 しかし、最新のツール群を導入したにもかかわらず、現場の工数が減らないという現象が多発しています。プロンプトの微調整に時間を奪われ、エージェ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LINEの通知をローカルLLMに読ませて、予定だけ拾うAndroidアプリを作った",
+      "url": "https://zenn.dev/nislab/articles/7c92efdd757d51",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T08:45:29Z",
+      "description": "グループLINEで流れてくる予定の連絡、見落としたことはありませんか？ 僕はあります。「明日の集合、時間変更です」のような大事な連絡ほど、雑談に埋もれて流れていきます。 そこで、LINEの通知からスケジュールに関するものだけを拾ってくれるAndroidアプリを作りました。しかも、通知の中身を外部に一切送らず、手元のローカルLLMだけで判断する構成にしました。 この記事では、作ったものの紹介と、作る...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "プロンプトの自己改善ループにGEPAを入れるべきか",
+      "url": "https://zenn.dev/y8dectir/articles/daa29bab0fe2c0",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T07:44:53Z",
+      "description": "ニュースから特徴量を抜き出し、市場やゴールドへの影響を可視化する「BLUEHOUR MARKETS」というプロダクトを作っています。 プロンプトの自己改善ループにGEPAを加えると、修正案の質や、採用できる案にたどり着くまでの手間はどう変わるのか。 今回は、ニュースから特徴量を抽出する工程で、GEPAが作った修正案を試しました。 プロンプトの改善を自動化するライブラリは、ほかにもいくつかあります。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIの売買判断を kabuステーションAPI で実際に発注する：二重発注を防ぐ安全装置と、仮想約定との答え合わせ",
+      "url": "https://zenn.dev/zyunn93/articles/kabu-api-claude-live-order",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T07:26:25Z",
+      "description": "Claude に日本株デイトレードの売買判断をさせる検証システムを作っています。これまでは仮想の約定（バックテスト・ペーパートレード）だけで検証してきましたが、2026年12月8日から、auカブコム証券の kabuステーションAPI で実際に注文を出すようにしました。 この記事では、実際に注文を出す部分（約450行）を作るときに考えた安全装置と、kabuステーションAPI でハマった点、そして「仮...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【ゆるっとAI基礎 #7】システムプロンプトって？",
+      "url": "https://zenn.dev/daphne/articles/ai-system-prompt",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T07:00:06Z",
+      "description": "前回は、上限に収まって全部届いていても、AIは直前の流れや残った言葉に引っ張られて前の指示を落としやすい、という話をした。 その最後に、こう書いた。大事な指示は毎回こっちが最後に書き直すしかないんだろうか。実は、ふつうの会話とは別の「特別な置き場所」がある。「システムプロンプト」っていうんだけどね、と。 先に結論から言う。 システムプロンプトは、会社が書いて、会話のいちばん上に毎回置いている指示だ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した",
+      "url": "https://zenn.dev/exwzd/articles/20261208_web_search_comparison",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T06:49:09Z",
+      "description": "エクサウィザーズ Advent Calendar 2026 8日目の記事です。 はじめまして、株式会社エクサウィザーズのCHEN Junfeng（チン・シュンホウ）です！ エクサベース AI プロダクト開発部で、機械学習エンジニアとして開発を担当しています。 最近は、LLMとWeb検索を組み合わせた機能の技術検証に取り組んでおり、本記事ではその検証結果（※）をご紹介します！具体的には、組み込み検索...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "さくらのAI Engineを使う前に確かめる8つのこと",
+      "url": "https://zenn.dev/hikari30/articles/sakura-ai-engine-checklist",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T05:56:40Z",
+      "description": "さくらのAI Engine の無償プラン（チャット月 3,000 回、埋め込み月 10,000 回）だけで、Kaggle の上位解法 6,039 件を探せる検索を作りました。チャット約 850 回、埋め込み約 1,800 回を使い、料金は 0 円でした。 その途中で、知っていれば避けられた失敗を何度かしました。どれも、さくらのAI Engine を使う人なら当たる可能性があるものです。使い始める前...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "はじめてのローカルLLM ― ChatGPTに頼らず、自分のPCでAIを動かす入門",
+      "url": "https://zenn.dev/shige888/books/beginner-local-llm",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T05:43:54Z",
+      "description": "ChatGPTなどのAIチャットは使ったことがあるけれど、ローカルLLMは未経験の人向けの入門書です。必要なスペックの見方、Ollamaの入れ方、はじめてのモデルの動かし方から、日本語が得意なモデルの選び方、ブラウザや他アプリからの使い方、遅い・重い・落ちるときの対処までを、プログラミング経験なしで読める形でまとめました。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LangGraph のエージェント、動いたあとに困る 3 つのこと",
+      "url": "https://zenn.dev/aishift/articles/fd2e4123160606",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-08T05:38:53Z",
+      "description": "この記事は AI Shift Advent Calendar 2026 の 8 日目の記事です。 こんにちは。FDEの枝廣です。 FDE がどんな職種かは、Forward Deployed Engineer(FDE)職はじめましたをご覧ください。 LangGraph でエージェントを作り始めると、ノードをつないで動かすところまでは、思っていたよりすんなり進みます。「お、動いた」となる、あの楽しい段...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "AIに書かせ、極小Rust核で証明する：要件・設計からドメイン専用言語(DSFL)まで検証する「xiryu（犀龍）」を公開した",
       "url": "https://zenn.dev/caphtech/articles/xiryu-untrusted-ai-trusted-kernel-verification",
@@ -28599,16 +28729,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-08-04T14:47:31Z",
       "description": "AIにコードレビューをさせると、たいてい「全体的によく書けています。いくつか改善点として…」というバランスの取れた、当たり障りのないレポートが返ってきます。私たちはこれを捨てました。\nWebサービス開発リポジトリ（coelia-system：イベント予約・LINE連携・ガチャ等）のADR 0082「全レビュー系スキルの検証作法を敵対的検証へ統一」で、十数種類あるレビュー系スキルすべてに同じ作法を強...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIが提案したデッキ改造案を、家のPCで3000回対戦させて検証したら棄却された",
-      "url": "https://zenn.dev/daimo0120/articles/ea7292045ddd0b",
-      "site": "Zenn(LLM)",
-      "published": "2026-08-04T14:00:05Z",
-      "description": "マジックザギャザリング(MtG)で自作デッキを組んでいると、必ずこの疑問にぶつかる。このデッキ、環境のトップメタ相手に何割勝てるのか。改造したら勝率は上がるのか。\nこれ、普通に確かめようとすると地獄だ。友人と100戦して統計を取る人はいない。大会に100回出場することもできない。じゃあどうするか。家のパソコンに9000回対戦させればいい。\nそして先に結果を書いてしまうと、この検証で一番割を食ったの...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

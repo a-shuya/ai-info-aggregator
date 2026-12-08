@@ -1,24 +1,184 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-08T08:41:01.115246",
-  "total_articles": 8431,
+  "last_updated": "2026-12-08T20:54:53.448205",
+  "total_articles": 8447,
   "articles": [
+    {
+      "title": "Agent Frameworkのシェルは、作業フォルダの外も読み書きできる",
+      "url": "https://zenn.dev/kazu_aiengineer/articles/agent-framework-shell-workdir",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T18:14:22Z",
+      "description": "AIエージェントにシェルを使わせるとき、作業フォルダを指定すれば、その中だけで動くと思いがちです。Microsoft Agent Frameworkの LocalShellTool には workdir という引数があり、以前は confine_workdir（閉じ込める、という意味の名前）という引数もありました。 2026年12月8日（UTC）公開のpython-1.27.0で、この confi...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "平均応答時間だけでタイムアウトを見落とす。12件のログで検証する",
+      "url": "https://zenn.dev/mignfei/articles/fc931f75db1c04",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T17:06:05Z",
+      "description": "応答時間の集計は、完了した記録だけを平均すると遅い要求や未完了の要求を覆い隠す。12件の観測を例に、中央値・最近順位のP95・打ち切りの扱いを分けて確認し、タイムアウト判定を再現可能な手順にする。 対象は12件の要求である。10件は1秒で完了し、1件は9秒で完了し、1件は15秒の時点でまだ応答が返っていない。完了した11件だけを見ると中央値は1秒、平均は(10×1+9)/11=19/11≈1.73...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PillowとffmpegでInstagramリール（15秒・縦1080×1920）をコードだけで作る",
+      "url": "https://zenn.dev/jinworldjp/articles/10889b9ce5939d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T17:00:57Z",
+      "description": "個人でタロットアプリ（Web・Android）を作っています。Instagramのリールは、動画編集ソフトや有料の動画作成サービスを使わず、PythonのPillow（PIL）で1コマずつ描いて、そのままffmpegに流し込んで作っています。クラウドの作業環境だけで完結するので、パソコンを開いていない日でも作れます。 0〜3.5秒：問いかけの大きな文字と、裏向きのカード3枚（ゆっくり浮かんで、きら...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "保存先を移しても、旧コードの1回の書き戻しで参照は戻る",
+      "url": "https://zenn.dev/miyakona/articles/storage-key-migration-old-writers",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T16:01:22Z",
+      "description": "収集したファイルを後続の処理で取り出せるように、複数の実行機がS3へファイルを保存し、保存先を共有のJSON台帳に記録していました。この台帳を、以降ではmanifestと呼びます。 ファイルの保存先を、取得元ごとの階層から、内容の分類ごとの階層へ揃えることにしました。新しく保存する分は先に切り替えたので、過去の数万件だけが旧形式に残っています。過去分もコピーしてmanifestの参照を変え、最後に...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "480pxのプレビューを1000pxに拡大すると輪郭は何pxぼけるか — 縮小カーネル別に実測",
+      "url": "https://zenn.dev/neoxia/articles/af8b9c9f3a9551",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T15:26:26Z",
+      "description": "この計測に使った透過PNGの白背景合成は で試せます。マーケットプレイスの出品画像は「短辺1000px以上」を要求されることが多く、Amazon・Etsy・メルカリ系いずれも似た下限を持っています。ところが手元にある切り抜きが480pxしかない、という場面があります。この記事では、480pxに縮小した画像を1000pxへ拡大したとき、輪郭（アルファのエッジ）がどれだけぼけるのかを、縮小カーネル4種...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DBなし探索はどこまで通用する？System 1 デシジョンモデル vs 汎用LLM vs RAG を505ファイルでガチ比較",
+      "url": "https://zenn.dev/fumofumo3/articles/fe8f88c4957415",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T15:24:07Z",
+      "description": "「ファイルを事前にベクトル化して DB に溜める（RAG）のではなく、AI にフォルダを順番にたどらせるだけで目的のファイルを探せるか？」 これを、文章を生成せずに「確率だけ」を高速に返す新しいタイプの AI（System 1 デシジョンモデル: gemini-decision-1 / Strands Decider v2）と、従来の汎用 LLM（gemini-3.5-flash-lite）、そし...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ショートの編集素材セットを作った: 仕組み",
+      "url": "https://zenn.dev/shiroshibamugi/articles/jarvis-kit-reel-pack",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T15:13:57Z",
+      "description": "ショート動画を作るとき、音声、字幕、カット済みの映像、台本、出典のメモなど、さまざまな素材がバラバラに散らばりがちです。これを手動でまとめて圧縮し、さらに編集の手順や自動化用のスクリプトまで一緒に整理するのは、地味ながら手間のかかる作業でした。毎回同じようなフォルダ構造を作ってファイルをかき集める手間を減らすため、ブラウザの画面からクリックするだけで、必要な編集素材をすべて 1 つの zip ファ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "行列演算の計算量を中間結果の共有によって削減する",
+      "url": "https://zenn.dev/id774/articles/adda114b496d16",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T15:03:05Z",
+      "description": "1000 行 1000 列の密行列と長さ 1000 のベクトルの積を、各行の内積として計算すると、100 万回の乗算と 99 万 9000 回の加算が発生する。ところが、対角成分が 2 で、それ以外の成分がすべて 1 である行列なら、1999 回の加算だけで同じ線形変換を実現できる。行列の全要素が非零であり、階数も 1000 のままである。 行列の規模、階数、非零要素数は、それぞれ異なる性質を表す...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【後編】プログラミング素人がAIと口喧嘩をやめてアプリを作れた話 〜破綻を防ぐ「2回ルール」と自動環境構築〜",
+      "url": "https://zenn.dev/kom14150/articles/329733bd5296b0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T14:48:05Z",
+      "description": "前編では、プログラミング素人の私が「AIと口喧嘩する開発」を卒業するためにたどり着いた、最初は1行もコードを書かせず、対話しながら仕様書を作るアプローチと7つの呪文をご紹介しました。 ただ、前編の最後でも正直にお伝えしたとおり、立派な仕様書を作るだけでは、まだアプリは完成しませんでした。 実際にAIコーディングエージェント（Antigravityなど）に仕様書を渡してプログラムを作らせ始めると、今...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI時代にWordPressは必要なのか？ Web共同制作システムを自作してみた",
+      "url": "https://zenn.dev/narasuzume/articles/b9ab529b3f3fd5",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T14:15:47Z",
+      "description": "AIがこれだけ進化した時代に、従来のWebサイト制作の手順をそのまま続ける必要があるのだろうか？ そんな素朴な疑問から、AIを活用したWeb共同制作システム「Bee Admin」の開発を始めました。 現在、以下の3サイトに実装し、試験運用を進めています。 奈良すずめ ミツバチサミット COMPT まだ開発途上のシステムですが、実際に運用しながら、AI時代のWebサイト制作について考えてみたいと思い...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "さくらAI Engineの4モデルに50問出して、形式失敗・内容失敗・未測定を分けて数えた",
+      "url": "https://zenn.dev/keisksw/articles/sakura-ai-engine-50q-benchmark",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T14:00:38Z",
+      "description": "50問のベンチマークを回した直後、画面には奇妙な数字が並んでいた。 preview/DeepSeek-V4.1-Flash-1017 が 39/50、llm-jp-3.1-8x13b-instruct4 が 33/50 である。 合計点だけを眺めれば、どちらも同じように力不足に見える。 ところが、失敗の中身を開けてみると、2つの数字はまるで別の現象を指していた。 前者は HTTP 429 のレート...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "社内転職でアナリティクスエンジニア職合格したよ！！",
+      "url": "https://zenn.dev/ebidence/articles/11352b9ec19d82",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T13:23:00Z",
+      "description": "タイトルの通りなんですが、社内転職（社内公募）でアナリティクスエンジニアのポジションに合格しました！！ 1月から新しい部署で働くことになったので、応募までの経緯や面接のこと、今やっている勉強なんかを記録として残しておこうと思います。 今の仕事はPostgreSQLの販促です。データベースに関わる仕事ではあるんですが、立ち位置としては営業寄り。 このまま続けていたら、技術営業とかアーキテクトのキャリ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「淀川区」が「西淀川区」に当たる — 地名の照合で部分一致をやめるまで",
+      "url": "https://zenn.dev/shinsei99/articles/substring-match-place-names",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T13:09:00Z",
+      "description": "不動産管理の会社で、貸店舗・事務所の物件と、お客さんの希望を照らし合わせる機能を作っています。 物件の「所在地」と「交通」の文に、お客さんの「希望エリア」「希望の駅・区」が入っているかを見て、 ○（合う）か ×（合わない）を付けます。AI は使わず、決まった規則だけで判定します。 この「入っているか」の判定を、3回直しました。毎回、前の直しが別の穴を作っていました。 最初はこう書いていました。 レ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【AKASHIC ZERO株式会社公式技術叢書】本番Python自律運用ガードレール全書（SQLite WAL・Playwright冪等性）",
+      "url": "https://zenn.dev/akashiczero/books/mc-fb2be05858beeb97-1",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T13:05:49Z",
+      "description": "複数のPythonワーカーを単一ホストで24時間走らせる運用で実際に踏んだ、SQLite WALの読み取り障害と flock 競合の記録。-shm ファイル生成で落ちる監視処理、ロック待ちで暴走するスケジューラなど、静かに壊れる2つの障害の再現コードと対策を収録。自社本番の制作ラインで使っている実装そのものが題材。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【前編】プログラミング素人がAIと口喧嘩をやめてアプリを作れた話 〜最初に1行も書かせない仕様書術〜",
+      "url": "https://zenn.dev/kom14150/articles/2c0f6d88d0417f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T12:56:05Z",
+      "description": "私はプロのエンジニアではなく、プログラミングに関してはまったくの素人です。 それでも最近、AIの力を借りて、自分が欲しいと思ったPythonアプリ（ドライブレコーダー）を自分の手で形にできるようになりました。 ただ、最初から順調だったわけではありません。むしろ最初は失敗の連続でした。 AIに頼むと簡単にプログラムを作ってくれるので、気をよくして「あれも追加して」「これも直して」とAI頼みで仕様を増...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "OCR を tesseract から GPU の PP-OCRv6 に替えて、読み取り率を 0.61 から 0.80 に上げた",
+      "url": "https://zenn.dev/toridelaw/articles/49bd9052e601b3",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T11:55:00Z",
+      "description": "私の事務所の NAS では、受信した FAX と外部から届いたスキャン文書を ocrmypdf に通して、文字の層が入った PDF（検索できる PDF）にしています。私の事務所でスキャンしたデータにはすべて OCR がかかっていますが、外部から届くスキャン文書には OCR がされていないものがそれなりの割合で含まれます。そこでこちらで OCR をかけ、データとして活用しやすくしています。エンジンは...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Notionのリレーションはエクスポートで「タイトル文字列」になる — 一意IDで組み直す手順と、戻せないもの",
+      "url": "https://zenn.dev/pocketkit/articles/2dfdd0c23e0b1a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-08T11:38:06Z",
+      "description": "Notionの「Markdown & CSV」エクスポートは、よく「データを持ち出す」と言われます。正確には、値を持ち出すものです。テキストもプロパティも出てきます。出てこないのは、データベースをデータベースにしている関係そのものです。 関係は、言葉として出てきます。リレーションのセルには、リンク先ページのタイトルが入ります。IDは入りません。だから同名のページが2つあれば、そのセルはどちらを指し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "バリデーションエラーの表示形式がバラバラだった話 ― 第三弾フロントエンド7画面実装記",
       "url": "https://zenn.dev/junko_jp/articles/daisan-frontend",
       "site": "Zenn(Python)",
       "published": "2026-12-08T05:18:07Z",
       "description": "FastAPI/Pydanticのバリデーションエラー(文字列/配列混在)を、フロント側で一つの共通関数に整形する方法 「フロント側の必須チェック」と「バックエンド側の実在確認」を両方揃えて初めて防げた入力の穴 7画面という数の多い実装を、状態管理ライブラリなしでどう仕上げたか スタッフ登録 スタッフ出退勤/タイムカード 来店受付/チェックイン レーン状況(空き/使用中/故障/メンテナンス中) コ...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Windy Gridworld型の環境で行動選択までp-bit型ネットワークの中で行う：状態ごとの適応的アニーリングと自律停止を値反復と比較",
-      "url": "https://zenn.dev/mst_design2020/articles/0e67e402368953",
-      "site": "Zenn(Python)",
-      "published": "2026-12-08T05:14:45Z",
-      "description": "AKANEアーキテクチャという、p-bit（確率的ビット）で推論・計画を行うAIの構想を研究しています。この記事は前の記事「周りの3×3だけで迷路の動きを覚えるボルツマンマシン」の続きです。コード・結果・記録はすべて GitHub の pbit-local-world-model（Follow-up 3／続き3 の節）にあります。p-bitの確率的な二値動作をCPU上のソフトウェアで模擬したネット...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
