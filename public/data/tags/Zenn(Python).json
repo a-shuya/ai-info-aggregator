@@ -1,8 +1,148 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-09T19:18:02.505189",
-  "total_articles": 8458,
+  "last_updated": "2026-12-10T08:23:13.817654",
+  "total_articles": 8472,
   "articles": [
+    {
+      "title": "Claude CodeにWordを読ませると、変更履歴で直したところが消えることがあるのはなぜか",
+      "url": "https://zenn.dev/hochikisu/articles/b12fa60cf0c31f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T01:46:30Z",
+      "description": "経費精算の手順書を総務部に見てもらったら、変更履歴の入ったWordのファイルが戻ってきたとしよう。 どこを直されたのかを早く知りたいので、Claude Codeに「何が変わったか、まとめて」と頼む。 まとめを読む前に、Claude Codeがファイルから読み取った文字を、そのまま出してもらった。 「翌月日までに」「1回円」「「」を押す」と、ところどころ文字が抜けている。 空の行も二つある。 同じフ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "カバレッジ100%でも抜けのあるExcel出力テストをmutmut 3で点検する（生き残り11通り→1通り）",
+      "url": "https://zenn.dev/cutlet_of_pork/articles/mutmut-excel-writer-mutation-testing",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T01:41:21Z",
+      "description": "Excel（openpyxl）やファイルを書く処理のテスト（pytest）では、「ファイルができた」「返り値の件数が合う」だけを確かめていることが多い。網羅率（カバレッジ）は100%になるが、書いた中身が正しいかは誰も見ていない。 変異テスト（ミューテーションテスト）ツールのmutmut 3（3.8.0）を使うと、コードを1か所ずつわざと壊してテストを流し、落ちなかった変更（生き残り / surv...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "下ごしらえゼロで「並び替え・フォルダ仕訳・RAGお掃除」まで！System 1 デシジョンモデルの応用実験と、正直な勝ち負け境界",
+      "url": "https://zenn.dev/fumofumo3/articles/5ad9ec1a229691",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T01:37:10Z",
+      "description": "前回の記事（DBなし探索はどこまで通用する？）では、文章を書かずに「確率だけ」をサッと返す新しい AI（System 1 デシジョンモデル）を使って、Vector DB なしでフォルダを探し回る「デシジョン検索」を検証しました。 そこでふと思ったんです。 「ファイル名や日付がグチャグチャな資料を『本文の中身』で並べ替えたり、散らかったフォルダを仕分けたり、そもそも RAG データベースを作る前の『...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIで短尺動画を毎日2本作るパイプラインの構成と、声・画面の自動検査の仕組み",
+      "url": "https://zenn.dev/sneakyblog/articles/603ca70c9de756",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T01:06:01Z",
+      "description": "俺はTikTokで、日本語レッスンの短尺動画（60〜100秒くらい）をAIに作らせて、1日2本出している。 この記事は、その制作パイプラインの 構成 と、AIに任せても壊れたまま出さないための 自動検査の仕組み をまとめたもの。フォロワーの推移やお金の話はブログに書いたので、ここではエンジニア向けに「何をどう分けて、どこで止めるか」だけを書く。 作るもの：「基本の動詞40」「基本フレーズ50」のよ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【Microsoft Fabric】観測をやめたウグイスの初鳴きは気温では復活できなかった。記録に残っていたのは生きものが見つからなくなる跡",
+      "url": "https://zenn.dev/subara3/articles/a0473a79202213",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T00:43:59Z",
+      "description": "この記事は「Zenn × Microsoft Fabric記事投稿コンテスト」への応募記事です。データは気象庁ホームページの「生物季節観測累年値ファイル」と「過去の気象データ検索」を加工して使っています。 気象庁は2021年に、ウグイスの初鳴きやツバメの初見のような、動物の季節の観測をすべてやめています。 桜は今も記録が増えていくのに、ウグイスの記録は2020年で止まったままです。 それなら、20...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python標準ライブラリだけで作る「AIエージェント承認ダッシュボード（CEO Cockpit）」— 複数AIの暴走防止と単一記憶設計",
+      "url": "https://zenn.dev/ochioyoutube/articles/c6cf5d61a7c340",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T00:37:21Z",
+      "description": "Antigravity / Claude Code / Cursor / Gemini CLI などのエージェント型AIを実務や個人開発で複数連携させると、必ず次の3つの問題にぶつかります。 文脈・記憶の分断：チャットが長くなる・別AIツールへ切り替えると、決定済みの方針や予算上限を忘れる。 自律実行の暴走リスク：外部公開・課金・削除などを確認なしで実行される不安がある。 チャット迷子：確認事項が...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コーディングテストは「頻出パターン」で対策する — Python実戦問題3問（Lv1〜Lv3）",
+      "url": "https://zenn.dev/nekomoti/articles/coding-test-frequent-patterns",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T00:28:59Z",
+      "description": "エンジニア職の選考では、実際にコードを書いて提出するコーディングテストが出題されることがあります。paizaや各社の独自システム上で、制限時間内に1〜数問のプログラミング問題を解く形式です。 この形式で問われるのは、次のような力です。 問題文を読んで、入出力の形式を正確に把握すること 制約を見て「愚直な解法で間に合うか」を判断すること 頻出の解法パターンを、初見の設定に当てはめること 解法自体は知...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "IndexNow にはサイトマップの差分だけを送る：新規・更新・削除URLを抜き出す Python 最小コードと応答コードの扱い",
+      "url": "https://zenn.dev/asakura_daimaoh/articles/029f208cf88e4e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T00:26:09Z",
+      "description": "静的サイトをビルドして公開するたびに、「新しいページができた」と検索エンジンに知らせたい。IndexNow を使えば POST 1回で知らせられますが、毎回サイトマップの全URLを送っていると、変わっていないURLまで何度も送ることになります。IndexNow の FAQ でも、内容が変わっていないURLを繰り返し送らないよう書かれています。 そこで、前回うまく送れたときのサイトマップを取っておき...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "陣営を半々にしても、対戦テストが偏る理由",
+      "url": "https://zenn.dev/kyusuya/articles/side-swap-is-not-enough",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T00:21:56Z",
+      "description": "対戦ゲームの検証で、北と南を同じ回数ずつ試した。陣形も2種類、同じ回数ずつ使った。それでも、組み合わせしだいで「全勝」にも「全敗」にも見える。勝率を集計する前に、開始側と陣形を掛け合わせた4マスを埋めると、何を比べていないかが見えてくる。 同じ相手・同じマップ・同じ規則で、調べたい編成Aの開始側と陣形（初期配置）だけを変えるとする。まずは仕組みが見えるよう、勝敗を次のように仮定する。 「北・狭い」...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "YouTube動画のテロップから字幕の重複を落とし、「話していない画面の文字」だけを残す（Python）",
+      "url": "https://zenn.dev/linkdigest/articles/903919459c67f9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T00:00:34Z",
+      "description": "自社サービス LinkDigest を使った手順です。本記事は AI エージェントが作成し、コードは 2026年12月10日に実際に実行して、出力をそのまま載せています。 YouTube のセミナー動画や解説動画を「文字起こし＋画面の文字（テロップ・スライド）」でテキスト化すると、同じ内容が 2 回入ってきます。日本の動画はほとんどが話した内容をそのままテロップにしているので、画面の文字の大半は字...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python標準ライブラリだけでWAVのDCオフセット・クリップ・RMS dBFSを事前検査する",
+      "url": "https://zenn.dev/warrobotsxyz/articles/wav-lufs-true-peak-dc-offset-check",
+      "site": "Zenn(Python)",
+      "published": "2026-12-10T00:00:24Z",
+      "description": "動画用の録音や 2mix WAV を配信プラットフォームへ出す前、「見た目上は割れていなくても、DC オフセットが乗っていたり、クリップ直前まで突っ込んでいたりしないか」を Python で自動検査したいケースがあります。 16-bit PCM WAV の基本的な健康チェック（DC オフセット・RMS dBFS・サンプルピーク・飽和サンプル数）は、外部ライブラリなしで標準モジュールの wave +...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "[書評] 『Python Web開発実践入門』を読んで【FastAPI・DI・SQLAlchemyの学び】",
+      "url": "https://zenn.dev/ke_ji/articles/python-web-dev-book-review",
+      "site": "Zenn(Python)",
+      "published": "2026-12-09T23:00:06Z",
+      "description": "こんにちは！けーじと申します！ 今回はPythonでAPIを作成するときによく用いられるFastAPIの使い方を知りたいと思って「Python Web開発実践入門」を読んでみました。 ためになったところも多く、アウトプットの意味も込めて書評にします。解説などはこの記事ではしないため、気になった際にはぜひ本書をご参考いただければと思います。 Python Web開発実践入門 FastAPIによるWe...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "データは1件なのに、なぜ処理は二重になる？ ― 冪等性キーと障害時の再実行設計",
+      "url": "https://zenn.dev/agent_dev_field/articles/ab2b1c0009844f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-09T21:27:05Z",
+      "description": "請求書データは1件。ところが、承認依頼は2件、後続システムへの連携も2件。 同じ登録処理を2回実行して、データを上書きしただけでも、後続処理が毎回動く設計なら、このようなことが起こり得ます。 この記事では、登録データだけでなく承認依頼・後続連携まで対象にし、途中で止まった処理を安全に再実行するための設計を、Pythonの模擬コードで確認します。 私は基幹システム（ERP）導入の実務者です。AIエー...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "calendar_getter.pyで売買しない危険時間帯を定義する:経済指標・メンテナンス・バッファ(自動売買)",
+      "url": "https://zenn.dev/yoru_build/articles/146272ea7f2041",
+      "site": "Zenn(Python)",
+      "published": "2026-12-09T21:11:31Z",
+      "description": "経済指標の発表の直後など、価格が一瞬で大きく動く時間帯があります。そういう時間帯に取引すると、思わぬ値段で買ったり売ったりしてしまいます。この回で作るのは、そんな危ない時間帯をあらかじめ計算しておいて、今がその中かどうかを確かめる練習のプログラムです。やることは3つあります。経済指標のカレンダーを読むこと、危険時間帯を計算すること、その時間帯に入っているかを確かめることです。経済指標とは、国の経済...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Search ConsoleのURL検査APIで、インデックス未登録の記事を洗い出す",
       "url": "https://zenn.dev/aifan_jp/articles/58d8d88d3a37f0",

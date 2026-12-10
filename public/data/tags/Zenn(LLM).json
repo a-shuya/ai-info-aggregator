@@ -1,14 +1,54 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-09T19:18:02.505189",
+  "last_updated": "2026-12-10T08:23:13.817654",
   "total_articles": 7998,
   "articles": [
     {
-      "title": "SDD（仕様駆動開発）×ハーネスエンジニアリング：COBOL仕様復元の実装と予備実験",
+      "title": "10分おきにSlack・メール・Larkを見回る — 読み取り専用パトロールと「承認した時だけ実行する」通知アプリ",
+      "url": "https://zenn.dev/makoshino/articles/b2-kagari-patrol-notify",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-09T23:30:40Z",
+      "description": "業務管理エージェント「Kagari」の見回り（patrol）は、Windows のタスクで10分おきに動いています。Slack・会社メール・Lark から owner に関係する新着を拾い、通知アプリ（notify）が一覧にして owner に知らせます。 前回の記事では、Kagari の全体像――台帳・見回り・正直な失敗申告の3つの仕組みを紹介しました。今回はそのうち「見回り」と「通知アプリ」の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ゲーム QA のテストケース作成、AI に任せたところと任せなかったところ",
+      "url": "https://zenn.dev/kai_yama/articles/4008156c79a3d4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-09T23:00:05Z",
+      "description": "本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮か...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RX 9070（16GB VRAM）＋LM StudioでQwen4-35B-A3Bを実測：26 tok/s・RAM+34GiBで乗換見送り",
+      "url": "https://zenn.dev/makase_roku/articles/685d856fab322e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-09T22:03:41Z",
+      "description": "記事3ではRX 9070（16GB VRAM）＋LM Studioで Qwen3-14B を常駐させ、定型処理を「枯渇しない財布」（サブスクリプションの利用枠を消費しない処理の置き場所）へ切り出す構成を紹介しました。2026年12月4日公開の35B／稼働3B MoE Qwen4-35B-A3B への乗り換え可否を実機計測しましたが、結論は見送りです。 ロードは成功しますが、35B本体と別に約20....",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SGLang / vLLM で nvidia-smi の VRAM が増え続けるときの切り分け：PyTorch reserved_bytes",
+      "url": "https://zenn.dev/cloudgpu/articles/4448598147ba0a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-09T21:02:36Z",
+      "description": "SGLang や vLLM を数日間連続稼働させたとき、アイドル時の KV キャッシュ使用率が 0.00% に戻っているのに nvidia-smi のメモリ使用量だけが段階的に 10〜19 GiB 増え続ける現象は、必ずしも真の VRAM リークではありません。 多くの場合、nvidia-smi が表示しているのは PyTorch CUDACachingAllocator が保持したままの**過去...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SDD（仕様駆動開発）×ハーネスエンジニアリング｜COBOL仕様復元の実装と比較実験で見えた3つの課題",
       "url": "https://zenn.dev/walkon/articles/4623f3202a1d17",
       "site": "Zenn(LLM)",
       "published": "2026-12-09T17:11:57Z",
-      "description": "WalkOn（株式会社銭内堂）で進めている、生成AIによるレガシーシステムの仕様復元研究から派生した検証です。今回はモデルの組み合わせではなく、**モデルを囲む実行環境そのものを設計するハーネスエンジニアリング（Harness Engineering）**を対象にします。 前回のモデル構成に関する検証：AI に COBOL の仕様を書かせ、モデルを組み合わせて確かめた 仕様駆動開発（Spec-Dr...",
+      "description": "LLMの出力品質を高めるために、生成回数を増やすのと、検査・修正の仕組みを作るのでは、どちらが有効なのでしょうか。 WalkOn（株式会社銭内堂）では、SDD（Spec-Driven Development／仕様駆動開発）によるレガシーシステム刷新に向けて、既存コードから仕様を復元する方法を検証しています。前回のモデル構成の比較に続き、今回は ハーネスエンジニアリング（Harness Engine...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -19,16 +59,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-09T15:39:15Z",
       "description": "自宅のPCで24時間動かしているAI執事「Tsukumo」の、開発と運用の話です。前回は、クラウドとローカルに機能を分けた構成と、その分け方を実測で決めた話を書きました。今回は、そのシステムをどう作り続け、どう回し続けているかです。 先に結論を書きます。 開発の課題は、リポジトリ内のタスク台帳を正本として一元管理しています。通し番号は230近くまで進みました 変更はすべてプルリクエスト経由で、ma...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIモデルを圧縮・復元するThetaとは？VAEとの共通点から実験結果まで",
-      "url": "https://zenn.dev/kashinari/articles/590e86e4cc0dff",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-09T15:35:08Z",
-      "description": "エンコーダーで入力を数値の表現に変え、デコーダーがその表現を使って出力を作ります。画像VAEなら、入力も出力も画像です。 図はEugenioTL作「VAE Basic」。CC BY-SA 4.0で公開された原図。 図の左端の Input が元の画像、右端の Output が再構成した画像です。中央の Latent Space（潜在空間）には、画像の特徴を表す数値が入ります。VAEではエンコーダーが...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -64,16 +94,6 @@
       "image_url": ""
     },
     {
-      "title": "海外AI記事ウォッチ #1：人のレビューは「全部見る」から「置き場所を決める」へ",
-      "url": "https://zenn.dev/dairab001/articles/ai-watch-2026-w49",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-09T14:13:25Z",
-      "description": "今週（2026 年 11 月 30 日〜12 月 6 日）に読んだ海外記事から 5 本を選びました。大きなニュースは暗号の話でしたが、残りの 4 本は別々の会社が書いたのに、同じ問いを扱っていました。AI が書くものの量に、人の目がもう追いつかない。では、人の確認をどこに置けばよいのか、という問いです。 このシリーズは、海外の AI 関連記事を週 1 回まとめ、業務システムの現場での使いどころを考...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "VRAM 8GB・24時間常駐AI執事のハイブリッドLLM構成 ― 実測で決めたクラウドとローカルの分け方",
       "url": "https://zenn.dev/ferretbites/articles/5ad2a402e5ca2b",
       "site": "Zenn(LLM)",
@@ -99,26 +119,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-09T14:02:46Z",
       "description": "個人で Kaggle や SIGNATE のコンペをいくつも並行して進めています。実装、実験の実行、提出、進捗の報告は、ほとんど Claude Code に任せています。自分は方針を決めて、結果を見る役です。結果は Slack に通知させて、スマホで読んでいます。 困っているのは、トークンの消費です。10月に Opus のサブエージェントを何本も並べて動かしたところ、消費が多すぎたので、サブエージ...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIがAHCで優勝したあと、人の差はどこに残るのか",
-      "url": "https://zenn.dev/hikari30/articles/ahc-ai-era-what-makes-difference",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-09T14:02:33Z",
-      "description": "2025 年 12 月 14 日の AHC058（4 時間の短期コンテスト）で、Sakana AI の ALE-Agent が 804 人の中で 1 位になりました。AI が AHC で優勝したのは初めてです。その 5 か月前の 2025 年 7 月には、世界決勝（10 時間）で OpenAI の AI が 12 人中 2 位に入っていました。1 位の Psyho さんとの差は 1 割弱でした。 ...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AI の作業を案件の完了に向け続ける仕組み：案件ごとに AI のリーダー役を置く",
-      "url": "https://zenn.dev/activecore/articles/ai-project-leader-per-project",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-09T13:52:57Z",
-      "description": "AI に仕事を任せる量が増えると、困り事の形が変わる。Claude Code の会話を何本動かしても、それだけでは案件の目標を見る人がいない。止まった会話を起こす人もいない。 私の答えは、案件ごとに AI のリーダー役を 1 体置くことだ。リーダー役は自分では実装しない。課題ごとに作業用の会話を立て、報告を案件の目標と照らし合わせる。止まった会話は、プログラムの見張りが見つけてリーダー役に知らせる...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
