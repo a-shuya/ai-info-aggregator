@@ -1,8 +1,158 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-11T01:52:27.503247",
-  "total_articles": 8491,
+  "last_updated": "2026-12-11T17:50:45.602954",
+  "total_articles": 8506,
   "articles": [
+    {
+      "title": "同じTSPを2通りのアニーリングで解く ― 巡回順の入れ替えとQUBOの比較",
+      "url": "https://zenn.dev/okamasaya/articles/zenn-tsp-two-annealers",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T11:58:46Z",
+      "description": "UC_AutoMaiLに実装しているアニーリングに関する記事です、何か足しになればと思い、整理して投稿しております。 10都市の巡回セールスマン問題（TSP）をQUBOにして解いたところ、制約を満たすサンプルの割合が同じ100%でも、ペナルティ係数によって最短距離との差が平均 4.61% から 31.64% に広がりました。 今回は、巡回順を直接入れ替える自作のシミュレーテッドアニーリング（SA）...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Meta最新「Muse API」をPythonで実装して判明した思考トークン枯渇の罠とモデル使い分け術",
+      "url": "https://zenn.dev/tetoka_po/articles/meta-muse-api-python-routing",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T11:45:26Z",
+      "description": "2026年10月下旬に日本でも提供開始されたMetaの最新モデル群（muse-spark-1.3-contributor / muse-ember-1.0 / muse-wonder-1.0）は、入力100万トークンあたり $0.10（約15円）クラスという破格のコストで利用できます。 しかし実際にPythonから https://api.meta.ai/v1/chat/completions を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SSoT 設計哲学：状態（State）と計算（Compute）の物理分離と実機監査",
+      "url": "https://zenn.dev/ubinity/articles/027-stateless-vs-stateful-tenet",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T11:41:15Z",
+      "description": "執筆者: Richard King (Ubinity AI) 連載: HomeLab SRE Cookbook (本番耐障害・高可用性編 D2-02) 実機検証環境: pi3b (ベアメタル ARM64 / 192.168.3.202, VIP .203) ・ n100-staging (KVM VM / 192.168.3.208, VIP .210) ・ i5-staging (KVM VM ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「輸出先は距離と経済規模で決まるのか」をどう設計して確かめたか：推定方法で答えが動くことを、先に表にしておく",
+      "url": "https://zenn.dev/takayuki0127/articles/f2489b7736d19d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T11:32:32Z",
+      "description": "日本の輸出先の上位には、中国・韓国・台湾といった近い国と、遠くても経済規模の大きい米国が並びます。貿易の「重力モデル」は、二つの国の貿易額が経済規模に比例し、距離に反比例すると考える式です。日本の194か国への25年分（2000〜2024年）の輸出が、この式でどこまで説明できるかを調べました。 この記事では、結論よりも どう設計し、どう確かめたか を書きます。実装の細部は GitHub と Qii...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeの rm -rf・git push の前で「許可しますか？」を出すフック（PreToolUse）",
+      "url": "https://zenn.dev/ai_ops_memo/articles/3df2b0fe2e69ae",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T10:40:04Z",
+      "description": "Claude Codeに作業を任せていると、頼んだ流れの途中で rm -rf や git push、外へ送る curl -X POST を打とうとすることがあります。全部止めると何もできなくなるし、全部通すと戻せない事故が起きます。 そこで、消す・送るにあたるコマンドだけ、PreToolUse フックで「許可しますか？」を人に出させるようにしました。止めっぱなしではなく、人がOKすればそのまま実行...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeに証拠なしの「やりました」を言わせないStopフック",
+      "url": "https://zenn.dev/ai_ops_memo/articles/cb5dd3e0710e14",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T10:24:24Z",
+      "description": "Claude Codeに作業を任せていて、何もしていないのに「保存しました」「記録しました」と返事をされたことはないでしょうか。CLAUDE.md に「やっていないことをやったと言わない」と書いても、長い作業の途中では抜けます。 そこで、返事を出す直前に動く Stop フックで止めるようにしました。この記事では、その実物と、作るときに一度ハマった所（最後の返事が読めずに素通りする）を書きます。 確...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "pages.dev の8サイトを独自ドメイン1つにまとめた：Cloudflare Pages の301転送とサイトマップの統合",
+      "url": "https://zenn.dev/hisyou_system/articles/1fca0bb4aa27cf",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T10:22:13Z",
+      "description": "公開データを使った診断ツールを、テーマごとに Cloudflare Pages の別サイトとして作ってきました。AIサーバー代、ITエンジニアの年収、老人ホーム費用、家電の電気代、補助金、太陽光、引越し費用の7つと、それらをまとめるトップページで、合わせて8サイトです。 どれも 〇〇.pages.dev のまま公開していましたが、この8サイトを独自ドメイン1つにまとめました。理由と手順、やってみて...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PillowでGIFのフレーム落ちを検出する：先頭画像だけでは見つからない失敗",
+      "url": "https://zenn.dev/mediatourlcom/articles/2b6f043123cfa7",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T10:19:34Z",
+      "description": "GIFの変換結果をサムネイルだけで確認すると、先頭フレームだけ残ったファイルも正常に見えます。Pillowで3フレームのGIFを作り、保存前後のフレーム数と表示時間を比較して、この失敗を再現します。 空の作業フォルダーで実行してください。依存ライブラリは Pillow（python -m pip install Pillow）だけです。 実行結果（時間はミリ秒）： 先頭の赤は残りますが、緑と青は失...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "音声改善を検証する｜文字起こし前後の否定語・数字をPythonで確認する",
+      "url": "https://zenn.dev/roseman/articles/45ae1748b34a15",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T09:56:45Z",
+      "description": "操作説明の動画から字幕を作る場面を考えます。「ログは削除しないでください」の否定語や「再試行は3回」の数字は、間違うと手順の意味が変わります。 声を聞き取りやすくする処理を試したあと、字幕に使う文字起こしも一緒に確認したい。そこで、元音声と処理候補の文字起こしを、同じ参照文と比較する小さなスクリプトを作ります。 この記事で実行するのは、合成テキストを使った差分表示です。実際の音声処理や認識サービス...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「AIにFXを任せたら勝てるのか？」が気になって、リアルタイム為替シミュレーターを作ってみた",
+      "url": "https://zenn.dev/mozucham/articles/3bc89848de0560",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T09:17:50Z",
+      "description": "作ったもの: 為替データを取得・可視化し、売買ロジックのシミュレーションや損益計算ができるWebアプリ 目的: 最近FXが某作品で話題になっていたのでAIを使って楽に稼げたりしないかな～と疑問に思って作り始めた。 チャート・売買履歴: フロントエンド（UI）とバックエンド（データ処理・ロジック）を分離して設計した。 UI（フロントエンド）: TypeScript / Next.js / Tailw...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "週間ランキングが止まったので、ビルドの前に古さを確認するようにした",
+      "url": "https://zenn.dev/aifan_jp/articles/61b5256002f85a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T08:34:29Z",
+      "description": "AIファンのランキングページは、記事ページと同じ静的ビルドから出力されます。ただ、順位の入力は記事原稿とは別の data/ranking.json です。JSONが有効であれば、ビルドはそこからランキングを表示できます。集計が止まっても、ビルドが正常に終わるという組み合わせがあり得ます。 2026年12月10日に受け取ったサイト点検の提案に、集計日が11月30日のままという指摘がありました。仕分け...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DWG の先頭 6 バイトでバージョンを判定し、相手の AutoCAD に合わせて書き出す",
+      "url": "https://zenn.dev/aiworlds/articles/6cbb41d8fae80b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T08:34:12Z",
+      "description": "図面を DWG で渡したのに「開けない」と言われる。原因として多いのがバージョンの食い違いです。AutoCAD は自分と同じか古い形式の DWG は開けますが、新しい形式は開けません。 この記事では、DWG ファイルの先頭 6 バイトからバージョンを判定する小さなスクリプトを書き、相手の AutoCAD に合わせて何で書き出せばよいかを整理します。 DWG ファイルは、先頭の 6 バイトが AC1...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "写真をデッサン人形に変える道具「pose_figure」を作った — ポーズ資料づくりの前工程を自動化する",
+      "url": "https://zenn.dev/makoshino/articles/a3-pose-figure",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T08:28:58Z",
+      "description": "ポーズ資料がほしいとき、写真そのものは使いにくいことがあります。服・背景・顔が写っていると、見たいはずの「体の形と姿勢」に目が引っ張られるからです。かといって、写真を見ながら人形に描き起こすのは、それ自体が作画の仕事になってしまいます。 そこで、人の写った写真を同じポーズの灰色のデッサン人形に変換する道具「pose_figure」を作りました。ローカルの制作スタジオ「AI Studio」の一部です...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「Rustに書き換えれば速くなる」というわけでもなかった話",
+      "url": "https://zenn.dev/h_yamamoto/articles/jaconv-rs-rust-port",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T08:19:25Z",
+      "description": "Python の日本語変換ライブラリ jaconv を Rust に書き換えて、jaconv-rs を作りました。書き換えただけでは、12 関数のうち半分が 1.2〜1.5 倍どまりでした。手を入れてやっと 2〜17 倍になりました。 Rust で書き直したツールが増えています。Python の周りでは、pip などを置き換える uv と、リンター・フォーマッターの Ruff。どちらも READM...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "声を軸に自分の好奇心を深掘る。AmiVoice API を使った読書メモ「こだまの栞」",
+      "url": "https://zenn.dev/awt_nishikawa/articles/699cdf1348d74f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T06:43:42Z",
+      "description": "本を読んでいて、気になった一文や、そこから浮かんだ考えを、あとから振り返りたいと思ったことはありませんか？ そのときは面白いと思っても、読み進めるうちに何が気になったのか忘れてしまうことがあります。 そこで、気になった一文を声に出して読み、続けて思ったことをつぶやくだけで記録できるアプリを作りました。名前は「こだまの栞」です。 読みながらつぶやいた声が、あとでこだまのように返ってきて、そのとき何を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "イカルスの道 ― 噴射ゼロで木星から太陽へ落ちる探査機を、整数だけで飛ばす",
       "url": "https://zenn.dev/morc_b13/articles/cf6514677b8062",

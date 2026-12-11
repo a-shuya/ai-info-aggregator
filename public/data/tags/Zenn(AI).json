@@ -1,8 +1,208 @@
 {
   "site": "Zenn(AI)",
-  "last_updated": "2026-12-11T01:52:27.503247",
-  "total_articles": 16960,
+  "last_updated": "2026-12-11T17:50:45.602954",
+  "total_articles": 16980,
   "articles": [
+    {
+      "title": "AI同士の指示受け渡しシステム「gemini-relay」構築記 ― APIなし・Python標準ライブラリのみ",
+      "url": "https://zenn.dev/equalmuse/articles/gemini-relay-instruction-handoff",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T08:54:34Z",
+      "description": "複数のAIエージェントを組み合わせて作業していると、意外に消耗するのが「AI同士のやり取りを人間がコピー＆ペーストで中継する作業」です。一方のAIが出した設計案やドラフトをもう一方のAIに貼り付けて監査してもらい、返ってきた指摘をまた元のAIに戻す――この往復を何度か繰り返すだけで、本来の判断よりも転記作業に時間を取られてしまいます。 そこで作ったのが、2つのAIエージェント（Muse と Gem...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "運用アラートの「一次判断」を Claude Code に任せる仕組みを作った(API キー不要)",
+      "url": "https://zenn.dev/iromus/articles/e2f30f8ea5e77e",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T08:48:05Z",
+      "description": "監視アラートや Azure の通知が届くたびに、「どのサーバー? 業務は止まっている? 誰に連絡する?」を調べ直す。 一つひとつは小さな判断なのに、毎回の調べ直しが地味に重い。そこで、この一次判断を Claude Code に任せる仕組みを作って、GitHub に公開しました。 リポジトリ: サンプルのデータ(会社・サーバー・ログ)はすべて架空です。勤務先の情報や資料は一切使っていません。 Cla...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "写真をサーバーに送らずに「戦闘力」を判定するWebゲームを作った",
+      "url": "https://zenn.dev/photopower/articles/photopower-no-upload-webgame",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T08:42:29Z",
+      "description": "スマホの写真を1枚選ぶと、その写真の「POWER値」とランク、ステータス、必殺技が出て、最後にAIがひとことコメントをくれる。そんなWebゲーム「PHOTO POWER」を個人で作っています。 作るときに一番こだわったのは、写真そのものを一度もサーバーに送らないことです。この記事では、そのための構成と、作っていてハマったところを書きます。 ざっくり分けると、ブラウザ側とサーバー側でこう役割を分けて...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIで作るMVの設計メモ──曲の構成からカット割りを考える",
+      "url": "https://zenn.dev/aqiu/articles/12f359f136e7fe",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T08:39:05Z",
+      "description": "AIで短い映像を作れるようになると、好きな曲に映像を付けてみたくなる。夜の街、光の差す部屋、歩く人物。単体では魅力のある素材でも、曲に合わせて並べると、映像だけが忙しかったり、サビなのに変化が弱かったりする。 そこで先に作っておきたいのが、曲の時間軸に沿った設計メモだ。生成する場面を増やす前に、どこで何を変えるかを決める。ここでは、手元の楽曲から短いMVを組み立てるための、構成確認とカット割りの考...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コードを書く前にやったこと：AIと進める開発の準備手順",
+      "url": "https://zenn.dev/arafipro/articles/2026-12-11-ai-dev-preparation",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T08:35:54Z",
+      "description": "AIに実装を任せると、コードはすぐに出てきます。困るのはその手前です。「何を作るか」が曖昧なまま頼むと、曖昧なままのものが速く出来上がり、結果として手戻りも増えてしまいます。 この記事は、特定のアプリの開発記録ではなく、コードを書く前にどのような順で準備を進めたかをまとめたものです。実例は小規模事業所向けの勤怠管理アプリから取っていますが、主眼はあくまで準備の手順にあります。自分の開発に置き換えて...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LINE公式アカウントをAIエージェントに繋ぐ：Cloudflare WorkerとKVで作るポーリング中継",
+      "url": "https://zenn.dev/mediiiiium/articles/line-messaging-api-cloudflare-kv-relay",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T08:00:47Z",
+      "description": "LINEの公式アカウントを、私のパーソナルエージェントのMuseに繋ぎました。家族のLINEグループに参加させて会話を見守らせ、質問や依頼をされたときと、予定のように拾っておく情報が流れたときだけ動くようにしています。 この記事では、その実装を書きます。LINE Messaging APIのWebhookをCloudflare Workerで受けてKVに積み、Muse側がポーリングで拾う構成です。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "TLA+ をざっくり理解して、考え方を AI と一緒に開発に取り入れてみた話",
+      "url": "https://zenn.dev/sdb_blog/articles/006-tla_plus_thinking_without_tools",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T08:00:05Z",
+      "description": "Social Databank Advent Calendar 2026 の11日目です。 こんにちは！saimyonです👶 みなさま、TLA+ ってご存じでしょうか？ 名前は聞いたことがあるけど、何をするものかはよく分からない…という方も多いのではないかと思います。私もそうでした。 今回、TLA+ と TLC のどちらも使わずに、TLA+ の考え方だけをチームの開発に取り入れてみたので、その話を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code に「短くして」と頼んでも短くならないので、削るものを指定してみた",
+      "url": "https://zenn.dev/appleworld/articles/2af470faf60a2b",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T08:00:05Z",
+      "description": "こんにちは。アップルワールドでエンジニアをしている kasahara です。 普段の開発業務で Claude Code を使っています。コードの調査やレビューだけでなく、調査結果を関係者に伝える文章も作ってもらっていました。 調査結果を詳しくまとめてくれるのはありがたいのですが、その内容を Slack で共有したり、レビューコメントとして書いたりするときには、少し困ることがあります。 文章が長いの...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T07:39:11Z",
+      "description": "新しい脆弱性が公開されたとき、「自分たちのサービスは影響を受けるのか」にすぐ答えられるでしょうか。 担当している領域なら答えられても、関わるシステムやチームが増えるほど、この問いには答えづらくなっていきます。 2026 年 10 月の PHP の脆弱性（CVE-2026-109618 / CVE-2026-109619）や、それに関連した情報漏洩のニュース以降、対応に忙しくされているエンジニアの方...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
+      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T07:26:26Z",
+      "description": "AI が一瞬で何万行ものコードを生成する今、「そのコードのどこまでを人間が把握し、どこから先は読まなくていいのか」 を、経験的な祈りではなく論理的に切り分けられていますか？ 2026 年末、数学者のレヴェント・アルポゲ氏が Claude との協働で公開した リーマン予想の約 1,700 万行におよぶ Lean 4 証明（や直後の ABC 予想の命題定義 statements_only の公開）にお...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code の会話履歴から、自分専用の朝刊を毎朝つくる skill を公開しました",
+      "url": "https://zenn.dev/jpailab/articles/cce6cf1b389443",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T07:19:45Z",
+      "description": "毎朝ニュースをチェックしていますが、キーワードを登録するタイプのニュースアプリは、どうしても自分の関心とずれます。登録したキーワードは狭すぎるか広すぎるかのどちらかで、本当に知りたいことは「仕事で何をしているか」によって日々変わるからです。 一方で、毎日 Claude Code と仕事をしていると、Claude はこちらが何をしているかをかなり詳しく知っています。それなら、その会話履歴から興味を推...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Monica AI・Sider・Immersive Translate・Equalangの機能比較と選び方",
+      "url": "https://zenn.dev/equalang/articles/28a67d68ca34f0",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T07:07:44Z",
+      "description": "英語の技術ドキュメント、海外カンファレンスの動画やライブ配信、学術論文PDF、そして日々の業務で扱うOffice文書を日本語で効率よく消化したいとき、どのAI拡張機能や翻訳ツールを選ぶべきでしょうか。結論から整理すると、主要な4つのツールはそれぞれ設計思想と得意領域が明確に分かれています。 Monica AI（monica.im）と Sider（sider.ai）：ブラウザ右側のサイドバーを起点に...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【ゆるっとAIセキュリティ #5】クレデンシャルって？",
+      "url": "https://zenn.dev/daphne/articles/ai-credentials",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T07:00:06Z",
+      "description": "前回は、自分のPCでAIを動かすなら、まずは普段の部屋と分けて「AI専用のユーザー」を1つ作ろう、という話をした。 その最後に、こう書いた。AI専用のユーザーを作って部屋を空っぽにしても、その部屋のなかでAIに作業させるために、新しく渡したくなる「合い鍵」がある。「クレデンシャル」っていうんだけどね、と。 先に結論から言う。 プログラムが本人確認するための鍵（パスワードやAPIキーなど）をクレデン...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "巨大クラウドAIの波が押し寄せる今、ローカルAIクリエイターはどこへ向かうべきか？",
+      "url": "https://zenn.dev/kamaprostudio/articles/local-vs-cloud-ai-creators-2026",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T06:50:08Z",
+      "description": "私がAI画像・動画制作の世界に飛び込んだのはかなり遅く、始めてからまだ1年も経っていません。それでも、この界隈の進化スピードには正直ちょっと頭が追いつかなくなりつつあります。 ようやく一つのワークフローを掴んだと思ったら、コーヒーを飲み終わる前に新しいモデルが3つくらい出てくる。そんな毎日です 😅 最近のAIを取り巻く喧騒や、半導体不足によるGPU価格の高騰（正直、今のグラボの値段を見るたびにブラ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Linear の思想と哲学",
+      "url": "https://zenn.dev/kazu42/articles/linear-philosophy",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T06:17:23Z",
+      "description": "2026 年 12 月の Orbit 2026 で「The new Linear」が発表され、Linear は Issue Tracker から AI 時代の統合開発システムへ大きく姿を変えました。一見すると急激な方針転換に見えます。けれど創業時から掲げている The Linear Method を読み返すと、根底の哲学は 1 ミリもブレていないことが分かります。 The Linear Metho...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "人よりAIのほうがうまくやる。それでもAIに持てないのは責任だけ、という考察",
+      "url": "https://zenn.dev/kaminariume/articles/ai-better-than-human-but-responsibility",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T06:16:29Z",
+      "description": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 筆者は、個人の開発環境で、AI エージェントに多くの作業を任せています。開発タスクの実装、文書の更新、この記事を含む文章の執筆です。環境の全体像は、次の記事に書...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T06:09:51Z",
+      "description": "本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "非エンジニアの事業者のための Claude Code 入門：安全な始め方と事務の自動化",
+      "url": "https://zenn.dev/keihayama/books/c73cd5566886a8",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T06:03:26Z",
+      "description": "社内に技術者がいない小さな会社・個人事業主の方向けに、Claude Code を安全に始める順番（情報の扱い・許可・費用）と、CLAUDE.md の最初の1枚、事務の4つの例、12業種の作業の候補、頼み方の文12本をまとめた本です。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "脆弱性だらけのWebアプリ「EasyBuggy Boot」2.0をリリースしました ― 生成AIの脆弱性、OIDCへの攻撃、ミニCTFを追加",
+      "url": "https://zenn.dev/tamura246/articles/34f7ecde9b7380",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T05:44:37Z",
+      "description": "意図的に脆弱性やバグを作り込んだ教育用のWebアプリ「EasyBuggy Boot」のバージョン2.0をリリースしました。2018年の1.0.x系以来、8年ぶりのメジャーバージョンアップです。 以下は、EasyBuggy Bootで式言語インジェクションの攻撃を行い、サーバーの環境変数を不正に取得した後、アプリケーションサーバーをシャットダウンさせるデモです。 この記事では、2.0で何が変わったの...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI ドラマを量産するのに、いちばん良い動画モデルを使わない理由",
+      "url": "https://zenn.dev/hinata007/articles/95e8af59a29cde",
+      "site": "Zenn(AI)",
+      "published": "2026-12-11T05:25:53Z",
+      "description": "AI でショートドラマを量産しています。今回は「動画をどのモデルで作っているか」の話です。 結論から言うと、いちばん良いモデルは使っていません。 理由はお金です。 最初は、自前の GPU マシンで動画生成モデル H3 を動かしていました。何本作っても課金はゼロ。とにかく数を回して、書き方のコツを積み上げました。 ただ、無料には無料なりの苦労がありました。 遅い。 768p で 1 本作ると 22 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "CLAUDE.md 2026年12月版：何を書き、何を書かないか",
       "url": "https://zenn.dev/miyan/articles/claude-md-write-guide-2026",

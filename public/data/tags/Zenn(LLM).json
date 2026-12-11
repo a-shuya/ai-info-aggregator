@@ -1,8 +1,148 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-11T01:52:27.503247",
-  "total_articles": 8009,
+  "last_updated": "2026-12-11T17:50:45.602954",
+  "total_articles": 8023,
   "articles": [
+    {
+      "title": "AIエージェントがハーネスを書き換えるとき、何を根拠に新しい版を採用するのか",
+      "url": "https://zenn.dev/kiyoshisasano/articles/5874e46d970529",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T09:25:26Z",
+      "description": "AI がエージェントのハーネスを自分で書き換えたとします。更新前の評価スコアは 70 点、更新後は 90 点でした。ところが、この更新では、作業を終える前に走る検証器と、スコアをつける評価器も書き換わっていました。この新しい版を採用してよいでしょうか（説明のための仮想の例です）。 評価器を替えるだけでスコアが動くことは、実際の評価器で確認できます。筆者が以前検証した評価器では、売上を尋ねる同じ質問...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM出力の後段に置く依存ゼロのRust検証カーネル（Z3 / Lean 4証明出力）",
+      "url": "https://zenn.dev/garrylabs/articles/7cd27b31984760",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T08:16:52Z",
+      "description": "LLM や VLM を用いて図面寸法の抽出やエージェントの行動計画を行う際、後段のルール検証を別の LLM に任せると、レイテンシや非決定性（同じ入力で判定が揺れる問題）が課題になります。一方で、単純な浮動小数点比較だけでは、境界付近の丸め誤差〜（例：1:3 の比率に対する 299.4 mm と 300.0 mm の境界付近の丸め誤差）や、ゼロ除算に至る経路を見落としやすくなります。や、条件次第で...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "常駐AI執事『Tsukumo』開発記 ― 索引",
+      "url": "https://zenn.dev/ferretbites/articles/e88e4021bfe162",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T08:14:00Z",
+      "description": "自宅のPCで24時間動かしているAI執事「Tsukumo」の開発記です。話しかけると聞き取り、考えて、家電の操作や調べものをして、声で返事をします。実験用の試作品ではなく、家族が毎日使う前提のシステムです。 前提として、勤務先の業務とは関係のない、個人の取り組みです。開発も運用も、担い手は私1人とAIです。 このシリーズの看板は「流行りで選ばない。全部、測って決める」です。採用したものだけでなく、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GGUFファインチューニングの崩壊とRTX 5060 (16GB) の壁　ローカルLLM検証の果てに「決定論的モデル」へ至った全記録【後編】",
+      "url": "https://zenn.dev/studio_melchie/articles/ca4c7d483c0746",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T07:09:27Z",
+      "description": "前編では、自宅ラボ環境（MacBook Pro 48GB ＋ Windows RTX 5060 16GB）で4体のローカルLLMをマルチエージェント化し、コード生成を行った結果、**「監査モデルすらすり抜ける不審コードの混入」**という確率論の危うさに直面した経緯を書きました。 後編では、安全性をモデル内部から担保すべく挑んだ**「独自ファインチューニング（リワード蒸留）」での失敗とハードウェアの...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "スマホから9割5分、常駐AI執事の開発環境 ― 考える側の3経路と、実装の手",
+      "url": "https://zenn.dev/ferretbites/articles/323a4da9bab972",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T07:06:01Z",
+      "description": "自宅のPCで24時間動かしているAI執事「Tsukumo」の開発記です。前回はTsukumo自体の構成、単一プロセスに9モジュールを入れて、境界を引くのは別のマシンと別の寿命のところだけ、という話を書きました。今回は少し横にそれて、そのシステムを作っている側、開発環境の話です。どのAIに何を任せて、どこから指示を出しているのかを書きます。 先に結論を書きます。 開発の窓はスマホです。状況の把握も指...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "実験だったLLMルーターを、毎日使うアプリにした（3）—— 測ったら全部クラウドに逃げた",
+      "url": "https://zenn.dev/7thcode/articles/c5ac169d49e730",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T06:38:32Z",
+      "description": "第1回で製品の全体像、第2回で判定の二段構えの設計を書きました。最終回は測定です。実験編で使ったテスト20件を、そのままAssistantのAuto判定に流します。 リポジトリ： テストは5パターン（バグ修正／コードレビュー／要約・調査／分類・抽出／エージェント作業）×各4件で、正解ラベルは「ローカルで完結すべき（light）」12件、「クラウドへ上げるべき（heavy）」8件です。実験版ルーター...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "実験だったLLMルーターを、毎日使うアプリにした（2）—— 判定は二段構えにする",
+      "url": "https://zenn.dev/7thcode/articles/fe0b6f362c995c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T06:37:29Z",
+      "description": "第1回では、ローカルLLMがゲートウェイになるアプリAssistantの全体像を書きました。今回は中心部品である「判定」の設計を、コードを引きながら追います。 リポジトリ： 実験編の結論は「判定の一致率は、判定役の規模で決まる」でした。7bで75%、20bで85%、120bで95%。つまり判定役は賢いほうがいい。しかし製品の既定モデルはQwen2.5-7B-Instructです。一番弱い判定役で製...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "実験だったLLMルーターを、毎日使うアプリにした（1）—— Assistantという製品",
+      "url": "https://zenn.dev/7thcode/articles/bb70d67a898a92",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T06:36:25Z",
+      "description": "この半年、LLMルーターの実験を何度か測って記事にしてきました。 『慣れた』ローカルLLMがモデルを選ぶ —— ローカルモデルに自分の利用履歴（RAG）を持たせて、質問ごとに「自分で答えるか、大きなモデルに任せるか」を判定させた実験 3,000リクエストで判定役を検証する —— 判定役を120b級に変えると一致率がどう変わるか 声でモデルを選ばせる —— 入力を音声にして、話者2人で同じ測定をした...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コメントは「非常に高い」、点数は 4 ― 人の 5 段階評価のずれを LLM で読み直す",
+      "url": "https://zenn.dev/litalico/articles/2a5a8527202456",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T05:02:10Z",
+      "description": "この記事は LITALICO Engineers Advent Calendar 2026 カレンダー2 の 14日目の記事です 「このコード、そろそろリファクターしたほうがいいのでは？」を、AI に根拠付きで提案してもらう仕組みを作ってみまして（詳細はこちらの記事参照） AI はドメインごとに 1〜5 点で点数を付けます。それが当たっているのかどうか、テックリードにヒアリングシートで答え合わせを...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【第1回】本番AIエージェント設計の全体像：5層アーキテクチャと症状別トリアージ",
+      "url": "https://zenn.dev/snafkin547/articles/agentic-arch-01-5layer-overview",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T04:40:00Z",
+      "description": "本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第1回 です。 本番環境のAIエージェントで「応答が極端に遅い」「トークン課金が予測不能に跳ね上がる」「ツール呼び出しのハルシネーションや複数ステップでのドリフトが止まらない」といった問題が起きたとき、真因が単一のプロンプト文面にあるケースは稀です。エンター...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "無料枠を減らさない監視Botを作った。LLMに読ませるのは“変わった部分だけ”",
+      "url": "https://zenn.dev/ttake/articles/32a637c414302c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T02:50:44Z",
+      "description": "公式ページの変更を1日1回見張って、「自分の活動に影響がある変更かどうか」だけをLLMに判断させる監視Botを作り、さくらのVPS上で運用しました。 構成は、さくらのVPS（2Gプラン、石狩第1、Ubuntu 24.04）＋ OpenCode 1.19.6 ＋ さくらのAI Engine（基盤モデル無償プラン、モデルは gpt-oss-120b）です。Bot本体は Python 標準ライブラリのみ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「敵対的レビューは捨てろ」を、自分の31日分のログで確かめた",
+      "url": "https://zenn.dev/yottayoshida/articles/measure-harness-before-discarding",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T02:41:07Z",
+      "description": "2026年12月9日、「SDD も自然言語の仕様書も敵対的レビューも、自然言語中心のハーネスも、今すぐ全部捨てるべきだ」というポストが流れてきた。そこで挙げられていたものは、私が Claude Code で毎日使っているハーネスの部品とほぼ重なっていた。 ただ、ポストは敵対的レビューについて「実測や検証ベースで制御してないなら」という条件も付けていた。では、私は何を根拠にレビューの指摘を採用し、何...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code の /model に Codex を1枠足す。ローカル中継で、枠が尽きたら同じ会話で切り替える",
+      "url": "https://zenn.dev/kaz_hira/articles/claude-code-model-add-codex",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T02:28:03Z",
+      "description": "Claude Proと ChatGPT Plus(Codex)を両方使っています。Claude の枠が尽きても同じ会話のまま続けたかったので、普段使っている Claude Code の /model に Codex を並べました。サブエージェントも Codex で回しています。2026年10月23日から使っている構成です。 Claude の契約が無く、Codex の表を Claude Code に...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "13 言語・約 4 万件の実音声で、音声入力アプリの回帰テストを組んだ話",
+      "url": "https://zenn.dev/senortoru/articles/d467a86bfeb7b0",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T02:24:47Z",
+      "description": "音声入力アプリ「八耳 Hachimi」は、1 つのアプリで中国語・日本語・英語・韓国語・広東語などを話し分けられます。ところが、プロンプトを 1 行変えるだけで、ある言語では良くなり、別の言語では悪くなることがあります。人が全部聞いて確かめることはできません。 そこで、約 4 万件の実音声で、変更のたびに全体を測り直す回帰テストの仕組みを作りました。この記事は、そのデータの作り方と測り方の話です。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Pydanticによる構造化データと状態管理：AIエージェントの入力検証",
       "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-04",
