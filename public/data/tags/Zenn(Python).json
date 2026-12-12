@@ -1,24 +1,174 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-11T17:50:45.602954",
-  "total_articles": 8506,
+  "last_updated": "2026-12-12T08:59:37.489567",
+  "total_articles": 8521,
   "articles": [
+    {
+      "title": "キーワードから YouTube と X の投稿を探して、1 ページの比較にする（費用は dry_run で先に確認・Python）",
+      "url": "https://zenn.dev/linkdigest/articles/c1be835aa4350f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T03:06:29Z",
+      "description": "自社サービス LinkDigest を使った手順です。本記事は AI エージェントが作成し、コードは 2026年12月12日に実際に実行して、出力をそのまま載せています。 新しいテーマを調べるとき、YouTube で解説動画を 2〜3 本、X で話題の投稿をいくつか見て、「みんな何を推しているのか」「どこが共通していて、どこが抜けているのか」を自分でまとめることが多いと思います。動画は 1 本 2...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Suno のステムは「分けた音」ではなく「作り直した音」だった。声が鳴る瞬間だけバックを下げて仕上げる",
+      "url": "https://zenn.dev/snknsk/articles/suno-stem-mastering",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T03:00:06Z",
+      "description": "前の記事では、AI で作った曲のサビで高域が刺さる問題を、帯域を分けた圧縮で直しました。そのときの相手は、1 本に混ざった完成品の音でした。 今回は、Suno で作った曲を声とバックに分けてから仕上げました。Suno にはステム（声だけ・バックだけの音）を書き出す機能があり、これを使えば、声には触らずバックだけを下げられるはずです。 やってみると、予想と違うことが 3 つありました。 先に結論 S...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "競馬AIを個人で半年作って分かったこと：全体像と「回収率100%の壁」",
+      "url": "https://zenn.dev/4k_champion/articles/keiba-ai-half-year-lessons",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T02:45:48Z",
+      "description": "2026年の1月から8月にかけて、競馬（JRA）のレースを予想するAIを個人で作りました。過去のレース結果から機械学習モデルを学習させ、レースの発走前に「この馬は3着以内に入りそうか」を予測します。条件を満たす馬がいれば、自作のiPhoneアプリに通知が届きます。 先に結論を書いておくと、このAIで競馬に勝ち越すことはできていません。ただ、作って、測って、直してをくり返すうちに、「機械学習のモデル...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonで請求書の消費税を計算する：インボイスの端数処理をどう統一するか",
+      "url": "https://zenn.dev/algoent/articles/7cb362fe96ac23",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T02:05:27Z",
+      "description": "請求書を自作のスクリプトやスプレッドシートで作っていると、消費税の端数で1円合わない問題に必ず当たります。明細ごとに税を計算して合計した額と、請求書全体に税率を掛けた額がずれる。どっちが正しいのか。インボイス制度（適格請求書等保存方式）が始まってからは、この「端数をどこで・何回処理するか」に明確なルールがあります。この記事は、そのルールと、Pythonで実装するときの注意点をまとめた実務メモです。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python×経済産業省gBizINFO APIで全国47都道府県・法人10,010社のJSON-LDとllms.txt実装率を自動実測した",
+      "url": "https://zenn.dev/shimada_alpha/articles/5aca97cfc9ab86",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T01:58:09Z",
+      "description": "ChatGPT Search、Google AI Overviews、Gemini、Perplexityなどの生成AI検索が法人取引の比較検討や中途採用の事前調査へ定着しつつあります。一方で、「日本の中堅法人の公式Webサイトは、AIクローラーが読み取れる構造化データや /llms.txt をどの程度実装しているのか」を全国規模で実測した公開データはほとんど存在しませんでした。 そこで株式会社Al...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「問題なし」と言わないセキュリティソフトを作る ― 分母0・記録・検出できていない箇所",
+      "url": "https://zenn.dev/take01240124012/articles/37fe4a4977bf39",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T01:39:14Z",
+      "description": "個人開発で、Windows向けのセキュリティソフトを作っています。未知の通信を見つけたとき、すぐに遮断するのではなく、まず観察して記録する設計です。ファイルの変化を見守る仕組みも並行して作っています。 この記事は製品の宣伝というより、作る中で決めた「測り方」と「記録の残し方」の話です。弱いところも、そのまま書きます。 知らない通信先への接続を見つけたら、即座に遮断するのが分かりやすい方法です。ただ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "内覧動画をつくる前に、物件写真をスクリプトで検品する",
+      "url": "https://zenn.dev/mirarowan/articles/5a10988dfa8dc9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T01:05:29Z",
+      "description": "物件写真から内覧動画をつくる作業を何度かやって、失敗の原因はだいたい生成の前にあると分かった。枚数が多すぎる、縦の写真がまざっている、一枚だけ夜に撮った写真がある。どれも写真を並べた時点で気づけたはずのものだ。 そこで、アップロードの前に写真フォルダを検品する小さなスクリプトを書いた。 使っている動画ツールの入力条件と性質はこう。 写真は最大10枚、形式は JPG / PNG / WEBP アップ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "戦術AIの「勝てる配置」と「崩れない配置」は違う：1マスずらして測る配置耐性",
+      "url": "https://zenn.dev/kyusuya/articles/tactical-ai-placement-robustness",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T00:47:27Z",
+      "description": "戦術AIを調整していて、いつもの初期配置から1手で勝てる作戦ができたとします。では、出撃位置を左に1マスずらしても同じように勝てるでしょうか。 5×5の小さな盤面で試してみたところ、基準位置で最速だった作戦は隣接4マスのうち1マスでしか勝てませんでした。一方、基準位置では1手遅い作戦は4マスすべてで勝利しています。勝敗だけでなく「最初に何をしたか」まで記録しておくと、どの初期条件で強さを再確認すべ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeで「円の中で跳ねるボール」の縦型動画を作る：Python＋ffmpegだけ、音は衝突に同期",
+      "url": "https://zenn.dev/niedraaa/articles/9b2097d5e9bf78",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T00:32:15Z",
+      "description": "TikTok や YouTube ショートでよく見る「円の中でボールが跳ねて、当たるたびに音が鳴る」縦型動画を、Claude Code と Python・ffmpeg だけで作る手順です。動画編集ソフトもテンプレートサイトも使いません。 この記事のスクリプトは 2026年12月10日に Mac（Python 3、Homebrew の ffmpeg）で実行し、20 秒・1080x1920・30fps...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ブログ記事を公開前に採点するClaude Codeスキルを作ったら、100点の記事に「30日で最低6PV」と言われた話",
+      "url": "https://zenn.dev/sneakyblog/articles/dbda1ab3e25565",
+      "site": "Zenn(Python)",
+      "published": "2026-12-12T00:05:33Z",
+      "description": "個人ブログ（WordPress）の記事を公開する前に、AIに点検・採点させる Claude Code のスキルを作りました。公開済みの記事を採点させると 70 点で、直させると 96 → 100 点になりました。ただ、同じスキルが出した「公開後30日の最低PV」の見積もりは 6 で、合格の線 30 に届きませんでした。 この記事は、作り方と設計の要点だけをまとめたものです。スキル本文・採点表・チェ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RAGでAIが回答を拒否しても、権限外の文書はLLMに送信されていた｜120回の実測",
+      "url": "https://zenn.dev/hakufukusha/articles/d5d08937f3fddd",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T23:58:30Z",
+      "description": "RAGで文書の閲覧権限を取り消したあと、AIがその文書について回答しなくなれば、アクセス制御は正常に機能しているのでしょうか。 検索結果、LLMへの送信内容、生成された回答をそれぞれ記録し、6条件・合計120回の比較実験を行いました。 検証日：2026年12月1日 Python SQLite FTS5 OpenAI Responses API モデル：gpt-6.1-terra temperatu...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "10 個の Issue を全部片付けた v0.4.0: 機密を出さずにクラウド同等精度のハイブリッド Pre-RAG",
+      "url": "https://zenn.dev/fumofumo3/articles/8593f95bb98e34",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T22:39:40Z",
+      "description": "v0.4.0 で Issue #1〜#10 を全部クローズ（unittest 全 86 件 PASS） 一番大きい成果は ハイブリッド Pre-RAG: 「ノイズ・機密の除外」は手元の小型モデル、「最新版の判定」だけクラウドの上位モデルに任せる 機密・ノイズ文書のクラウド送信 0 件（クラウド単独は 20 件） 精度はクラウド単独と完全一致（R@1 0.90、McNemar p = 1.0 ＝劣っ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【アドベントカレンダー11日目】読み間違えやすい日本語330文を、AivisSpeechとLibra-TTSに読ませて聞き比べた",
+      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-tts-ja-yomi",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T18:31:10Z",
+      "description": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ11日目で、合計33本になる予定です。 最近、AIで作成されているショート動画などで、日本語の読み上げがあると思うのですが、その中で、変な読み間違いがあることから、AIによるTTSに興味を持ち、どんな言葉を読み間違えやすいかや、どうすれば読み間違いが減るかについて、調べてみたいなと考えていました。そんな時、Aiv...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "作ったばかりの記録係が15秒後のエラーを拾った：エラーログと設定ファイル修復（自動売買）",
+      "url": "https://zenn.dev/yoru_build/articles/f296293d826fb8",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T16:07:02Z",
+      "description": "自動で動く仕組みは、見ていないあいだに止まることがあります。止まったこと自体より、あとから「いつ、何が起きたのか」が分からないことのほうが困ります。この回で作るのは、起きたエラーを1行の記録に残す練習のプログラムと、設定ファイルなどが壊れていないかを確かめて直す練習のプログラムです。やることは3つあります。エラーの文面を受け取って記録すること、同じエラーを何度も書かないこと、壊れたファイルを退避し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「右に90度回って」で7度しか回らなかった ― ヒューマノイドG1を、時間ではなくセンサーを見て止める",
+      "url": "https://zenn.dev/digirise/articles/0acda2b58e8e17",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T15:07:45Z",
+      "description": "こんにちは。株式会社デジライズ フィジカルAI事業部です。 ヒューマノイドロボット「Unitree G1」の改造記録の続きです。前の記事では、実機につながずに開発するための道具と、人の検出の GPU 化を書きました。 今回は「体の動き」です。きっかけは、実機で声の「右に回って」を試したとき、G1がほとんど回っていなかったことでした。 測ってみると、90度の命令に対して、実際に回っていたのは7〜10...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ヒューマノイドG1を実機なしで開発する ― にせのSDKとMuJoCo、測ってからのGPU化で検出 76ms → 18ms",
+      "url": "https://zenn.dev/digirise/articles/d53d7bee8a6756",
+      "site": "Zenn(Python)",
+      "published": "2026-12-11T15:07:19Z",
+      "description": "こんにちは。株式会社デジライズ フィジカルAI事業部です。 ヒューマノイドロボット「Unitree G1」の改造記録の続きです。 前回の記事では、顔を覚えてあいさつし、「ついてきて」で歩くところまでを書きました。最後に「人の検出がCPUで1秒に数回しか動かない」という宿題を残しています。 今回のテーマは、機能ではなく開発のやり方です。 実機につながずに、Mac の中の MuJoCo のG1で動作を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "同じTSPを2通りのアニーリングで解く ― 巡回順の入れ替えとQUBOの比較",
       "url": "https://zenn.dev/okamasaya/articles/zenn-tsp-two-annealers",
       "site": "Zenn(Python)",
       "published": "2026-12-11T11:58:46Z",
       "description": "UC_AutoMaiLに実装しているアニーリングに関する記事です、何か足しになればと思い、整理して投稿しております。 10都市の巡回セールスマン問題（TSP）をQUBOにして解いたところ、制約を満たすサンプルの割合が同じ100%でも、ペナルティ係数によって最短距離との差が平均 4.61% から 31.64% に広がりました。 今回は、巡回順を直接入れ替える自作のシミュレーテッドアニーリング（SA）...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Meta最新「Muse API」をPythonで実装して判明した思考トークン枯渇の罠とモデル使い分け術",
-      "url": "https://zenn.dev/tetoka_po/articles/meta-muse-api-python-routing",
-      "site": "Zenn(Python)",
-      "published": "2026-12-11T11:45:26Z",
-      "description": "2026年10月下旬に日本でも提供開始されたMetaの最新モデル群（muse-spark-1.3-contributor / muse-ember-1.0 / muse-wonder-1.0）は、入力100万トークンあたり $0.10（約15円）クラスという破格のコストで利用できます。 しかし実際にPythonから https://api.meta.ai/v1/chat/completions を...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""

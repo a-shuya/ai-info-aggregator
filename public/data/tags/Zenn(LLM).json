@@ -1,8 +1,188 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-11T17:50:45.602954",
-  "total_articles": 8023,
+  "last_updated": "2026-12-12T08:59:37.489567",
+  "total_articles": 8040,
   "articles": [
+    {
+      "title": "業務システムへ生成AI・MCPを組み込むときの4つの安全ガードレール",
+      "url": "https://zenn.dev/torcheees/articles/enterprise-ai-mcp-guardrail-design",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T21:42:00Z",
+      "description": "生成AIやModel Context Protocol（MCP）を社内システムへつなぐとき、「プロンプトに『機密を出さないこと』『削除は確認すること』と書いた」という設計では、情シスや監査の審査を通しにくい。LLMの出力は確率的であり、プロンプト上の指示は入力データに紛れた命令（プロンプトインジェクション）や文脈の揺れで簡単に崩れる。 業務システムへ生成AI・MCPを組み込むなら、モデルの外側で機...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントに判断を任せる本 ― 出品委任の拡大、執筆の品質ゲート、ローカルLLM乗り換え実測",
+      "url": "https://zenn.dev/makase_roku/books/dc6aec583bb574",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T21:41:37Z",
+      "description": "AIエージェントに定型作業だけでなく実務上の判断まで任せる過程の一次実測集。出品判断の委任拡大と例外条件、執筆の品質ゲート（別セッションレビューと一次記録照合）、RX 9070（16GB VRAM）でのQwen4-35B-A3B実測と乗り換え見送り判断、Web版Gemini直接経路への生産移行を記録。売上¥0の現実も含めて公開します。無料範囲は、はじめに＋第1〜3章。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "月3,000リクエストで自作アプリ2つ：Discord翻訳とキャラ口調診断にさくらのAI Engineを組み込んだ",
+      "url": "https://zenn.dev/sasa_mkwy/articles/sakura-ai-engine-two-apps",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T21:22:01Z",
+      "description": "普段は創作活動やWebサイト運営をしていて、専門のインフラ・AIエンジニアではありません。ただ、自分で使いたい道具や公開ツールを作るなかで、テキスト生成 AI の API を使う場面が増えてきました。 個人開発で悩ましいのが、「ちょっとした自作アプリを動かし続けるための API コストと、急な仕様変更・課金事故への備え」です。実際に、使っていた無料クラウド枠が突然終了したり、移行候補のモデルが廃止...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「ハーネスは要らないのか」を読む：Freehand と5つの対照資料が示すエージェント設計の分かれ目",
+      "url": "https://zenn.dev/kentaro36/articles/freehand-harness-survey-2026",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T20:54:19Z",
+      "description": "エージェントの性能は、モデルだけでは決まりません。その外側にある「ハーネス」をどこまで作り込むべきかという問いに、正反対の答えを出す論文が出そろいました。 コーディングエージェント（プログラムの作成や修正を自律的に進める仕組み）を使うと、モデルの外側にたくさんの仕掛けがあることに気づきます。 数千語の指示文、20個を超える専用ツール、文脈が膨らむと自動で要約する仕組みといったものです。 モデルに文...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMガードレールをPython標準ライブラリだけで実装する：知覚と裁定の分離設計",
+      "url": "https://zenn.dev/gospel/articles/llm-guardrails-python-stdlib-architecture",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T20:30:45Z",
+      "description": "LLM エージェントのガードレールが本番で漏れる原因は、ほぼ一貫しています。「実行してよいか」の判断を、実行するのと同じモデルに任せていることです。プロンプトに「破壊的操作の前は確認せよ」と書いても、モデルは文脈次第で自分に例外を認めます。 そこで設計を二層に割ります。モデルは行為を 11 次元の数値ベクトルとして知覚するだけ。可否の裁定は、凍結された Python のカスケード関数が決定論的に下...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "オントロジーとは？ 基本と活用のメリット",
+      "url": "https://zenn.dev/jnch/articles/6da1faeb04ca76",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T17:20:55Z",
+      "description": "最近、「オントロジー」という言葉を、AIやデータ活用の話でよく見かけるようになりました。 私自身、「ナレッジグラフと何が違うんだろう」「セマンティックレイヤーとどう違うんだろう」と疑問に思っていたので、この記事では、そうした疑問の整理とオントロジーの基本、AIで使うメリット、オントロジー関連製品ごとの違いなどを整理します。 オントロジーは、もともと哲学で「存在とは何か」を扱う分野（存在論）を指しま...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自作ミニアプリをAIエージェントに操作させる：アプリ側で操作を宣言し、削除は確認カードで止める",
+      "url": "https://zenn.dev/sansakamoto/articles/6bfaf96a2f3911",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T16:38:07Z",
+      "description": "Koi Launch は、ChatGPTやClaudeとの会話で作ったミニアプリを、リンクで開けるように公開するサービスです。いま、そのアプリをエージェントに操作させる機能を開発しています（Webの限定プレビュー、開発中）。この記事は設計のメモです。 家計簿アプリを作り、チャットで「昼食を記録して、今月の合計を出して」と頼む。エージェントが記録を追加し、アプリの画面にも同じデータが出る。 エージェ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ポストシンギュラリィの開発理念: Return-on-Attention Development (RoAD)",
+      "url": "https://zenn.dev/lnokkun/articles/d12f837ee6a534",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T16:10:03Z",
+      "description": "LLM が当たり前になったこの先、開発者はどう生き延びればよいのだろうか。 新しい道具や使い方は、毎日のように話題になる。2023年にあれほど騒がれたプロンプトエンジニアリングも、いまでは話題の中心から外れ、harness engineering が語られるようになった。追いかけても追いつけない気がするのは、どちらへ進めばいいのか、その目印が見えないからだと思う。 そこで、道標を立ててみたい。Re...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 5070でQwen4を動かして36試行した。ローカルLLMに任せられる仕事と、任せられない仕事",
+      "url": "https://zenn.dev/wonderainews/articles/31f4713a1292a6",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T15:54:43Z",
+      "description": "クラウドのLLMは便利だ。けれど、試行を重ねるたびに「これ、全部クラウドに投げる必要ある？」と思うようになった。評価のために同じ課題を何十回も解かせる作業は、料金も気になるし、そもそも手元のGPUで回せるなら回したい。 そこで、手元のゲーミングPC（RTX 5070）でQwen4をローカル実行し、定番のプログラミング課題を12種類、各3回、計36試行させてみた。追加の機材は使わず、既存PCで回した...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに値段を作らせない — 「+411%高い」誤判定から作った、裏取りするAIの設計",
+      "url": "https://zenn.dev/parasite_notify/articles/e37d3aedf06618",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T15:21:41Z",
+      "description": "中古車の掲載ページを読み解く Chrome 拡張 VEXA を個人開発しています。前回の記事では、構成と「推定の精度を自分で測って公開する」までを書きました。 公開して数日、自分で毎日使っていたら、1日で3つの事故が起きました。 アルファードの最上級グレードを「+411% 高い」と判定した 本番で AI が一度も動いていなかったのに、誰も気づかなかった マイバッハや 911 が、いつまでも「判定保...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ユーザーが「完了」と言っても、ロボットの仕事は終わっていない",
+      "url": "https://zenn.dev/ai_practitioner/articles/054306cd45d2cc",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T14:53:05Z",
+      "description": "ロボットに「片付けが終わった？」と聞いて「終わりました」と返ってきたとしても、物理的なタスクが完了したとは限らない。会話上の確認と環境の状態を混同すると、Agentの評価は簡単に甘くなる。 2026年12月に公開されたRobot Daily Exam（RDE）は、家庭、オフィス、病院など6種類の模擬職場で、ロボットAgentが連続10日間働くベンチマークだ。[1] 一回限りの操作ではなく、日をまた...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMの日本語崩壊をどう防ぐか？──決定論的ハーネス解説本の見どころと実測",
+      "url": "https://zenn.dev/moonpour_c/articles/b5fece4fafa3b4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T14:13:05Z",
+      "description": "ローカル環境（オフライン）で大型の言語モデルを動かすと、外部 API に機密データを送らずに長文の技術解説やドキュメントを生成できます。 しかし、日本語で長文を書かせようとすると、ある壁にぶつかります。日本語の文章の中に、中国語の簡体字や、本来バッククォート（`）で囲むべき英単語が音もなく混ざり込んでしまうのです。 開発の初期、私はこう考えました。 「汚れが見つかったら、AI に『ルール違反だけを...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "YouTube ゲーム配信から「何のゲームか」を取得するのは大変というお話",
+      "url": "https://zenn.dev/fusic/articles/twitch-category-game-matching",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T13:31:12Z",
+      "description": "Fusic 永野です。 Twitch・YouTube Live・ツイキャスの配信を同時視聴者数で並べるゲーム配信のランキングサイトを個人で運営しています。ゲーム別のランキングを出そうとしたところ、ゲーム名がプラットフォームごとにバラバラで、YouTube に至っては API でゲーム名が取れませんでした。 この記事では Twitch のゲーム名を正として、Twitch API・IGDB・Jev(T...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "閉域ローカルLLMは5業務で使えるか：Gemma 4・Qwen3-VL同条件実測",
+      "url": "https://zenn.dev/torcheees/articles/closed-network-local-llm-5tasks-benchmark",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T13:26:45Z",
+      "description": "社外クラウドへデータを送れない製造・建設・金融・製薬の現場では、「オンプレミスのローカルLLMで日本語の業務はどこまで実用的か」が導入判断の分かれ目になる。 ただ、公開ベンチマークの多くは英語や汎用クイズ中心で、日本語の業務帳票や社内規程、仕様書のないAccess、建築設備図面を同じ条件で測った一次データは限られている。 そこでtorcheees株式会社は2026年10月〜12月にかけて、架空デー...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "10,000 行バッチの途中欠損ゼロ＆表現を損なわないゲーム翻訳：bf16.ai（GLM-5.3 Flash + GLM-5.3）実践…",
+      "url": "https://zenn.dev/bf16ai/articles/bf16-batch-pipelines-uncut-localization",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T13:07:33Z",
+      "description": "本記事は bf16.ai 公式技術ブログからの日本語技術共有です（最新の価格・CLI npx bf16ai ・API ドキュメントは bf16.ai/docs をご覧ください）。 TL;DR · バッチ＆ローカライズ設計要点 サイレント汚染のリスク：10,000 行の法務文書・医療記録・RPG 台詞処理では、拒否率がわずか 4.8% でも 480 行が欠損する計算になり、最悪の場合は「翻訳できませ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ゼロからAIエージェントのプロジェクトを作るーー1日目",
+      "url": "https://zenn.dev/toukiri966/articles/fe414b0590c804",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T13:07:13Z",
+      "description": "概要：一日目では、以下の暫定的な計画を立てました。 文書ステータス: Draft v1.0（レビュー待ち） 対象プロジェクト: 個人向け AI キャリア・仕事探し支援アプリ（Career Agent） Github: 開発方式: マイルストーン・ゲート方式（M0〜M7）＋ M3 内の段階的イテレーション開発（MVP優先） 想定期間（目安）は、個人開発（週 10〜15 時間程度の稼働）を前提とした概...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Meta最新「Muse API」をPythonで実装して判明した思考トークン枯渇の罠とモデル使い分け術",
+      "url": "https://zenn.dev/tetoka_po/articles/meta-muse-api-python-routing",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T11:45:26Z",
+      "description": "2026年10月下旬に日本でも提供開始されたMetaの最新モデル群（muse-spark-1.3-contributor / muse-ember-1.0 / muse-wonder-1.0）は、入力100万トークンあたり $0.10（約15円）クラスという破格のコストで利用できます。 しかし実際にPythonから https://api.meta.ai/v1/chat/completions を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMで字幕を訳すとき、前後の行をまとめて渡して区切り記号で戻す",
+      "url": "https://zenn.dev/blue_b/articles/eb4e25f139a6b6",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-11T10:45:10Z",
+      "description": "動画の音声から字幕(SRT)を作って翻訳まで行うデスクトップアプリを、Electronで個人開発しています。最新の2.6.0で、PCの中だけで動く翻訳モデルをTencentのHy-MT3に替えました。あわせて、字幕を1行ずつ訳すのをやめて、前後の行をまとめてモデルに渡すようにしています。 この記事では、その「まとめて渡して、また1行ずつに戻す」部分の設計を書きます。モデルはnode-llama-c...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "AIエージェントがハーネスを書き換えるとき、何を根拠に新しい版を採用するのか",
       "url": "https://zenn.dev/kiyoshisasano/articles/5874e46d970529",
@@ -89,16 +269,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-11T05:02:10Z",
       "description": "この記事は LITALICO Engineers Advent Calendar 2026 カレンダー2 の 14日目の記事です 「このコード、そろそろリファクターしたほうがいいのでは？」を、AI に根拠付きで提案してもらう仕組みを作ってみまして（詳細はこちらの記事参照） AI はドメインごとに 1〜5 点で点数を付けます。それが当たっているのかどうか、テックリードにヒアリングシートで答え合わせを...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "【第1回】本番AIエージェント設計の全体像：5層アーキテクチャと症状別トリアージ",
-      "url": "https://zenn.dev/snafkin547/articles/agentic-arch-01-5layer-overview",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-11T04:40:00Z",
-      "description": "本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第1回 です。 本番環境のAIエージェントで「応答が極端に遅い」「トークン課金が予測不能に跳ね上がる」「ツール呼び出しのハルシネーションや複数ステップでのドリフトが止まらない」といった問題が起きたとき、真因が単一のプロンプト文面にあるケースは稀です。エンター...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
