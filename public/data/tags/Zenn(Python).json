@@ -1,8 +1,178 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-13T01:05:03.749075",
-  "total_articles": 8532,
+  "last_updated": "2026-12-13T14:24:02.963344",
+  "total_articles": 8549,
   "articles": [
+    {
+      "title": "KeibaScraper V4をリリースしました",
+      "url": "https://zenn.dev/newvillage/articles/7c5d83685926bc",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T07:49:06Z",
+      "description": "これまで、netkeibaからレース結果や競走馬の情報を取得できるPythonライブラリ「KeibaScraper」を公開してきました。 今回、データの取得元をJRA（日本中央競馬会）の公式サイトに切り替え、KeibaScraper V4 をリリースしました。V4で取得できる出馬表、レース結果、オッズ、競走馬の血統や出走履歴は、すべてJRAが配信する公式情報です。 レース結果を見ていて、「今日勝っ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【自宅ラボ】Uptime Kuma障害を自動復旧して証拠スクショと報告書を残す（破壊試験つき）",
+      "url": "https://zenn.dev/chikara_inohara/articles/03_homelab_ai_auto_recovery",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T06:45:56Z",
+      "description": "自宅サーバーを放置運用していると、気づいたらサービスが落ちていたという場面が出てきます。外出先で通知をもらっても、スマホから SSH で入ってログを追って再起動するのは正直かなりしんどいですよね。 かといって、何でも自動で触らせるのは怖いです。設定が壊れたまま無限再起動したり、スクリプトが勝手にファイルを消したりしたら本末転倒です。 そこで今回は、Uptime Kuma（死活監視ツール）の障害検知...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIと一緒に Contoso Coffee データ分析をやり切った話",
+      "url": "https://zenn.dev/ojizou003/articles/06cc289cf0568c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T06:00:05Z",
+      "description": "架空のコーヒー会社 Contoso Coffee のサンプルデータを使い、dev.ipynb でデータ分析の学習を一通りやり切りました。 ポイントは次の2つです。 AI に学習計画（plan.md）を書いてもらった その計画に沿って、step by step でノートブック分析を進めた この記事では、どう進めたか・何がわかったか・何が身についたかをまとめます。 きっかけは、このコンテスト案内です。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ランサムウェア検知のエントロピー判定で「しきい値7.9固定」が失敗する理由と、サイズ別の決め方",
+      "url": "https://zenn.dev/lafine/articles/5c3daf29a23bbf",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T05:56:39Z",
+      "description": "ファイルが暗号化されているかを、バイト列のシャノンエントロピーで判定する処理は、ランサムウェア対策の基本要素です。1バイトは256通りの値を取るので、完全な乱数なら1バイトあたり8ビットになります。 実際に乱数を測ると、8ビットにはなりません。ウィンドウが小さいほど小さい値に偏り、しきい値を固定すると、暗号化されたファイルを1つも検知できないウィンドウサイズが出てきます。この記事ではウィンドウサイ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ピッチだと思ったピークは倍音だった",
+      "url": "https://zenn.dev/dldlpoler/articles/8315a6de1e016f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T05:12:51Z",
+      "description": "今回は、音声のスペクトルで一番大きなピークを声の高さだと思ったら、2倍の倍音だった話です。 1フレームのFFTで一番強かったのは187.5Hzでした。ところが、山の並びと波形の繰り返しを見ると、声の高さは約95Hzでした。 使ったのは、16kHzで録られた朗読音声です。はっきり発話している区間から512サンプルを取り出し、FFTをかけました。 512サンプルは32msです。周波数の目盛りは、16,...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIを使ってAIを使わないおもちゃを作る０１　2.5D流体物理シミュレーター",
+      "url": "https://zenn.dev/rikigakulab/articles/839bbc6617ef7b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T04:40:55Z",
+      "description": "開発の相談や試行錯誤、コード書きは AI を使い、NumPy / SciPy / OpenCV と WebGL2 シェーダの数式だけで動く、2.5Dマルチフィジックス水撃シミュレーター『力学水撃場 (Rikigaku Splash)』 を公開しました。 本文もAIが小難しいこと書いてますが当人は難しい用語は知りません。 • GitHub: 軽いお遊びツールのつもりで作り始めましたが、動きの納得感を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "サムネイル量産を「仕様JSON＋生成スクリプト」に寄せたら、作り直しがほぼ消えた",
+      "url": "https://zenn.dev/algoent/articles/069a8ccad9c1ad",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T04:14:07Z",
+      "description": "記事のサムネイルを毎回画像編集ソフトで作っていると、フォントサイズも余白も行間も、その日の手作業で微妙にずれます。デザインを統一したいのに、1枚ごとに「なんか違う」が積み上がる。そこで、サムネイルの仕様をJSONで書き、Pillowで描画する形に寄せました。 pill：上部の小さなラベル line1：見出し1行目 num：数字の行。[文字列, サイズ, 色（w=白 / o=オレンジ）] を並べた配...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Wear Less Rose-Tinted Glasses ― 音声認識辞書切替 ―",
+      "url": "https://zenn.dev/s13/articles/e5887f341693f3",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T03:51:51Z",
+      "description": "26年前にURLで辞書を切り替える音声認識を作っていた俺が、現代のAPIで再建してみたら、辞書の選択は文法から推定できたのに手元のゲートでは発話の始まりがどうしても取れなかった件 26年前、学生バイトで音声認識を触っていた頃の話だ。 今思い返すと、なかなかに荒っぽいことをやっていた。ブラウザで開いているURLを見て、裏で音声認識の辞書を切り替える。技術系のページを開いていれば技術辞書、そうでなけれ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コードをAIエージェント向けのグラフにするgraphifyをオフラインで試したら、正確さと落とし穴の両方が見えた",
+      "url": "https://zenn.dev/matsushima_a/articles/day-074-graphify-offline-code-graph-mcp",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T03:12:18Z",
+      "description": "GitHub TrendingのPythonで上位の常連になっているGraphify-Labs/graphifyを試した。 コードベースをTree-sitterでローカル静的解析し、Claude CodeやCursorなどのAIコーディングアシスタントが問い合わせできるナレッジグラフ(graph.json・GRAPH_REPORT.md・graph.html)に変換するツールだ。 このチャレンジ自...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コーディングエージェント自作ハーネス実践入門 ─Hooks・Worktree・pytest自動検証─",
+      "url": "https://zenn.dev/hadayalab/books/coding-agent-harness-engineering-py",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T03:11:44Z",
+      "description": "Claude CodeやCodex等の自律エージェント暴走をプロンプト頼みではなく決定論的コードで防ぐ実践書です。PreToolUse/Stop Hooks・Git Worktree並列隔離・ASTテスト改ざん検知・予算サーキットブレーカーをPython 3.12で実装します。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "メモを書くだけで育つ「わかってくれるAI」を、さくらのレンタルサーバに置いてみた",
+      "url": "https://zenn.dev/kajikimaguro/articles/memo-companion-sakura",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T03:07:26Z",
+      "description": "「やってくれるAI」はもうある。これは、あなたが書いたメモだけで育つ「わかってくれるAI」。育てた自分像は、ほかのAIにも持っていける。 エージェントは、こちらのことを知ったようなふりをして話してきます。でも、本当に分かってるの？という気持ちがありました。仕事上の付き合いだけの人と同じように、タスクを頼んだり、普段の作業をやってもらったりする中で自然に知ってもらう。それだけだと、こちらのことを本当...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "エンジニア視点で語る！Pythonで学ぶマクロ経済学入門 100",
+      "url": "https://zenn.dev/maszkot/articles/815c36f6458efb",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T01:43:04Z",
+      "description": "DJミオ：こんばんは！ラジオ教育番組「エンジニア視点で語る！Pythonで学ぶマクロ経済学入門」、今夜も始まりました。ナビゲーターはDJミオです。 DJレン：DJレンです。今回は記念すべき第100回の総まとめ回。タイトルは―― 「国の財布は家計と何が違うのか？ ― 財源・国債・人手不足・移民政策までつながる経済のしくみ」 です。 DJミオ：この100回、ずっと「マクロ経済学の基本を、Pythonで...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude CodeにWord文書を英訳させると、太字やリンクが消えるのはなぜか",
+      "url": "https://zenn.dev/hochikisu/articles/548f6f00aa2acb",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T01:22:32Z",
+      "description": "経費精算の手順書に、英語版も用意することになったとしよう。 元の手順書は、題名が太字で、本文の「経費精算システム」にはシステムへのリンクが付き、その段落の終わりに脚注がある。 手順には「手順1」「手順2」と番号が振られ、表の横には、締め日の注意書きを囲みで置いた（図1）。 元の手順書（ページの上と下を切り出した。破線のところで、ページの途中の余白を省いた。図2〜4も同じ） Claude Codeに...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "公開データを FastMCP で取得し、Claude Codeで可視化・分析（Data プラグイン）",
+      "url": "https://zenn.dev/miyazoo/articles/81258ec3c91a47",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T01:00:06Z",
+      "description": "最近、外部データを活用したいという話がよく出ます。また、私自身も MCP サーバーを使って何か作ってみたいと考えていました。そこで、この 2 つを組み合わせて試してみることにしました。 具体的には、公開データの API を呼び出す MCP サーバーを作って、Claude から公開データを取得できるようにしました。そして、Data プラグインを使って、簡単な可視化と分析もしてみました。 環境：Win...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "公開データを MCP （FastMCP）で取得し、Claude Codeで可視化・分析（Data プラグイン）",
+      "url": "https://zenn.dev/miyazawa/articles/e2045d430e3e3f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T01:00:06Z",
+      "description": "最近、外部データを活用したいという話がよく出ます。また、私自身も MCP サーバーを使って何か作ってみたいと考えていました。そこで、この 2 つを組み合わせて試してみることにしました。 具体的には、公開データの API を呼び出す MCP サーバーを作って、Claude から公開データを取得できるようにしました。そして、Data プラグインを使って、簡単な可視化と分析もしてみました。 環境：Win...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "売上合計が3,115円ずれるのはなぜ？ Pythonで作る、明細まで追えるCSV集計アプリ",
+      "url": "https://zenn.dev/mamada/articles/d435b7461af5d0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T00:05:53Z",
+      "description": "売上CSVを集計すると 4,093,226円。ところが日別の売上を足し直すと 4,090,111円。差額の3,115円はどこへ行ったのでしょうか。 原因は、取引日が「不明」になっていた食品の売上1件です。金額は入力されているので全体の売上には含めたい。でも、どの日の売上かは決められません。 毎週の集計でこうした差が出るたびに、元のCSVを開いて行を探すのは手間です。そこで、CSVを読み込むとグラフ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "zipfile.extractallは本当に危険か：Windowsで../と絶対パスを実測する",
+      "url": "https://zenn.dev/warrobotsxyz/articles/python-zipfile-extractall-safety",
+      "site": "Zenn(Python)",
+      "published": "2026-12-13T00:00:10Z",
+      "description": "ZIPの展開処理は、Zip Slip（../ によるディレクトリ脱出）が有名です。しかしPythonの zipfile.extractall() は、現在のバージョンでは危険なパスを無害化します。古い記事のまま「extractallは危険」と決めつけると、逆に必要な検証を落とします。 この記事では、Windows上のPython 3.11で ../・絶対パス・ドライブレター付きパスを実際に展開し、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "利確を伸ばそうと建値を上げたらヒゲで刈られて爆騰を見送った話——早すぎる建値ロックの罠とATRシャンデリア・エグジット",
       "url": "https://zenn.dev/df_blogger/articles/trailing-stop-whipsaw-chandelier-exit-atr",

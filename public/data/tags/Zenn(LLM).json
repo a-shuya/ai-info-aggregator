@@ -1,8 +1,168 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-13T01:05:03.749075",
-  "total_articles": 8054,
+  "last_updated": "2026-12-13T14:24:02.963344",
+  "total_articles": 8069,
   "articles": [
+    {
+      "title": "古事記はアマテラス中心のマルチエージェントシステムでは？",
+      "url": "https://zenn.dev/cosmopanda/articles/kojiki-multi-agent",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T12:46:52Z",
+      "description": "古事記はアマテラスを中心にしたマルチエージェントシステムでは？ 天孫降臨はデプロイでは？ そんな読み方をしてみたら、思った以上に話が噛み合ったので書いておきます。 古事記を読むと、神様はよく会議をしています。 困りごとが起きると神を集め、知恵の神に考えさせ、誰かを派遣します。返事がなければ、担当を替えたり、様子を聞きに行かせたりします。 これはマルチエージェントの運用そのものに見えます。 中心はア...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "家の中の仕事はローカル LLM、外に出す文はクラウド：自宅 Mac mini で 30 日 749 回の振り分け記録",
+      "url": "https://zenn.dev/aynyan/articles/hybrid-llm-local-cloud-routing",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T12:45:58Z",
+      "description": "個人の自宅環境で作って、毎日動かしている仕組みの記録です。コードは非公開のリポジトリにあるので、そのままの追試はできません。そのかわり、振り分けの決め方・設定の形・つまずいた所は、手元の Ollama と Claude（または他のクラウド LLM）があれば同じ形で組めるように書きました。 数字は、全部の LLM 呼び出しを 1 行ずつ残している記録（CSV）と、音声認識の計測表から拾いました。どこ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "サーバー代・警告ゼロでローカルAIアプリをMicrosoft Storeに公開した設計記録",
+      "url": "https://zenn.dev/colorfulwave/articles/3f43d7b748d89d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T12:34:25Z",
+      "description": "非エンジニア・業務担当者向けに「なぜ完全オフラインにこだわったのか」「現場での導入メリット」を噛み砕いて解説した記事は、noteにまとめています。社内共有や上長説明用にはこちらをご利用ください。 Windows向けに完全オフライン動作するAI文字起こし・PDF OCR・横断検索アプリ LocalStaff AI（音声認識 faster-whisper、話者分離 sherpa-onnx CAM++、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "週刊 ローカルLLM＆AIコーディングツール更新まとめ（12/5〜12/11）",
+      "url": "https://zenn.dev/girigiri_se/articles/9542072c12ff17",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T12:21:32Z",
+      "description": "ローカルLLMとAIコーディングツールの1週間の更新を、使い始めた立場で整理しています。 今週は Open WebUI に大きめの版（v0.14.0）が出ました。 対象期間は 2026年12月5日（土）〜12月11日（金）（日本時間）です。 Open WebUI v0.14.0：セキュリティ修正とDBのマイグレーションを含む大型更新。戻すにはバックアップが必要です Ollama v0.40.22：...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "分類をやめて解釈から始める ― 常駐AI執事のルーティングをエージェント型に変えた話",
+      "url": "https://zenn.dev/ferretbites/articles/7211aba804b1d4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T12:00:45Z",
+      "description": "自宅のPCで24時間動かしているAI執事「Tsukumo」の話です。第3回では構成そのものを書きました。今回は、その中で一番作り替えた部分、頼みごとの振り分け（ルーティング）の話です。 第1回：VRAM 8GB・24時間常駐AI執事のハイブリッドLLM構成 第2回：PR580本超でも回る、常駐AI執事の開発と運用 第3回：単一プロセスに全部入れた、常駐AI執事『Tsukumo』の構成 先に結論を書...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 4090×ローカルLLMで「実証済みPoC・修正PR・安全性証明書」まで全自動生成するMCP脆弱性診断ワークベンチを作った",
+      "url": "https://zenn.dev/myai/articles/local-llm-mcp-vuln-workbench",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T11:49:54Z",
+      "description": "MCP（Model Context Protocol）サーバーやAgent Skillsは、LLMに「手」を与える一方で、コマンドインジェクション・パストラバーサル・IDOR・ツール汚染といった古典的かつ新しい脆弱性の入口になります。 静的解析ツールは「怪しい箇所」を大量に挙げますが、本当に悪用できるのかは教えてくれません。LLMに任せると、今度は「それっぽい誤検知」が増えます。 そこで、LLMは...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "出典URLをモデルに直書きさせたら、404は出ずに過剰棄却が出た",
+      "url": "https://zenn.dev/penguin_2026/articles/31ece1e24899b0",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T11:30:35Z",
+      "description": "このシリーズの2本目で、ある行政チャットボットの公開コードを読んで、出典リンクが404になる仕組みを調べました。本文中のリンクはモデルが生成していて検証がなく、末尾の出典リストだけがサーバ側で解決されている、という2系統の構造でした。実機テストでは、記録した出典URL27件中12件が404でした（モデルも検索の仕組みも質問セットも違うので、今回の結果とは条件が異なる参考値です）。 一方、自作の行政...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "FastAPIとOllamaで構築する「機密保護×コスト最適化」ハイブリッドLLMルーティング基盤の実践と構想",
+      "url": "https://zenn.dev/toma_engineer4/articles/c0529230e52ed2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T10:59:40Z",
+      "description": "生成AIの業務・開発利用が一般化するにつれ、単一のクラウドLLM（Azure OpenAI Serviceや各種フロンティアモデル）にすべてのリクエストを投げる設計には明確な限界が見え始めています。 機密情報・個人情報の外部送信リスク: 社内ログ、顧客データ、未公開ソースコードをそのまま外部APIへ送信することへのガバナンス上の懸念 定型タスクにおけるAPIコストの肥大化: ログの分類、PII（個...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "個人情報を伏せてクラウドAIに送ったら、名簿と照らして当てられた ― 手元の4Bでどこまで守れるか",
+      "url": "https://zenn.dev/michishita_tkyk/articles/c590785f71cf07",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T09:28:13Z",
+      "description": "社内の相談メモを、クラウドのAIに読ませて返信案を作らせたい。でも、メモには名前も社員番号も、ハラスメントや家族の介護の話も入っている。 よくある答えは「手元のAIで個人情報を伏せてから送る」です。手元で名前を【人物A】に置き換え、クラウドから返ってきた答えを手元で元に戻す。クラウドには名前が渡らない。 「伏せてから送れば大丈夫」は、もっともらしく聞こえます。ただ、同じ会社の人が読めば、名前が無く...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "社内マニュアルPDFのRAGで、ColPaliよりテキストに寄せた方が安定した話",
+      "url": "https://zenn.dev/hirai_r/articles/0c685f120897f8",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T09:03:29Z",
+      "description": "社内マニュアルのPDFを対象に、RAG（検索拡張生成）の仕組みを作りました。 マニュアルは文章が中心ですが、図や表もたくさん入っています。PDFからテキストを抜き出すだけだと、図の中の説明や表の中身がうまく拾えず、検索にかからない情報が出てしまいます。 この記事では、図や表を含むPDFをどう埋め込むかを調べて試した結果、最終的に「全部テキストに寄せる」形に落ち着いた経緯を書きます。案件の固有の情報...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「Driveに置いて」で何が起きる？ AIのツール呼び出しを保存結果まで追う",
+      "url": "https://zenn.dev/makfield/articles/c3a2479e4095b3",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T08:55:56Z",
+      "description": "チャットに「このPDFを、Driveの『記事素材』に置いて」と書く。返ってきた「保存しました」にリンクが付いていれば、普段はそれで済む。裏側を作る立場になると、どの時点で「保存」と言ってよいのかが気になる。モデルが操作を提案した時点か、サーバーがリクエストを送った時点か。それとも、Driveから応答が戻った時点か。 PDFはすでにできていて、指定のフォルダに新しいファイルとして保存する。上書きも共...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "VRAM 8GB GPU 2枚で14Bを回すGo製AIゲートウェイを自作：電力-41%で速度-2.5%・ML予測誤差0.94秒までの実測記録",
+      "url": "https://zenn.dev/usia2525/articles/2gpu_ai_gateway_optimization",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T08:31:58Z",
+      "description": "自宅ラボでローカルLLMを常時運用しようとすると、ほぼ確実に「VRAM 8GBの壁」と「電気代・騒音の壁」にぶつかります。RTX 3070やRTX 2070のようなコンシューマー向け8GB GPUでは、4B〜8Bクラスの量子化モデルなら快適に動く一方、14Bクラスを実用的なコンテキスト長で動かそうとすると単体GPUのVRAMに収まりません。かといって2枚のGPUを常時連結して14Bモデルを常駐させ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "16GB VRAMでQwen4-35B-A3Bを128K・190 tok/sまで最適化・LoRA強化し、HolyFox日本語ベンチで検証",
+      "url": "https://zenn.dev/syzygy/articles/58ecb0e42463ca",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T08:26:42Z",
+      "description": "16 GB VRAM の環境で Qwen4-35B-A3B を 128K コンテキストのまま、精度を落とさず高速かつ自然な日本語で動かしたい。そのために推論エンジン Strata 上で、推論設定の高速化・2 つの LoRA 合成・56 層 Loop 推論（中間層を 2 周して実効層数を増やす手法）の最適化と動的切替を行い、HolyFox Natural Japanese Benchmark 全 1...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ゼロからAIエージェントのプロジェクトを作るーー2-4日目",
+      "url": "https://zenn.dev/toukiri966/articles/0556e8ef890161",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T05:11:46Z",
+      "description": "2日目から4日目までの間はシステムアーキテクチャについて考案し、最初のバージョンのアーキテクチャを設計しました。成果物はシステム設計書のSystemArchitecture.mdにまとめました。 バージョン1の設計書の内容を主に以下の部分に分かれています。 1.設計目標と設計原則 2.システム全体構成図 3.フロントエンド設計 4.バックエンド設計 5.データ設計概要（PostgreSQL + p...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに任せたローカルLLM導入記　動いたけど常用できなかった理由と、クラウドGPUでの約19〜33倍",
+      "url": "https://zenn.dev/kurotoppo/articles/b5761819d4886d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T04:52:09Z",
+      "description": "12月5日、15時18分。自宅のPCで日本語のLLMを動かしていた私は、こう言いました。 やはりか、一旦中断。 ここまでに、普段使っている画面から日本語で質問して、返事をもらえるようになっていました。画像生成に使っているComfyUIとつないだ一連の処理も、194.2秒かかりましたが、最後まで通りました。 そこまで動いたのに、どうして「やはりか」だったのか。 同じモデルをクラウドGPUに持っていく...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "16GBのMacBook AirでローカルLLMを品質ゲートにかけたら、1件88秒が2秒になった",
+      "url": "https://zenn.dev/kojiumeda/articles/local-llm-mac-tier1",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T04:38:38Z",
+      "description": "シフトや配車の計画をチャットで直せるツールを作っています。チャットの言葉を読み取る部分にはLLMを使っていて、いまはクラウドのAPIを呼んでいます。 これを手元のPCで動くLLMに替えられないか、確かめたくなった理由は2つあります。 1. お客様の事情 情報セキュリティの方針が厳しく、クラウドではなくオンプレミスで完結させたい、というお客様がいます。 全部でなくても、特定の用途だけはローカルで行い...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "【アドベントカレンダー12日目】AIとの会話の履歴から、自分がAIに伝えてきたことを抜き出してみた",
       "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-tacit-knowledge",
@@ -69,16 +229,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-12T13:14:40Z",
       "description": "ローカルLLMを始めた人が最初につまずくのは、だいたい同じ4か所です。GPUが使われていない、VRAMが足りない、モデルの選び方が分からない、Ollamaの設定が合っていない。この記事では、それぞれの確認方法と直し方を順番に書きます。 「モデルは動くけど遅い」という場合、まず疑うのはここです。内蔵GPUと単体GPUの両方があるPCでは、意図しない方で動いていることがあります。 Ollamaでモデル...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "google-genai × Pydantic 構造化出力の実践テクニック 6 選（＋おまけ）",
-      "url": "https://zenn.dev/google_cloud_jp/articles/google-genai-pydantic-hacks",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-12T12:41:00Z",
-      "description": "本記事は Google Cloud Japan Advent Calendar 2026 の 12 月 13 日（日） の記事です。 自己紹介: Google Cloud PSO（Professional Services Organization）でアプリケーション開発コンサルタントをしている伊藤裕一です。主な担当領域は、0→1 の本格的なプロトタイピング開発、1→10 のプロダクション化支援（...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
