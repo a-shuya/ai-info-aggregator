@@ -1,8 +1,48 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2026-12-14T05:15:41.889470",
-  "total_articles": 2475,
+  "last_updated": "2026-12-14T22:56:53.731147",
+  "total_articles": 2477,
   "articles": [
+    {
+      "title": "# 自作GPTは大きくすれば賢くなる？ モデル規模とデータ量を比較してみた",
+      "url": "https://zenn.dev/ryoryo0517/articles/79e5fc9f23f08b",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-14T13:01:29Z",
+      "description": "この記事は、自作GPTの実験記録の第2回です。前回はGPT型Transformerをゼロから作り、学習方法や生成方法を変えてみました。繰り返しはかなり抑えられたものの、自然に会話するのはまだ難しい状態でした。 () 前回、GPT型のTransformerを実装して日本語の会話データで学習させてみました。 文章の生成方法をGreedyからTop-pに変えると、同じ言葉を延々と繰り返す問題はかなり減り...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "lossは下がったのに正解率48%だった — 小さいモデルを育てる道具「Bonsai」の蒸留とLoRA運用",
+      "url": "https://zenn.dev/makoshino/articles/e1-bonsai-distillation",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-14T10:01:53Z",
+      "description": "学習が終わって、lossの曲線だけ見れば気持ちのいい下がり方をしていました。3.36から0.38。ところが検証データで測ったラベルの正解率は0.483で、6クラス分類としては「当たっているとは言い難い」数字でした。 これは、私が運用している自動取引システムの事後評価を小型モデルに覚えさせる実験の記録です。データは795件、学習675件・検証120件に層化分割して、LFM2.5-1.2B-Instr...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Snowflake の CLASSIFICATION で、電話営業が成約するか予測してみた",
+      "url": "https://zenn.dev/mochitec_tech/articles/2f3bef1312b677",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-14T08:22:58Z",
+      "description": "Snowflake には、答えの分かっているデータからパターンを学んで、新しい行がどのクラスかを当てる SNOWFLAKE.ML.CLASSIFICATION があります。予測したクラスと、クラスごとの確率を返します [1]。SQL だけで学習から予測までできて、自分でモデルを組む必要はありません。 使ったのは、ポルトガルの銀行が電話で定期預金をすすめた記録です。顧客が申し込んだか（yes / n...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonによる慢性腎疾患（CKD）患者の透析移行リスク推定：MCMCベイズロジスティック回帰モデルを用いた性能評価(2/2)",
+      "url": "https://zenn.dev/medstatspartner/articles/bayesian-performance-evaluation",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-14T06:58:46Z",
+      "description": "医療・ヘルスケアの分野で、pythonを用いた機械学習により新たな知見を得ることに興味があります。 本記事は、以前に投稿した「Pythonによる慢性腎疾患（CKD）患者の透析移行リスク推定：MCMCベイズロジスティック回帰モデルの構築(1/2)」 という記事の続きです。前の記事で構築したモデルを用いた性能評価の内容をご紹介します。 [GitHubのPythonコードを見る] () 構築したモデルを...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Snowflake の ANOMALY_DETECTION で、NYC タクシーの乗客数から祝日や大雪を見つけてみた",
       "url": "https://zenn.dev/mochitec_tech/articles/a8ce6bfe4b0d28",
@@ -164,16 +204,6 @@
       "image_url": ""
     },
     {
-      "title": "[論文紹介] The Polar Express: Muon optimizerのための最適な係数",
-      "url": "https://zenn.dev/airion_techblog/articles/polar_express_blog",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-12T09:47:23Z",
-      "description": "Airion株式会社でインターンをしている東京大学4年の吉平です。 AirionではAIに関する内容の勉強会を毎週開催しています。ラダー生成などを目的としてLLMの開発も行っており、LLMに関連する内容として、今回は近年のLLMの事前学習などで広く用いられているMuon optimizerでのNS iterationでの係数について、最近の研究でも用いられているPolar Expressについて紹...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "Transformerを理解するためのEmbedding入門",
       "url": "https://zenn.dev/beyond_fuji/articles/56905c09e5aa1a",
       "site": "Zenn(機械学習)",
@@ -189,16 +219,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-12T08:13:37Z",
       "description": "2026年12月8日に発表された Theta は、文章や画像ではなく、AIモデルの重みそのものを学んだモデルです。モデル1個を128次元の点に埋め込み（embedding）、5万モデル分の点を Model Atlas として公開しています。 この点の集まりから、モデルの家系（どの親から微調整されたか）が読めるかを試しました。公開されているのは埋め込みだけで、どの点がどのモデルかは書かれていません。...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "同一原理で複数モダリティ（画像・音声・言語…）複数タスク（分類・生成・異常検知…）が動く「汎用脳型アーキテクチャ」を作った話",
-      "url": "https://zenn.dev/taikatayose/articles/0210bb9ee91d96",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-12T07:12:58Z",
-      "description": "「汎用脳型アーキテクチャを作った」と言うと大きく聞こえるかもしれませんが、ここで言う「汎用」とは AGI を作ったという意味ではありません。 画像・音声・言語・論理といった異なるモダリティだけでなく、分類・生成・欠損補完・異常検知といった異なるタスクまで、誤差逆伝播を使わない 1 つの局所学習アーキテクチャで統一的に動かせるようにした、という意味での汎用性です。 まずはブラウザ上でそのまま動くライ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

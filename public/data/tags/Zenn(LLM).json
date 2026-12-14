@@ -1,8 +1,108 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-14T05:15:41.889470",
-  "total_articles": 8088,
+  "last_updated": "2026-12-14T22:56:53.731147",
+  "total_articles": 8098,
   "articles": [
+    {
+      "title": "週間枠を食い尽くすのは「見回り」だった。ログ監視を3層に分けて考える、ハイブリッドLLMの構想と現在地",
+      "url": "https://zenn.dev/shim_03248/articles/8696dc17bdb343",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T11:53:28Z",
+      "description": "私は普段、開発の相棒としてクラウドLLM（Claude）を使っています。便利なのですが、ひとつ困っていることがあります。週間トークン枠が切れるのです。 枠を圧迫しているのは、難しい設計相談ばかりではありません。ログを眺めて「異常はないか」を確かめるような定常的な見回りも、同じ枠を静かに消費していきます。しかも、生ログをそのまま外部に出すのはセキュリティ面でも気が引けます。 実際、枠が切れると数日間...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "1800億パラメータのLLMが32GBのMacで動くってホント？",
+      "url": "https://zenn.dev/nislab/articles/8d54a1f34cafc8",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T10:12:26Z",
+      "description": "NISLab Advent Calendar 2026、14日目の記事です！ 2026年11月、Hugging Face が 「1800億（180B）パラメータの LLM を、メモリ32GBの Mac で動かした」 という記事を公開しました。 180B は普通ならサーバーで動かすサイズです。なぜ Mac で動いたのか、仕組みをざっくり紹介します。 数値は Hugging Face のブログ（202...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカル LLM で SQL Server に仕事の問いを聞いた。集計は当たり、会社名は値の候補を添えると外れが減った",
+      "url": "https://zenn.dev/maruhana/articles/local-text-to-sql-business-questions",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T10:04:44Z",
+      "description": "ひとことで言うと 実際の仕事のデータは使わず、仕事を想定した仮のデータ（架空の会社の、公開されている見本のデータベース）に、売上の合計や取引先の担当者のような、仕事で聞きそうな問いを日本語で聞いた。合計や件数はほとんど当たったが、会社の名前が出てくる問いは、データベースの中の書き方と問いの書き方が少し違うだけで外れた。言葉の説明を書き足しても変わらず、データベースに実際にある名前の候補を先に添える...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GT 710はプロンプト処理で勝つのに、なぜ生成では負けるのか",
+      "url": "https://zenn.dev/eightman/articles/24afbcbc63c7d2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T09:20:14Z",
+      "description": "同じモデル、同じマシン、同じ測定条件でも、プロンプト処理と生成では勝者が入れ替わります。 プロンプト処理では、新しい世代の GT 710 が GT 430 の約1.35倍速い。 ところが生成では逆に、GT 430 が GT 710 の約1.52倍速くなります。 この記事は、その逆転がなぜ起きるのかを、手元にある旧世代GPUの実測だけで切り分けた短い検証です。新規の計測はしていません。元になった一連...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI が書いた開示要約の数字を、原文と突き合わせる 48 行の Python",
+      "url": "https://zenn.dev/tickercode/articles/tech-2026-12-13-check-ai-summary-numbers",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T09:09:37Z",
+      "description": "上場企業の適時開示を AI で整理して記事にしていると、困るのが数字の誤りです。文章の言い回しが少し硬くても読めますが、金額や株数が 1 桁違うと、記事として成り立ちません。 そこで、AI が書いた文章から数字を取り出し、それが原文に書いてあるかを機械的に確かめる小さなスクリプトを作りました。正規表現と標準ライブラリだけの 48 行です。この記事では、作り方と、実際の開示 12 本で試した結果を書...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "titlell飲食店経営のAI運用を「測ってから任せる」に変えた。クラウドエージェント×自宅サーバー×手元ベンチの実践記録",
+      "url": "https://zenn.dev/cookie220/articles/0047e8777ed965",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T08:02:57Z",
+      "description": "本記事は、Zennfes Autumn 2026 日本マイクロソフト協賛テーマ『私の考えるハイブリッドLLM～実践と構想～』の実践部門への応募記事です。筆者は現時点で Surface Laptop Ultra を所有しておらず、現在実際に運用している構成と実測値をもとに書いています。 元エンジニアで、いまは大阪で飲食店を2店舗経営しています。現場には立たず、経営側の仕事——求人、価格の確認、レビュ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【オープンモデルの設計図 #2】GPUがSSDを読みに行く。MFlashKVのI/O設計",
+      "url": "https://zenn.dev/_flux/articles/minimax-mflashkv-ssd",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T07:36:17Z",
+      "description": "こんにちは！FLUX CTOのEdwin Liです。 SSDはHBMより遅い。それでも、待ち時間の条件をそろえると、KVキャッシュをSSDに置いたほうが、サービス全体のスループットが高いケースがあります。MFlashKVの技術レポートでいちばん面白かったのは、ここです。 前編では、限られた計算資源でMiniMax M4を動かすためのモデル設計とコスト構造を見ました。そこで紹介したMFlashKVは...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "プロンプトを直す前に、テストケースを作れ——AIアプリ開発に「回帰テスト」を持ち込む",
+      "url": "https://zenn.dev/jackey_watawata/articles/c234d0bf252c87",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T07:33:09Z",
+      "description": "作る速さの次に来るのは、判定する仕組み。 エンジニアの私（Wataru Wyatt）がAIエージェントと一緒に個人開発をしていて、最近いちばん怖いと感じる瞬間があります。 「直したはずなのに、別の場所が悪くなっている」瞬間です。 プロンプトを少し変える。モデルを替える。指示の順番を入れ替える。その場で試した1件は良くなる。でも、昨日までうまくいっていた別のケースが、静かに壊れている。気づくのはだい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code Desktopで起きる5つの困った挙動と、2026年12月時点の扱い",
+      "url": "https://zenn.dev/mohhh_ok/articles/2026-12-claude-code-desktop-known-issues",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T07:31:11Z",
+      "description": "Claude のデスクトップアプリの Code タブ（以下 Desktop）で Claude Code を使うと、ターミナルアプリで動かす Claude Code（以下 CLI）には無い困った挙動がいくつかあります。2026 年 12 月 14 日の時点で、5 つについて、公式がどう扱っているかを GitHub の issue・公式の更新履歴・公式 docs で調べました。 Desktop だけで...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Playwright CLI v0.1.26 vs MCP v0.0.87 Windows実測：DOM爆発解消、軽さはCLI・速さはMCP",
+      "url": "https://zenn.dev/ochioyoutube/articles/823577a9c5b8fc",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T06:52:25Z",
+      "description": "AIエージェントにブラウザ操作をさせるとき、2026年春ごろまではよく次のように言われていました。 「@playwright/mcp は毎回巨大なDOMをコンテキストへ丸投げするのでトークンが爆発する。だから @playwright/cli 一択」 ところが、2026年12月現在の最新版（@playwright/cli 0.1.26 vs @playwright/mcp 0.0.87）をWindo...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "RTX5090でGPUサーバー構築 その3 - モデルデータを共通化する",
       "url": "https://zenn.dev/luxiar/articles/e9a676115c37ce",
