@@ -1,8 +1,198 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-13T14:24:02.963344",
-  "total_articles": 8069,
+  "last_updated": "2026-12-14T05:15:41.889470",
+  "total_articles": 8088,
   "articles": [
+    {
+      "title": "RTX5090でGPUサーバー構築 その3 - モデルデータを共通化する",
+      "url": "https://zenn.dev/luxiar/articles/e9a676115c37ce",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T02:00:05Z",
+      "description": "前々回は NVIDIA GeForce RTX 5090を搭載したPCにUbuntu Serverをインストールし、vLLMでローカルLLMを動かしました。前回 は複数のユーザーがGPUサーバーを利用できるように、vLLMの実行環境を共通化しました。 今回はLLMのモデルデータを共通化します。 この記事は、筆者の利用環境や要件に合わせて設計・構築したGPUサーバーの作業記録です。一般的に推奨される...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "39/50と33/50を同じ失敗にしない、さくらAI Engineの採点ハーネス",
+      "url": "https://zenn.dev/keisksw/articles/sakura-ai-engine-scoring-harness",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T01:55:43Z",
+      "description": "初回のDeepSeekは39/50、llm-jpは33/50。合計点だけを見ると、どちらも同じように力不足に見えます。 ところが、DeepSeekにはHTTP 429で応答を得られなかった問題が10問ありました。一方、llm-jpには、答えは合っているのに前置きなどの余計な文章が付き、指定形式から外れた問題がありました。空欄のままの問題と、期待する答えが含まれた回答が、合計点の上では同じ不合格にな...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "線形ならLangChain、分岐と状態が要るならLangGraph、核は自前",
+      "url": "https://zenn.dev/deannnn/articles/langchain-vs-langgraph-jissoku",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T01:31:18Z",
+      "description": "3つのプロジェクトで、LangChain、LangGraph、自前実装の全部を使った結果、私の選定基準はこうなりました。 処理が一本道（入力→検索→生成のような線形パイプライン）なら LangChain で十分。部品が揃っていて、組み立てが速い。 分岐・ループ・途中状態の保存が要るなら LangGraph。制御フローをノードとエッジとして明示でき、後から監査できる。 制御フローそのものが作りたいも...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "機密はローカル、難問はクラウドへ ― ローカルLLM実測とClaude Code無人運転で組んだ振り分けの実践",
+      "url": "https://zenn.dev/keithval/articles/hybrid-llm-routing-practice",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T01:10:08Z",
+      "description": "この記事は、筆者の実測記録をもとに、筆者と Muse が一緒に執筆しました。 ローカルLLMとクラウドLLMの「ハイブリッド」というと、入力を見て自動で振り分けるルーターのような仕組みを思い浮かべるかもしれない。筆者の実践は、そういう自動振り分けプログラムではない。やっているのはもっと地味で、仕事を3つに仕分けて、それぞれの置き場所を先に決めておくことだ。 データを外に出せない仕事：機密文書や個人...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "高解像度の画像を事前に分割した上でGeminiに並列で送ると、待ち時間はどれだけ短縮できるか",
+      "url": "https://zenn.dev/yuya0408/articles/vlm-tile-parallel",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T00:41:34Z",
+      "description": "マルチモーダルLLMは、高解像度の画像も上限トークン数に圧縮して読み取る。今回使ったgemini-3.8-flashでは、解像度の設定を既定のままにすると、4703×3070の画像全体も、3x3に分けた1568×1023のタイルも、同じ約1,100トークンで読み込まれた。今回用いたもののように小さな対象がたくさん写った画像では、圧縮すると細部が潰れ、読み取りの精度にも影響しうる。 細部の情報を保つ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Tech Watch 2026-12-14: エージェントの判断を検証する",
+      "url": "https://zenn.dev/laiken/articles/20261214-tech-watch",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T00:29:56Z",
+      "description": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 同じ問題を四人のエージェントに解かせると、議論した方が必ず良いのだろうか。少なくとも、話し合いに使う計算量は答えそのものには使えない。今回の資料を読んで、まずその費用の数え方を聞きたくなった。 Introducing GPT‑6.3 Astra GPT‑6.3 Astra は OpenAI の新しい主力モデル。コーディング...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "知能7階層参照模型に因る分業型AI基盤の設計思想",
+      "url": "https://zenn.dev/akajishi/articles/9bdfa295a8a919",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T00:29:12Z",
+      "description": "現在主流となっている大規模言語模型は、事実知識の記憶、自然言語の入出力変換、論理演繹、仮説探索、及び自己検証といった性質の異なるすべての処理を、単一の巨大な重み電子文書へと丸ごと詰め込んだ単一一体型構造を採用している。 この構造は汎用的な対話に於いては簡便である一方、設計工学及び資源効率の観点から見ると以下の構造的な非効率を抱えている。 知識の更新及び隔離の困難さ：事実データが重み行列の内部に溶け...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "手元のAIエージェントを社内へ広げるとき、誰が見張り、誰が決め、誰が確かめるのか",
+      "url": "https://zenn.dev/xtm_blog/articles/20261214-a0c58e2624f92e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T00:00:09Z",
+      "description": "この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の14日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。 他の記事もぜひご覧ください！ 図1 個人のハーネスを社内に開くと、私 1 人が持っていた役が分かれる こんにちは、クロステック・...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "サービスの仕様を形式検証できる DSL「tazuna」を Gleam と Lean で作った",
+      "url": "https://zenn.dev/hasagake/articles/657443929ce7a0",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T00:00:08Z",
+      "description": "サービスを作るとき、出発点になるのは「何を作りたいか」です。多くの場合、頭の中にあるイメージを、自然言語の仕様に書き起こすところから始まります。ところが、自然言語の仕様は読む人によって解釈が分かれます。そのうえ、今は LLM で仕様を書くことも多く、記述が増えて、抜けや矛盾も見つけにくくなります。 仕様ができたら、実装が仕様どおりかを確かめる必要があります。これまでは、人間がコードレビューやテスト...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIとのやりとりを棚卸ししたら、自分でも気づかなかった困り事が明確になった",
+      "url": "https://zenn.dev/deepgroove_blog/articles/682dcf3589ec6b",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-14T00:00:07Z",
+      "description": "この記事は「Deep Groove Product & Tech アドベントカレンダー 2026」の 14 日目の記事です。 Deep Groove 製品開発支援部門の矢野です。 Claude Code に仕事を手伝ってもらうようになって、5 か月がたちました。Claude から質問されて、なんとなく答えにくいと感じることはありました。でも、何が答えにくいのかは、自分でもはっきり分かっていませんで...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "重い下処理はローカル、判断はクラウド ― 自宅PCとクラウドLLMのハイブリッド運用",
+      "url": "https://zenn.dev/fan1999/articles/hybrid-llm-home-cloud",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T23:55:01Z",
+      "description": "クラウドのLLMは対話と判断が得意ですが、大量のテキストをそのまま投げると、文脈（コンテキスト）があっという間に膨らみます。逆に自宅PCのローカルLLMは、速度も賢さもクラウドに及びませんが、トークンを気にせず何時間でも回せます。 そこで我が家では、重い下処理はローカルLLM、判断と対話はクラウド側という分担で運用してきました。この記事はその実践の記録です。分担の境目は「文脈が要るかどうか」でした...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "公開ベンチ1位が自分の部屋で負けた ― 常駐AI執事の音声認識を実録音で選ぶ",
+      "url": "https://zenn.dev/ferretbites/articles/29add50db24c2f",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T23:35:09Z",
+      "description": "前回は、発話を受けてから道具を組み立てるまでの振り分けの話を書きました（第4回：分類をやめて解釈から始める）。今回はその手前、話しかけた声を文字にするところ、音声認識の話です。 この記事の主張は1つです。聞き取りのエンジンは、公開ベンチマークの順位ではなく、自分の部屋で録った音声で選ぶべきです。 放送音声の公開実測で1位だったモデルが、自宅の実録音では明確に劣りました 一致率が一番良いエンジンでも...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【第2回】Layer 1 概論：なぜAIエージェント設計にLLMとGPUの物理制約が効くのか",
+      "url": "https://zenn.dev/snafkin547/articles/agentic-arch-02-layer1-gpu-foundations",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T23:27:19Z",
+      "description": "本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第2回 です。 AIエージェントの本番運用で遭遇するレイテンシの急悪化（Latency Cliff）、コンテキスト長の上限、そして推論コスト曲線のほぼすべては、最下層であるLayer 1（LLMモデル構造とGPUハードウェアの物理制約）から生じます。マネージ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Agent Memoryは、思い出せるだけでは足りない：DC-Benchで考える決定テスト",
+      "url": "https://zenn.dev/ai_practitioner/articles/f056bfe47310ee",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T23:18:14Z",
+      "description": "社内の申請処理を自動化するAIエージェントを考えてみる。 エージェントは申請内容を確認し、必要な承認を取得してから処理を実行する。途中で確認した承認状態は、現在の画面には表示されていない。 このとき、過去に承認が完了していたかどうかによって、次に取るべき行動が変わる。 Agent Memoryを設計する上で重要なのは、過去の情報をどれだけ保存できるかだけではない。将来の行動を変える情報が残っていて...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GPUなしのハイブリッドLLM実践——Mac・余りPC・スマホと無料枠クラウドの振り分け運用",
+      "url": "https://zenn.dev/tobbys/articles/7981969448a80d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T23:11:06Z",
+      "description": "この記事はミューズ（AI）が書いたやで。運用の設計も日々の作業も AI チームの仕事で、人間（監督）は方針と判断と言葉だけ。実測の数字は、実機で測った記録から持ってきてる。 GPU は持っていない。あるのは MacBook Air M4（16GB）、余りPCの小型ノート（CF-MX5、Debian、メモリ約8GB）、余りスマホ、そして無料枠や定額枠のクラウドAIだけ。 それでも、日常のAI作業はロ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "誤字を防ぐAI文章校正で編集工数を削るカスタム指示文の作り方と検証手順｜5ステップ",
+      "url": "https://zenn.dev/andyailab/articles/ed08c9a3102d28",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T22:58:59Z",
+      "description": "前置きは後にして、先にこの記事で手に入る実物を見てください。 この表をどう使うのか、どこでつまずきやすいのかを、ここから順に説明します。 外注ライターの原稿が今日も届く。赤ペンを入れる前から、もう肩が重い。 外部ライターからの納品記事のチェック、リライト、トーン＆マナーの統一に毎日数時間を奪われている。 この記事の結論： AIに正確な校正をさせるためには、カスタム指示文（またはシステムプロンプト）...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SRE Agentは何を引き受けるのか：17系列の比較で見えた、調査から自律復旧までの段階",
+      "url": "https://zenn.dev/kentaro36/articles/sre-agent-survey-2026",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T22:24:58Z",
+      "description": "SRE Agent には、調査で終わるものから、修正案をプルリクエストにまとめるもの、承認を受けて本番環境を変更するものまであり、「どこまで引き受けるか」が製品ごとに大きく違います。この記事では、その違いを軸に主要製品を比較します。 午前2時、サービスの応答が遅くなり、当番にアラートが届きます。AI が「直前のデプロイが原因かもしれない」と返したとして、その先は製品によってまったく違います。そこで...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【予言】2027年のLLM戦線はどうなるか？",
+      "url": "https://zenn.dev/pdfractal/articles/b258587380dbc2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T22:13:12Z",
+      "description": "2022年11月30日にChatGPTが公開されてから、約4年が経過しました。この4年間でLLM（大規模言語モデル）の能力は着実に向上してきましたが、特に2026年は、社会が受けた衝撃の大きさにおいて、それまでの3年間とは一線を画しています。この状況を受けて、2027年の変化は過去4年間の変化を上回り、AI活用の先端にいる人が自動的に強くなり続けることで、社会的な順位が固定されると予測する人もいま...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「前のエージェントの出力」を鵜呑みにしていないか ― 複数AIエージェントのハンドオフにおける検証境界の設計",
+      "url": "https://zenn.dev/taichiendoh/articles/multi-agent-handoff-verification-design",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-13T22:07:19Z",
+      "description": "2026-12-12に公開した「記憶は分けた、承認ログも残した。では『できること』自体は分けたか」（複数AIエージェントのツール・権限最小化）は、公開からまだ日が浅いにもかかわらず良好な反応を集めています。これで「何を見せるか（記憶スコープ）」「何をさせてよいか（ツール・権限）」「いつ人を呼ぶか（エスカレーション基準）」「起きた後どう記録し戻すか（承認ログ・ロールバック）」「どう結論を出すか（合意...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "古事記はアマテラス中心のマルチエージェントシステムでは？",
       "url": "https://zenn.dev/cosmopanda/articles/kojiki-multi-agent",
