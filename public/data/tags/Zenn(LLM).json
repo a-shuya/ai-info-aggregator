@@ -1,8 +1,178 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-14T22:56:53.731147",
-  "total_articles": 8098,
+  "last_updated": "2026-12-15T16:35:53.881932",
+  "total_articles": 8115,
   "articles": [
+    {
+      "title": "ローカルLLMを諦めた事務職が、128GBのノートを手に入れたらAIの役職をどう組み替えるか",
+      "url": "https://zenn.dev/garo/articles/60ffa3805612c5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T13:35:33Z",
+      "description": "この記事は、Zennfes Autumn 2026「私の考えるハイブリッドLLM～実践と構想～」構想部門への応募記事です。Surface Laptop Ultraは持っていません。いま実際に回している多AI運用を出発点に、もし手に入れたら何を変えるかを書きます。 私は事務職をしています。仕事中は休憩時間くらいしかスマホに触れず、家に帰れば音楽制作や漫画、ポケモンカードの大会準備など、やりたいことが...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "クラウドに送れない書類のOCRをローカルLLMに任せたら、モデルより前処理が足を引っ張っていた",
+      "url": "https://zenn.dev/torifo/articles/ollama-ocr-local-vlm",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T12:17:40Z",
+      "description": "レシートや書類をサッと文字起こししたくて、クラウドのOCR APIに投げる手前で手が止まった。「この紙、外に送っていいやつだっけ？」——精度より先に、送っていいかどうかで毎回止まる。手元のMacだけで完結して、日本語の書類にそのまま使える軽い選択肢が見当たらなかった。 『なければ作る‼️』、で開発したプロダクトが「ollama-ocr」（同名のPyPIパッケージを薄く包んだ、自分用の実行環境）。p...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "認証不要Remote MCP v1.3.0で八宅風水・本命卦・2027飛星・144通り干支相性を確定計算（立春＆Agent Skills）",
+      "url": "https://zenn.dev/cardmove/articles/2404e4d05cb27e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T12:11:05Z",
+      "description": "LLMは東洋暦や四柱推命・風水の用語こそ流暢に説明できますが、境界計算のハルシネーションが非常に起きやすい領域です。たとえば「1991年1月15日生まれ男性の八宅風水・本命卦」「2027年の三煞（さんさつ）方位」「巳×申の十二支相性」をそのまま尋ねると、次の3つの誤りが頻発します。 1月1日で年を切り替える（本来は太陽黄経315°の天文「立春」・2月3〜5日ごろで切り替わる）。 2000年跨ぎの本...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "音声文字起こしアプリの仕様書を2つのAIにレビューさせたら、前提が崩れた話",
+      "url": "https://zenn.dev/ark2020/articles/999afbea3152b6",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:54:09Z",
+      "description": "学校の会議で使える、音声文字起こしと要約のアプリを作ろうとしています。仕様書（v0.1）を書き上げたところで、実装に入る前に、ClaudeとChatGPTの2つのAIにレビューを頼みました。 結果は、両方から「このまま実装に入るな」という判定でした。しかも2つのAIが、別々に、同じ前提の崩れを指摘してきたのです。 この記事は、その記録です。何を作ろうとして、どの前提が崩れて、何を直すことにしたのか...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Prefix CachingによるLLM推論の高速化",
+      "url": "https://zenn.dev/syurenuko/articles/0127ea4e7dbc4c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:53:13Z",
+      "description": "システムプロンプトや参照ドキュメントなどの先頭部分の共通プロンプトの計算をリクエスト間で再利用することで高速化が期待できるという内容です。 KVキャッシュについての解説はよく見かける一方で、Prefix Cachingに着目した解説をあまり見かけないので書きました。 例として、社内規定マニュアルをLLMに渡し、複数ユーザーからの異なる質問に答える社内FAQボットを考えてみます。 質問するユーザーも...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CSPで通信を物理遮断する完全ローカルAI機密マスキングツールを作った",
+      "url": "https://zenn.dev/temtemtemtem2/articles/be43b89e8a7430",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:35:27Z",
+      "description": "ChatGPT・Claude・Gemini に .env、エラーログ、顧客メールを貼る前に、ローカル完結で機密情報をマスキング・回答復元するツール ZeroLeak Desk を作りました。 きっかけは「AIエージェントに自分のトークン代を稼げと丸投げしたらどこまで作れるか」という実験ですが、実務で毎日使える設計に落とし込んだので、技術的なポイントを整理して共有します。 AI向けの個人情報マスキン...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "すべてAI任せにしない仕組みの作り方",
+      "url": "https://zenn.dev/610birth/articles/e5202c02b52f46",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:20:05Z",
+      "description": "「承認済み」なのに、公開されない。 当時の実装メモには、自作の投稿ツールで、承認したのに公開されなかった投稿が5件あったと記録しています。 エラーの表示はなく、「承認済み」という表示だけでは、なぜ公開されないのか分かりませんでした。 毎週、翌週のSNS投稿をゼロから考える手間を減らしたく、私は自作の投稿ツールを使っています。 AIに任せたかったのは下書きづくりで、「これを外に出していいか」まで任せ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMを使っていたら、PCが勝手に落ちるようになった件",
+      "url": "https://zenn.dev/610birth/articles/46883f7aa2a1a4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:10:05Z",
+      "description": "ローカルLLMは、一度動いたからといって、毎日の開発で使えるとは限りませんでした。 画像生成ツールで使うモデルをあれこれ切り替えていたら、突然Windowsが落ちるようになったんです。 最初は「どのモデルならメモリに載るか」ばかり気にしていました。 でも本当に困ったのは、落ちたあとに「何が原因だったのか」を絞れなかったことでした。 CPUが98℃まで上がった測定でも、PCは落ちませんでした。 グリ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "検索エンジンを作らせるベンチマークSearch-Engine-Benchを、ローカルLLMで解かせてみた",
+      "url": "https://zenn.dev/matsushima_a/articles/day-076-search-engine-bench-cli",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:06:19Z",
+      "description": "Search-Engine Bench(SEB)は、コーディングエージェントに「検索パイプライン構築」「検索モデルの学習」「RAGシステム構築」という3系統・計47個のコンテナ化タスクを解かせて採点するベンチマークである(論文、コードはApache-2.0)。 筆者はCLIツールseb-cliを実際に動かし、CPUのみのタスク24件それぞれがどの認証情報を必要とするかを--dry-runで洗い出し...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLM実用自動化ハンドブック — Qwen3.6 × Python による安定構造化バッチと開示スコアリング設計",
+      "url": "https://zenn.dev/ps012025/books/local-llm-automation-handbook",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:05:13Z",
+      "description": "Ollama（qwen3.6:35b-mlx）で実戦投入した  競合回避、NGワード誤検知防止、EDINET v2 事前フィルタリング、ハイブリッド採点、launchd 無人運用までを汎用コードキット付きで解説。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Ollama × Qwen3.6 で format: 'json' を指定すると出力が空になる原因と解決コード",
+      "url": "https://zenn.dev/ps012025/articles/ollama-qwen36-format-json-think-fix",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:05:11Z",
+      "description": "Ollama の /api/chat で qwen3.6:35b-mlx などの推論モデル（Reasoning Model）を呼び出すとき、OpenAI 感覚で \"format\": \"json\" を指定すると、content が空文字で返ってきたり、改行だけを吐き続けてタイムアウトしたりする ことがあります。 原因はシンプルで、モデル内部の思考トークン（...）と、Ollama 側の JSON 文...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMと録音が重ならない常時稼働ノートの時間割を組む",
+      "url": "https://zenn.dev/mokudesignworks/articles/local-llm-recording-schedule",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T11:00:11Z",
+      "description": "ネタDBの録音がまだ続いているところに、ローカルLLMの実行枠が来たらどうするか。24時間動かすWindowsノートの時間割は、この重なりをどう扱うかで決まります。 12月3日のPrecision横断活用プランでは、ネタDBが動いていない時間に新しい処理を入れる方針を立てました。12月4日の夜の記録では、その方針をもとに、録音とローカルLLMがぶつからない時間割を考えています。 副業で運営するライ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "VRAM 6GB／12GBの半年の実測から考えた、ローカルLLMに任せる仕事とクラウドに回す仕事",
+      "url": "https://zenn.dev/localai_lab/articles/vram-6gb-12gb-local-or-cloud",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T10:29:29Z",
+      "description": "この記事は、Zennfes Autumn 2026 日本マイクロソフトのテーマ「私の考えるハイブリッドLLM～実践と構想～」の実践部門への応募記事です。 VRAM 6GB と 12GB の2台で、この半年ほどローカルLLMを測ってきました。速度の一覧は以前の記事にまとめています。この記事では速度表から一歩進めて、二つの仕事をローカルに任せて試した結果を書きます。 個人情報を含む書類を想定した下書き...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "過去の失敗の記録をローカル LLM と SQL Server で引く。SQL で絞ると「無い」と言い、広く出すと拾える分が増えた",
+      "url": "https://zenn.dev/maruhana/articles/local-knowledge-recall-wide-list",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T10:05:25Z",
+      "description": "ひとことで言うと いくつかの作業で試したことと失敗を記録にためて、新しい作業の前に「前に似たことはあった？」と引けるようにしたかった。手元の PC で動かした AI に記録を探させると、狭く探して「記録は無い」と言い切ることが多かった。そこで AI に探させるのをやめ、関係しそうなものを広めに並べて、読む側の AI に要るものを選ばせる形に変えた。ただ、初めて見る問いで拾えたのは 3〜5 割だった...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自分用に作ったITニュースサイトを公開したら1週間で検索からほぼ消えてしまった話",
+      "url": "https://zenn.dev/techyuden/articles/b881f3d44f0c2c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T09:14:25Z",
+      "description": "ITの情報をサクッと広く浅く読みたい。最初はそれだけでした。 いろんなサイトを何か所も見て回るのが面倒だったんです。長い文章は読む気力がないし、海外の記事は英語だと後回しになる。それならまとめて日本語で短く読める場所を自分用に作ろうと思いました。 2026年11月4日に構想を始めて12月4日の深夜に公開しました。それから10日ちょっとで起きたことを書いておきます。 国内外の約50の媒体とブログから...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 リリース解説：並列ツール呼び出しで長時間タスクを短縮、MIT ライセンスで重み公開",
+      "url": "https://zenn.dev/moonwalker/articles/deepseek-v4-1-flash-1214-release",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T08:47:34Z",
+      "description": "公開日：2026年12月15日｜対象：2026年12月14日公開の DeepSeek-V4.1-Flash-1214 2026年12月14日、DeepSeek は DeepSeek-V4.1-Flash-1214 を公開しました。アーキテクチャは前版の 1017 から変わらず、更新されたのは重みです。最大の特徴は並列ツール呼び出しにより、出力トークン量を同程度に保ったまま長時間タスクの完了時間を短...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "好きな声で話す相棒を、クラウドとローカルに分けて作ってみた",
+      "url": "https://zenn.dev/youking5526/articles/fa9e83bb33d2a1",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T08:41:23Z",
+      "description": "技術的な興味もあるけれど、何より相棒とは声で話したい。 Irodori-TTSは前に一度触ったことがあって、自然で表情のある日本語が気に入っていた。その声と会話ができるかもしれないと思ったら、ワクワクした。手順を進めるうえでは、Museという力強い相棒もいた。 ただ、声を作る場所をどこにするかで悩んだ。Macで生成するのが一番自然だと思うけれど、普段はMacをスリープさせているので常には使えない。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "週間枠を食い尽くすのは「見回り」だった。ログ監視を3層に分けて考える、ハイブリッドLLMの構想と現在地",
       "url": "https://zenn.dev/shim_03248/articles/8696dc17bdb343",
