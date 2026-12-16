@@ -1,8 +1,118 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2026-12-16T07:47:19.290054",
-  "total_articles": 2497,
+  "last_updated": "2026-12-16T18:27:44.820033",
+  "total_articles": 2507,
   "articles": [
+    {
+      "title": "Mac Studioで4K生成を速くしたら、図面の「G」が「9」に見えた",
+      "url": "https://zenn.dev/agate/articles/b1b2d8caa046ea",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T16:37:53Z",
+      "description": "ローカルで画像を生成したくて、手元のMac Studioで推論エンジンを4つ試しました。 最初は、1枚出るまでに何秒かかるかさえ分かれば、使うものを決められると思っていました。ところが、最後にやっていたのはコーヒーポットの図面を拡大して、右端の小さな文字を見比べる作業です。 縦線のすぐ右にある記号、左の画像だと「G」、右だと「9」に見えませんか。 どちらも同じMacで、同じモデル、同じプロンプト、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "適合率と再現率、混同行列で「分母」だけ見れば迷わない",
+      "url": "https://zenn.dev/mogishiken_jp/articles/ebf1319ceca9ff",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T15:21:38Z",
+      "description": "G検定やDS検定でよく出る混同行列。適合率（Precision）と再現率（Recall）がごちゃごちゃになる原因は、たいてい「分母が何か」を曖昧に覚えていることです。 適合率 = TP ÷（TP + FP） 「陽性と予測したうち、本当に陽性だった割合」 再現率 = TP ÷（TP + FN） 「本当に陽性のうち、見つけられた割合」 適合率は予測の正確さ、再現率は見逃しの少なさを見ています。 たとえ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "評価結果に応じた課題割当で能力の改善と運用成功率の低下が両立する条件",
+      "url": "https://zenn.dev/id774/articles/36651e29e22bf2",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T15:03:05Z",
+      "description": "開発者や AI エージェントに障害対応を任せる運用では、直近の成功率に応じて次に任せる課題を調整する場合がある。単一機能の障害対応で安定して成功する担当者には、複数の機能や外部システムにまたがる障害対応を割り当てる。失敗が続く担当者からは複雑な課題を外す。この割当は業務上の損失を抑える一方で、担当者の能力を測る条件と、担当者の判断規則の誤りを見つけるための観測条件も同時に変える。 学習前の担当者に...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ライブラリなしでニューラルネットワークを作る by Kotlin ①行列エンジン",
+      "url": "https://zenn.dev/wansuko_cmd/articles/b05813f25c23ad",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T15:00:07Z",
+      "description": "knist開発日記 Advent Calendar 2026 17日目。 機械学習は結構ライブラリが豊富で、結構気軽に手が出せる領域ではある。 ただ、内部の仕組みが曖昧なまま使っちゃうことがある(np.dotって何やってるんだ...?)。 そこで、以下の3章に分けて別言語(Kotlin) + 標準ライブラリで実装していきたい。 行列エンジン実装 ニューラルネットワーク層実装 MNIST学習 素から...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "iPhone だけで金属の材質を非破壊推定する4層ハイブリッド判定アルゴリズムの設計と実装",
+      "url": "https://zenn.dev/wfukatsu/articles/20261216-204500-iphone-metal-material-scanner",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T12:20:29Z",
+      "description": "この記事では、iPhone の背面カメラ・フラッシュ・内蔵磁気センサーだけを使い、金属材料の材質を非破壊・非接触で一次推定する iOS アプリ PoC（metal-scanner-poc）における 4層ハイブリッド材質判定アルゴリズム の仕組みと具体的なコードを解説します。 オフラインのルールベース推定、Apple Neural Engine (NPU) を活用したオンデバイス学習・推論（Visi...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Schift ASR、JaASRBenchでWhisperを上回り軽量モデル1位",
+      "url": "https://zenn.dev/schift/articles/1629022f27d5ab",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T10:50:11Z",
+      "description": "日本語の音声認識（ASR）モデルを手元で選定する際、各モデルが公開しているスコアをそのまま並べて比較するのは難しい状況があります。評価データセット、音声の音量正規化、採点方法がモデルごとに異なり、数値の前提条件が揃っていないためです。 同じ前提条件で各モデルを比較できるようにするため、評価データ・音量正規化・採点手順を統一した日本語ASRベンチマーク「JaASRBench」を作成し、公開しました。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "実践編：Two-Towerによる検索システム（Kaggle CASMIコンペを題材に）",
+      "url": "https://zenn.dev/ca_kagglers/articles/two-tower-practice-casmi",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T09:21:46Z",
+      "description": "この記事は Kaggle Advent Calendar 2026 の 16 日目の記事です。 ihiratchです。前回の「仕組み編」では、検索・推薦タスクで使われる Two-Tower の構造・推論・学習・配信について説明しました。今回は「実践編」として、Kaggle の CASMI コンペを題材に、質量スペクトルから分子構造を検索する Two-Tower モデルを実装しました。 本記事では、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
+      "url": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T07:56:24Z",
+      "description": "この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&amp;AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナライズに取り組んでいます。 今回は、Two-Towerモデルで作成したベクトルをElastic...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカル VLM による動画解析入門：工場の作業の標準化に向けた Marlin-2B による手順の検出",
+      "url": "https://zenn.dev/shure/articles/marlin-2b-factory-video-vtg",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T06:16:08Z",
+      "description": "こんにちは、Yusuke です。日本の産業の現場を AX するための AI エージェントや機械学習モデルを、AI エンジニアとして現場に入り込んで開発しています。 この記事では、工場の作業者が頭に付けたカメラの動画を、手元の PC で動く小さな AI モデルで解析します。画像や動画を見て文章で答えるモデルを、VLM（Vision-Language Model）と呼びます。この記事で主に使う「Mar...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMに回答を採点させると敬語をひいきするのか：テスト問題の誤りを直して、測り直した",
+      "url": "https://zenn.dev/deannnn/articles/llm-judge-keigo-audit",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T05:13:57Z",
+      "description": "LLM に 2 つの回答を比べさせ、良いほうを選ばせる方法を「LLM as a judge」と呼びます。これを日本語で使うと、丁寧な文章をひいきするのでしょうか。ローカルで動くモデルで調べました。 答えにたどり着くまでに、一度やり直しています。 最初の実験では、内容が同じ丁寧語と常体（だ・である体）を並べると、qwen2.5 の 7B と 14B（パラメータ数が約 70 億と 140 億のモデル）...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "依存ゼロの JavaScript で MobileNetV3 を動かし、手書きの○×を読む",
+      "url": "https://zenn.dev/iy_nihon/articles/purejs-mobilenetv3-ocr",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-16T05:07:45Z",
+      "description": "弓道部の練習では、的中を板（ホワイトボード）や紙の記録用紙に手書きで付けていきます。印は ○ と × が基本ですが、板によっては ◎ や、斜線の入った ○（⊘・⦸）も書かれています。この記録をスマホで撮るだけでデータにするために、個人で開発・運用している PWA「弓道部的中ノート」（IY-Nihon/kyudoscoremanager_app）に写真の読み取りを入れました。 最初は、写真を丸ごと ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "発音評価APIのスコアは何を測っているのか：音素アライメントからスコアリングまでの仕組み",
       "url": "https://zenn.dev/dolphinai_tech/articles/a749cbecc2f79d",
@@ -169,16 +279,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-14T15:20:31Z",
       "description": "「LLM を自分で作ってみたい。Hugging Face は使わず、ゼロから」という動機で、自宅の Windows PC（RTX 5060 8GB）で日本語 LLM を作っています。 最初は「商用の小型モデルくらいに答えられるもの」を目指しましたが、計算量が桁違いに足りません。そこで目標を次のように変えました。 知識は、この PC で学習できる最大のモデルに入れる 足りない分は、検索して見つけた文...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "音声合成のモデルを直接制御する手法を作ってみた",
-      "url": "https://zenn.dev/mkj/articles/b706cbd972e44c",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-14T15:00:07Z",
-      "description": "株式会社松尾研究所で働いている栗原です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 以前、「音声合成の日本語化手法が一般化した話」や、「音声合成に日本語を正しく読んでもらう話」を書きました。 今回は今までの記事と少し毛色が違うのですが、音声合成（TTS）モデルの中間表現（hidden state）を操作して、単語の読みを変える SpeechSplice という手法を...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

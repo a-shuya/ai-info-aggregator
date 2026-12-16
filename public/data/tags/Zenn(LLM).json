@@ -1,8 +1,188 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-16T07:47:19.290054",
-  "total_articles": 8132,
+  "last_updated": "2026-12-16T18:27:44.820033",
+  "total_articles": 8149,
   "articles": [
+    {
+      "title": "定時で帰るためにAIエージェントにインフラ調査を任せたいが、怖いのでローカルLLMと読み取り専用から始めた話",
+      "url": "https://zenn.dev/snowlan/articles/3f0a7199bd2857",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T08:23:26Z",
+      "description": "日々の運用や確認作業を少しでも減らして定時で帰りたい。その一心で「最近流行りのAIエージェントにLinuxサーバーの一次調査くらい任せられないかな」と考えるようになった。 ただ、最近のZennのトレンドを見ていると、AIエージェントにコマンド実行や権限を渡した結果「想定外の操作をされた」「非決定論的な動きが噛み合って事故りかけた」みたいな話が結構多い。私もインフラや自動化の現場に長くいるので、よく...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "TypeScriptでMCPサーバーを作る：社内の受注照会をClaudeから呼ぶ",
+      "url": "https://zenn.dev/riize/articles/mcp-server-typescript-order-lookup",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T08:03:29Z",
+      "description": "社内の業務データをAIから引けるようにしたいとき、最初の一歩として手頃なのが「照会だけするMCPサーバー」です。この記事では、受注番号を渡すと受注の状態と納期を返すサーバーを、TypeScriptで最小構成で書きます。 MCP（Model Context Protocol）は、AIアプリケーションと外部のツールやデータをつなぐための公開仕様です。サーバー側が「ツール」や「リソース」を公開し、Cla...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "言語模型を無記憶の演算器へ再定義する決定論的ハイブリッドAI基盤『KratOS』の実践と構想",
+      "url": "https://zenn.dev/akajishi/articles/409885437f8285",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T07:34:41Z",
+      "description": "大規模言語モデル（LLM）の運用において、「軽量な処理は小型モデル、複雑な推論は大型モデル」といったモデルの使い分けによるハイブリッド構成が広く採用されています。しかし、実務や個人の作業基盤で継続的に利用する場合、モデル性能の向上や組み合わせの工夫だけでは解消できない構造的な限界が存在します。それが、確率的な言語予測に起因する事実乖離（ハルシネーション）と、文脈の肥大化に伴う推論品質の劣化です。 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【ゆるっとAI基礎 #8】AIがすぐ「いいですね」と言うのはなぜ？",
+      "url": "https://zenn.dev/daphne/articles/ai-yes-man-why",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T07:00:06Z",
+      "description": "前回は、システムプロンプトの話をした。会社が書いて、会話のいちばん上に毎回置いている指示だ。自分で書ける指示も同じように置かれるけれど、会社の指示よりは弱いし、絶対ではない。 その最後に、こう書いた。ふだんAIと話していると、こちらの言うことにやたら「いいですね」と調子よく合わせてくることがある。あれも、会社のシステムプロンプトにそう書いてあるせいなんだろうか。それとも、AIそのものの癖なんだろう...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに書かせた長い文書が途中で切れるのを、Python 標準ライブラリだけで検出する",
+      "url": "https://zenn.dev/ai_jikogakari/articles/59eea5815e5614",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T06:59:02Z",
+      "description": "AIに書かせた長い文書が、途中で切れていないかを機械的に確かめる方法をまとめます。Python の標準ライブラリだけで書いた検査スクリプトと、ダミー文書2つで実際に動かした出力を載せます。 この記事のスクリプトは、筆者の Mac（Python 3.9.12）で動かして確かめたものです。AIの出力が何字で切れるかといった、製品ごとの仕様は扱いません。扱うのは「受け取った文書が最後まで届いているか」を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "quantGAIクオンツプラットフォームの更新日記-2026-12-13～15",
+      "url": "https://zenn.dev/gzh1994/articles/quantg-diary-20261213-15",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T06:06:53Z",
+      "description": "QuantG は私が開発している日本株の研究基盤です。システムが「銘柄選びの法則」の候補式を自動で出し、過去の相場データで検証して、合格したものを「法則プール」に収め、毎日の判断に使います。10〜12 日は日記を書いていませんでした。45 件の定義を見直して再点検し（12 件を削除して 33 件を残しました）、全面的な作り直しを始め、新しい発掘方式「ペア試験」の準備も整えました。今回は 13〜15...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ハイブリッドLLMの境界線は「賢さ」ではない──Obsidian×AI運用から設計する、128GB母艦・クラウド・人間の3層構成",
+      "url": "https://zenn.dev/nxf/articles/915b342ac4f42a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T05:26:14Z",
+      "description": "この記事は Zennfes Autumn 2026「私の考えるハイブリッドLLM〜実践と構想〜」構想部門への応募記事です。Surface Laptop Ultra の実機は持っていません。いま手元にある Mac mini M4 と Obsidian、クラウドのAIエージェントを毎日回している立場から、「128GBのユニファイドメモリを持つ持ち運べる母艦が1台あったら、仕事の境界線と安全設計をどう組...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "オプションの後ろに書いた指示が、エラーも出さずに捨てられていた",
+      "url": "https://zenn.dev/marunage_kacho/articles/ai-trial-list-option-swallow",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T05:00:13Z",
+      "description": "Claude Code の更新履歴を眺めていたら、こんな一行がありました。 「--allowedTools などリスト型のオプションの後ろに書いたプロンプトが、何のメッセージもなく捨てられていたのを直した」 ...手が止まりました。裏で毎日AIを claude -p で動かしているので、他人事じゃない。手元はまだ古い版（2.1.316）だったので、直る前の動きを自分で確かめてみることにしました。 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code/Codexを夜間放置して痛い目を見ないための予算上限と強制停止の設計",
+      "url": "https://zenn.dev/doi_doi/articles/9f51eb0ce577af",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T04:37:38Z",
+      "description": "朝起きて確認したら、テストが通らないまま同じエラーを何百回もリトライして、APIの請求額だけが跳ね上がっていた。Claude CodeやCodexで自律ループや夜間バッチを試すとき、誰もが一度は警戒する場面です。 「プロンプトに『勝手なことをするな』『同じ失敗を繰り返すな』と書いておけば大丈夫」と思われがちですが、ツール実行のループや迷走が始まると、自然言語の指示だけでは止まりません。モデルが指示...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【AI悪用】サイバー攻撃だけではない。Anthropicのレポートの事例から、エンジニアが見直したいAIの入口",
+      "url": "https://zenn.dev/ykbone/articles/202612-security-ai-misuse-report",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T04:00:23Z",
+      "description": "AIの悪用と聞くと、サイバー攻撃を思い浮かべる方が多いのではないでしょうか。 Anthropicが公開した2026年9月版の脅威レポートには、偽ニュースサイトの記事づくりや、通信を監視する仕組みの開発にも、AIが使われた事例が載っています。 本記事では、レポートの7分野と、事例から見えてきたことをご紹介します。 事例を並べると、人手がかかる作業をAIが代わりにしていることと、AIを使うための入口が...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Polyrepo のチームで AI 活用を育てる Home Repo Pattern と GitHub Projects",
+      "url": "https://zenn.dev/unite_techblog/articles/299b24a27921f2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T04:00:09Z",
+      "description": "この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 16 日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 マルイユナイトでソフトウェア開発担当をしている irihit です。 マルイユナイトでは主にフィンテック領域の開発を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RunPodの課金事故をゼロにする：4090を1週間つけっぱなしで$150溶かす前に仕込む自動Terminate",
+      "url": "https://zenn.dev/studysun/articles/c2aade651be3b5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T03:51:43Z",
+      "description": "※本記事には紹介リンクを含みます。紹介リンク経由＋Google SSO＋新規＋$10以上チャージで$5〜$500のボーナス対象になります（大半は$5、約96%が$10以下、欧州は固定$5、90日で失効、メール登録は対象外）。 👇 紹介リンクはこちら RunPodのPodは秒単位課金で、止め忘れると残高が尽きるまで課金が続きます。対策は「Podが自分で消える仕組み」を先に仕込むこと。学習スクリプトの...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMのNGワード検品で『投資助言ではありません』が誤爆する罠とマスク処理",
+      "url": "https://zenn.dev/ps012025/articles/llm-ng-word-disclaimer-false-positive",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T03:16:06Z",
+      "description": "ローカル LLM のバッチ出力に禁止ワードチェック（NGワード検査）を入れると、高確率で 「安全な免責文言を書いたせいで、正しい出力までリジェクトされる」 自己矛盾にハマります。 たとえば禁止語リストに \"投資助言\" や \"保証\" を入れておくと、モデルが誠実にリスク注記を書いた瞬間に引っかかります。 単純な if word in text: の部分一致では、「〜ではありません」という否定文脈まで...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "M2 Max 96GBでDeepSeek V4.1を断念し、Qwen4・Qwen3.8・Inklingの3役分担へ落ち着いた実測",
+      "url": "https://zenn.dev/knwg_s05/articles/5312a091279c84",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T03:13:26Z",
+      "description": "MacBook Pro（Apple M2 Max、38 GPU cores、96GB unified memory、GPU 上限 77.8 GiB、2TB SSD）でローカル LLM の構成を見直しました。 以前の記事では、昼の主力モデル Qwen4-35B-A3B を Ollama から oMLX + DFlash2 へ移し、約 1.5 倍速（約 90 tok/s）にした実測をまとめました。 今...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "照合できなかったことも記録したら、分母が見えるようになった",
+      "url": "https://zenn.dev/penguin_2026/articles/4cb5386a858149",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T03:02:20Z",
+      "description": "前回の記事で、意図的にボットを壊して誤りを起こし、内容照合（回答中の金額や期限が出典ページ本文に本当に含まれているかを機械的に照合する仕組み）がそれを拾えるかを見ました。そのとき残った留保の1つが、「出典が付かなかった回答は照合自体が走らず、フラグが出ない」というものでした。 その記事にコメントで、「出典がなくて照合できなかったこと自体も、検証記録に残す想定ですか？」と質問をもらいました。現状は残...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "合成データでLLM機能の評価基盤を作る",
+      "url": "https://zenn.dev/knowledgework/articles/synthetic-eval-dataset-llm",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T03:00:06Z",
+      "description": "この記事は、KNOWLEDGE WORK Advent Calendar 2026の12日目の記事です。 LLMを使った機能、皆さんはどうやって開発・運用・保守をしてますか？ 今やLLMなしで成立しえないサービスは多々ありますが、通常のソフトウェアエンジニアリングとは性質の違う、以下のような課題があります。 開発: 検証サンプルが足りず、リリースしてみたら期待した精度が出ない 運用: プロンプトを...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ログと機能要望で回す自律進化 ― 常駐AI執事『Tsukumo』の改善ループ",
+      "url": "https://zenn.dev/ferretbites/articles/071369de757d20",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T02:52:34Z",
+      "description": "前回は音声認識の話でした（第5回：公開ベンチ1位が自分の部屋で負けた）。今回は、記録の話です。 この回で書きたいことは、2つあります。1つは開発手法としての話です。ログ設計は、私のAI駆動開発の柱だと思っています。もう1つは到達点の話です。その記録の仕組みが、最終的に何につながるかという話です。 順番としては、まず開発手法としてのログ設計から書きます。次に、できなかったことを記録する機能要望の話を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Sakana Code のトークン節約プラグインを 6 つ測ってみた。費用が下がったのは 2 つだった",
+      "url": "https://zenn.dev/fatcorn753/articles/4d39786ce8b6df",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T02:36:09Z",
+      "description": "Sakana Code CLI(v0.2.1)の middleware / tool プラグインで、トークンを節約するものを 6 つ作り、sakana exec --json の A/B で費用を測った 費用が下がったのは 2 つ: 呼び出し回数を減らす batch-hint(全文読みで -15〜16%)と、ノイズの多い出力を整える smart-trim(テスト・ビルド作業で -28.8%) 残り...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "論理 Lint を作ってみたら、設計が変わった ―― LLint の構想から PoC まで",
       "url": "https://zenn.dev/kisaburo_y/articles/llint-design-changed-by-poc",
@@ -129,16 +309,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-15T14:12:44Z",
       "description": "ローカルLLMを日常のチャット用途で運用していると、モデルの知識カットオフ以降の出来事や最新の製品情報に答えられないという壁に必ず突き当たります。 この制約を補う手段として有力なのが、ローカルLLMにWeb検索ツール（Function Calling）を組み合わせる構成です。 本記事では、Ryzen 7 255（メインメモリ 64GB） のメインPC環境において、LM Studio と googl...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "日本語強化版 Qwen4 が英字の固有名詞をカナにする問題を logit_bias プロキシで防ぐ",
-      "url": "https://zenn.dev/yellowback/articles/qwen4-ja-clean-name-bias-proxy",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-15T14:07:15Z",
-      "description": "Qwen4-35B-A3B の日本語強化版 ja-clean（satost112/Qwen4-35B-A3B-ja-clean-GGUF）を llama.cpp で使ったところ、記事の要約で 英字の固有名詞を勝手にカタカナにして間違える 癖がありました。 この記事では、llama-server の前に小さなプロキシを置き、logit_bias を自動で付けてこれを防いだ方法を紹介します。モデルの評...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
