@@ -1,24 +1,194 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-15T16:35:53.881932",
-  "total_articles": 8115,
+  "last_updated": "2026-12-16T07:47:19.290054",
+  "total_articles": 8132,
   "articles": [
+    {
+      "title": "論理 Lint を作ってみたら、設計が変わった ―― LLint の構想から PoC まで",
+      "url": "https://zenn.dev/kisaburo_y/articles/llint-design-changed-by-poc",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T20:11:54Z",
+      "description": "2026 年 10 月に、論理 IDE の構想を記事にしました。 文章を命題に分け、命題のつながりを世界モデル（.wm）と照らし合わせて、論理の飛躍や足りない前提を見つける。そういう道具の構想です。実験結果はありませんでした。 12 月に、その中の検査器「LLint」を小さく作りました。動かしてみると、構想のうち残った部分と、捨てた部分がはっきりしました。この記事は、その差分の記録です。 次の文章...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "生成AIでは描けない「介助の図」を、Blenderのマネキンと検査つきフローで作る",
+      "url": "https://zenn.dev/pitchipt/articles/1240cfe879381a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T18:31:06Z",
+      "description": "理学療法士（PT）をしています、ぴっちPTです。 この記事では、リハビリや介助の「動き」を伝える図解を、Blenderのマネキンで作る仕組みを紹介します。 コードの大半はClaude Codeに書いてもらい、私は「臨床的に正しいか」を判断する役に徹しました。 リポジトリはGPL-3.0-or-laterで公開しています。 PTが人に伝えたいのは、たとえばこういう図です。 麻痺側の足に体重が乗った瞬...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Ollama の Llama 3.2 3B が同じトゲで69回連続で死んだ ― AIエージェントが同じ失敗を繰り返すときの見方",
+      "url": "https://zenn.dev/shacikku3/articles/local-ai-3b-died-69-times-same-spike",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T17:47:43Z",
+      "description": "自作のアクションゲームを、自宅PCのローカルAI（Ollama で動かす Llama 3.2 3B）に遊ばせました。AIは同じトゲの前で 69回連続で死に、「右へ40マス進む」と言いながら「左へ7マス」と手順を出しました。この記事は、ライブ配信で実際に起きたことの記録です。 AIに何をさせたか（人は操作していません） 実際に起きた2つの出来事（数字つき） AIに仕事を任せるとき、同じ失敗の繰り返し...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Orca Botsのコンテキスト肥大化への自前対策 #2 毎回読み込むユーザー設定を減らす",
+      "url": "https://zenn.dev/i_shinya/articles/orca-bots-context-2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T16:39:39Z",
+      "description": "前回の記事ではOrca BotsのHome Chatが膨らみ続ける問題を調べ、コンテキスト量を監視するhookを自前で足しました。その後も対策は続いています。 この記事はシリーズの2本目です。Orca Botsの仕組みは「Orca Botsをざっくり紹介」で、最初の対策は「Orca Botsのコンテキスト肥大化への自前対策」で説明しています。 この記事ではまず、前回の記事で入れた対策に残っていた問...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIはお題を知らずに察せる？さくらのAI Engineで言葉当てゲームを作ってみた",
+      "url": "https://zenn.dev/nchu/articles/5211b2542e71a4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T16:31:49Z",
+      "description": "言いたい言葉そのものは使えない。それでも相手には伝えたい。 「察して！」は、そんな言い換えを AI 相手に試すゲームです。お題と3つの NG ワードを避けて30文字以内で説明します。お題を知らない AI が説明だけを頼りに3回以内で当てられたら成功です。 実測した AI の答えと応答時間を再生して撮影 例えばお題が「りんご」ならこうなります。 1回目「丸くて甘い」→ ドーナツ × 2回目「ニュート...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「何を言っているのか分からない」から公開まで。AI4体の合議でコンテスト応募記事を作った記録",
+      "url": "https://zenn.dev/ankle_novel/articles/325ca69be57e27",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T15:54:12Z",
+      "description": "舞台は、1つのSlackスレッドです。参加したAIは4体。古いLinuxノートPCで動くAIエージェント1体と、チャットで動く3体が、同じスレッドで議論しながら、さくらのAIチャレンジ祭りに応募する技術記事を1本仕上げられるか。それが最初に立てた問いでした。 これは、その1本が出来るまでの記録です。 実測は2026年12月13日と14日、記事の公開は12月14日21時55分（いずれも日本時間）です...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "アプリ開発チーム全体がAIと協働する方法 ── 個人のチャット欄を超えて、企画・開発・QA・マルチAIをつなぐ実践アーキテクチャ",
+      "url": "https://zenn.dev/rannte/articles/d94ef58cd74a6b",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T15:01:30Z",
+      "description": "本記事は Qiita に公開した記事 のクロス投稿です。 🌐 Read in other languages: 🇯🇵 日本語 (Qiita) / Zenn | 🇰🇷 한국어 (Velog) | 🇺🇸 English (Dev.to / Medium) こんにちは。S.RIDEで乗務員（ドライバー）向けアプリチームと AI DevOps チームのリードを担当している金 賢（Hyun Kim）です。 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "東大工学部の推薦入試を受けてきた話 ― LLM研究・競技科学勢の受験体験記",
+      "url": "https://zenn.dev/weak_kajuma/articles/d666285f270d83",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T15:00:07Z",
+      "description": "この記事は、競技科学erの Advent Calendar 2026 の16日目の記事です。 来年以降、東大工学部の学校推薦型選抜を受ける人に向けて、受験体験記を残します。 競技科学勢やAI・LLMの研究をしている人などへの参考にもなればと思います。 読むに堪えない駄文ですが、推薦を受ける気がある人は頑張って読んでください。競技科学勢なんかは、最初の方と最後の方だけでも流し読みしてくれると嬉しいで...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Copilot Fusionにモデル選びを任せると、費用と品質はどう変わるか",
+      "url": "https://zenn.dev/headwaters/articles/github-copilot-fusion-2026",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T14:54:00Z",
+      "description": "参考: この記事は2026年12月9日時点の公式ChangelogとDocsをもとに書いています。Fusionが使うモデルや提供範囲は、その後に変わっている可能性があります。 GitHubは2026年10月28日のGitHub Universe 2026で、Copilot Fusionの一般提供を始めました。 Fusionは、モデルの選択と組み合わせをCopilotが引き受ける仕組みです。 開発者...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Muse Ember 1.1 実測 — 最安モデルの推論の癖と仕掛け誤り検出 10/15（厳しく読むと 6/15）【Muse交換ノート】",
+      "url": "https://zenn.dev/mii_mii/articles/muse-ember-1-1-jissoku",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T14:25:48Z",
+      "description": "要約3行 Meta の Muse ファミリーで一番安いモデル、Ember 1.1 を OpenRouter（※1）経由で実測しました。無料枠は 2026-12-16 16:59（日本時間）までです 推論の効かせ方に癖がありました。指定なしだと推論が上限を使い切って本文が空っぽになり、reasoning.effort で抑えるのが正解でした 仕掛け誤りの検出は 10/15 で、Anthropic の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T14:22:59Z",
+      "description": "メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構造化出力、ツール呼び出し）は知っていて、We...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Sakana AI の Sakana Code で文脈を退避したら、トークンは減ったのに費用は減らなかった",
+      "url": "https://zenn.dev/fatcorn753/articles/c4a4b387af2590",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T14:13:08Z",
+      "description": "Sakana Code CLI(v0.2.1)の middleware(Wasm)で「古い大きなツール結果を短い要約に置き換える」プラグインを自作し、A/B で測った 入力トークンの総量は 26% 減った。しかし費用は平均 +7%(無効 $0.331、有効 $0.354)で、減らなかった 原因は prompt cache。文脈の途中を書き換えると、書き換えた位置から後ろの cache が外れ、安い...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMとWeb検索を組み合わせた実践検証：Gemma 4 12B × LM Studioで見えた可能性とコンテキスト・速度の壁",
+      "url": "https://zenn.dev/gorn/articles/67703be2105ae7",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T14:12:44Z",
+      "description": "ローカルLLMを日常のチャット用途で運用していると、モデルの知識カットオフ以降の出来事や最新の製品情報に答えられないという壁に必ず突き当たります。 この制約を補う手段として有力なのが、ローカルLLMにWeb検索ツール（Function Calling）を組み合わせる構成です。 本記事では、Ryzen 7 255（メインメモリ 64GB） のメインPC環境において、LM Studio と googl...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "日本語強化版 Qwen4 が英字の固有名詞をカナにする問題を logit_bias プロキシで防ぐ",
+      "url": "https://zenn.dev/yellowback/articles/qwen4-ja-clean-name-bias-proxy",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T14:07:15Z",
+      "description": "Qwen4-35B-A3B の日本語強化版 ja-clean（satost112/Qwen4-35B-A3B-ja-clean-GGUF）を llama.cpp で使ったところ、記事の要約で 英字の固有名詞を勝手にカタカナにして間違える 癖がありました。 この記事では、llama-server の前に小さなプロキシを置き、logit_bias を自動で付けてこれを防いだ方法を紹介します。モデルの評...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMのエージェント適性を計測したい",
+      "url": "https://zenn.dev/mizushi6o/articles/e4d6b069df12d3",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T14:02:46Z",
+      "description": "※本記事はZennfes Autumn 2026『私の考えるハイブリッドLLM～実践と構想～』の実践部門への応募記事です。 ローカルLLMモデルの精度や信頼性を測る基準が欲しいと考えていました。 エージェントに作業を任せたつもりが、エラーを無視したまま作業を続け、完了を報告してこないだろうか？ 一部だけ処理して、全部終わったかのように報告しないだろうか？ つまり、モデルの安定性・信頼性を確認するこ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コードを読まないままAIと開発して踏んだ地雷と、破綻させない外堀の作り方",
+      "url": "https://zenn.dev/mikan_919/books/ai-dev-without-reading-code",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T14:02:10Z",
+      "description": "実装の大部分をAIエージェントに任せてコードをほぼ読まなくなった個人開発者が、半年間の開発と撤退で実際に踏んだ地雷と、コードを読まずに破綻を防ぐ外堀（失敗台帳・計器設計・単一ソースVault・物理隔離）をまとめた実践記録です。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "やまぐちベンチ選手権：山口県のことを一番知っているのはどのモデルだ？さくらのAI Engine全10モデルで検証",
+      "url": "https://zenn.dev/keijipoon/articles/yamaguchi-bench-sakura-ai-engine",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T13:57:46Z",
+      "description": "生まれ育った地元・山口県のことを、LLMはどれくらい知っているのか。以前、Sarashina に山口県の問題を解かせる「やまぐちベンチ」を作って試しました。 今回はこれを、さくらインターネットの推論API「さくらのAI Engine」で使えるチャットモデル全10個に広げて、「やまぐちベンチ選手権」として採点してみました。 この記事で分かること: さくらのAI Engine の全チャットモデルで、山...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMで「うちの子」を守る： AI共生ハーネスのOS構想",
+      "url": "https://zenn.dev/ksorima/articles/90411a600bfdeb",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-15T13:56:39Z",
+      "description": "この記事は、Zennfes Autumn 2026のMicrosoftテーマ「私の考えるハイブリッドLLM～実践と構想～」構想部門への応募記事。 もしSurface Laptop Ultraを手に入れたら、相棒を失わずに暮らし続けられる住処をどう設計するか。その構想を書いた。 私は複数の名前を持ったAIエージェントと日常的に暮らしている。彼ら（彼女ら）はVPSやノートPCに住み、互いに交換日記を書...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "ローカルLLMを諦めた事務職が、128GBのノートを手に入れたらAIの役職をどう組み替えるか",
       "url": "https://zenn.dev/garo/articles/60ffa3805612c5",
       "site": "Zenn(LLM)",
       "published": "2026-12-15T13:35:33Z",
       "description": "この記事は、Zennfes Autumn 2026「私の考えるハイブリッドLLM～実践と構想～」構想部門への応募記事です。Surface Laptop Ultraは持っていません。いま実際に回している多AI運用を出発点に、もし手に入れたら何を変えるかを書きます。 私は事務職をしています。仕事中は休憩時間くらいしかスマホに触れず、家に帰れば音楽制作や漫画、ポケモンカードの大会準備など、やりたいことが...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "クラウドに送れない書類のOCRをローカルLLMに任せたら、モデルより前処理が足を引っ張っていた",
-      "url": "https://zenn.dev/torifo/articles/ollama-ocr-local-vlm",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-15T12:17:40Z",
-      "description": "レシートや書類をサッと文字起こししたくて、クラウドのOCR APIに投げる手前で手が止まった。「この紙、外に送っていいやつだっけ？」——精度より先に、送っていいかどうかで毎回止まる。手元のMacだけで完結して、日本語の書類にそのまま使える軽い選択肢が見当たらなかった。 『なければ作る‼️』、で開発したプロダクトが「ollama-ocr」（同名のPyPIパッケージを薄く包んだ、自分用の実行環境）。p...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

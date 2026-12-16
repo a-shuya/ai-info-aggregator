@@ -1,8 +1,108 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-15T16:35:53.881932",
-  "total_articles": 8594,
+  "last_updated": "2026-12-16T07:47:19.290054",
+  "total_articles": 8604,
   "articles": [
+    {
+      "title": "MuseとMCPで日本語の見積書を作ったら、税込55万円の下に「消費税10%は別途」と出た",
+      "url": "https://zenn.dev/junleebuild/articles/d80a5619571118",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T19:13:32Z",
+      "description": "この見積もり、55万円にさらに消費税がかかるんですか？ 自分で作った見積書を受け取る側のつもりで読み返すと、そんな疑問が残りました。小計も消費税額も合っています。気になったのは、いちばん下の備考欄です。 JunleeBuildでは、表や見積書をPNGにするMCPサーバーを開発・運営しています。2026年12月15日、韓国語表示のWeb版Museからこのサーバーに接続し、架空のWeb制作案件で日本語...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "雑音を抑えると自動字幕の誤りは減る？ Cohereの時刻情報をAmiVoiceで補うと、聞き直す音声が合計で約31秒短くなった",
+      "url": "https://zenn.dev/nakamachi/articles/amivoice-cohere-subtitle-review",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T15:17:13Z",
+      "description": "公開されている日本語の朗読に、ざわめきを加えました。音の強さを変えて合成した雑音で、人の言葉は含んでいません。まず、ざわめきが入ったままの音声を、普段Macで使っているCohere Transcribe 2（以下、Cohere）で文字にしました。 空腹に耐えかねて、感触を取った 次に、RE-USEで雑音を抑え、FFmpegで声の音量差を縮めてから、もう一度Cohereで文字にしてみます。 空腹に耐...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「テレビつけて」と話すとテレビがつく声リモコンを、AmiVoice API と Raspberry Pi Pico 2 W で作った",
+      "url": "https://zenn.dev/thunder5178/articles/793208a11a9c27",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T14:06:50Z",
+      "description": "声で家電を動かしてみたいと思ったことはありませんか。 「テレビつけて」と話すと、テレビがつく声リモコンを作りました。 PC のマイクで録った声を、AmiVoice API で文字にします。 そのコマンドを Wi-Fi で Raspberry Pi Pico 2 W へ送り、赤外線でテレビを操作します。 認識の結果は信頼度 1.0 で、AmiVoice の応答は約 0.6〜2 秒でした。 画面の中だ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code で YouTube ショートを毎日自動で出すための運用ルール集",
+      "url": "https://zenn.dev/minoryorg/books/ai-shorts-rulebook",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T14:06:02Z",
+      "description": "AI にショートを毎日作らせるときの決まりと、視聴維持率から次の台本を直す輪を、自分の Claude Code に入れるための本です。\n\n手に入るもの: CLAUDE.md に貼るルール集の雛形、ショート担当のサブエージェントの定義の雛形、公開前に機械で止める13項目とチェックを作らせる指示文、つかみの1行の採点の指示文、視聴維持率を記録する指示文。\n\n入っていないもの: 完成したコード（動画を作...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "IT開発学習ログ#3 | Pythonのデータ型と数値型の基礎計算",
+      "url": "https://zenn.dev/nagi_441/articles/dd27df069a1915",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T14:03:14Z",
+      "description": "こんばんは、椥（ナギ）と申します。 今回はPython公式チュートリアルの3章 をメインに学習していきます。(全16章構成らしい。たいへん。) 主となる内容はデータ型と基本処理についてですね。 ▼▼▼▼前回の記事▼▼▼▼ プログラミングの中では様々なデータ(文字や数字など)を一時保管しておきたい場合が多々あります。 次の計算に使いたい場合や、結果を表示するためにも使いたいですね。その時に用いるもの...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "決算の業績予想の修正表を、Python で検算する(百万円の丸めを考慮して)",
+      "url": "https://zenn.dev/tickercode/articles/tech-2026-12-14-check-forecast-revision-table",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T13:41:11Z",
+      "description": "決算発表と同じ日に、「業績予想の修正に関するお知らせ」が出ることがあります。この開示には、ほぼ決まった形の表が付きます。 前回発表予想(A) 今回修正予想(B) 増減額(B − A) 増減率(%) この表は、表の中だけで検算できます。B − A が増減額に、(B − A) ÷ A が増減率になっているはずだからです。原文を別に取らなくても、AI が表を読み違えた、書き写しを誤った、という間違いを見...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "クラウドに送れない書類のOCRをローカルLLMに任せたら、モデルより前処理が足を引っ張っていた",
+      "url": "https://zenn.dev/torifo/articles/ollama-ocr-local-vlm",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T12:17:40Z",
+      "description": "レシートや書類をサッと文字起こししたいときに、クラウドのOCR APIへ送ってよいものか迷ったことはありませんか？自分の場合は「この紙は外に送ってよいものだったか」という確認が毎回入り、精度を比べる前のところで手が止まっていました。一方、手元のMacだけで完結して、日本語の書類にそのまま使える軽い選択肢は見当たりませんでした。 『なければ作る‼️』で開発したプロダクトが「ollama-ocr」です...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Windowsに部品を止められてPythonに書き直したら、Jw_cadの図面がブラウザで開けるようになった",
+      "url": "https://zenn.dev/komanova/articles/d6650088891590",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T12:12:36Z",
+      "description": "日本の建築や設備の現場では、Jw_cad という無料の CAD がとてもよく使われています。図面は .jww というファイルで届きます。 これを、Mac でもスマホでも、インストールなしで開けるようにしました。図面はサーバーに送らず、ブラウザの中の Python が読みます。 最初からブラウザで動かすつもりだったわけではありません。Windows に部品を止められて、しかたなく書き直したら、そうな...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「転職で賃金が上がる人が増えた」をどう設計して確かめたか：見かけの上昇を3つに分けて、1つずつ外す",
+      "url": "https://zenn.dev/takayuki0127/articles/8290f87d7c5baa",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T11:41:01Z",
+      "description": "雇用動向調査では、前の仕事より賃金が1割以上増えた転職者の割合が上がっています。ただ、この割合は「見かけ」でも動きます。若い人ほど賃金が増えやすいので、転職者が若い方に寄れば割合は上がって見えます。景気が良い時期にも上がりやすく、「減った人」も同時に増えているなら、増えた人だけを見ても意味が薄くなります。 そこで問いを「年齢構成・景気・減った人の扱いの3つを外しても、上昇は残るか」と置きました。結...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SNSの月次レポートを「来月やること・見込み金額」まで自動で出す仕組みを作った（BigQuery × Looker Studio）",
+      "url": "https://zenn.dev/shimodata/articles/sns-monthly-report-bigquery-looker",
+      "site": "Zenn(Python)",
+      "published": "2026-12-15T11:32:53Z",
+      "description": "Instagram・Meta 広告・GA4 のデータを毎日 BigQuery に集め、月初に次のものまでを自動で作る仕組みです。 今月の結論（文章3行） 来月やること（担当・期限・見込み金額と計算式つき） 投稿の予定表、AB テストの案 先月の提案の答え合わせ 表示は Looker Studio の8ページです。運営者の手作業は、スプレッドシートで提案に「採用／見送り」を付けることだけにしました。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Mac で Meiryo UI を指定した HTML を PDF にしたら別の書体だった：埋め込みフォントの確認方法",
       "url": "https://zenn.dev/ai_jikogakari/articles/ed2965fe0c5ee3",
