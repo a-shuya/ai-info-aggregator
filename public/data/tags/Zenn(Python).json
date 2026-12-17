@@ -1,8 +1,48 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-17T00:33:01.415941",
-  "total_articles": 8638,
+  "last_updated": "2026-12-17T06:36:17.047013",
+  "total_articles": 8641,
   "articles": [
+    {
+      "title": "タイムアウトは、再送待ちと本文の読み取りまで含めて切る",
+      "url": "https://zenn.dev/miyakona/articles/deadline-across-retries",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T18:27:30Z",
+      "description": "社内SaaSのAPIをMCPサーバーで包み、AIエージェントから呼べるようにしていました。MCPは、クライアントがサーバーの提供するツールを呼ぶためのプロトコルです。このサーバーでは、ツールが受け取った引数から外部APIを呼び、応答をクライアントへ返します。 HTTPの各試行には30秒、読み取りの再送には最大2回という上限がありました。ただ、時間の内訳を確認すると、再送前の待ち時間まで合わせた全体...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python初心者の備忘録",
+      "url": "https://zenn.dev/tom_m2240/articles/e20cce68cff6e4",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T17:14:10Z",
+      "description": "普段はUnity(C#)を書いていて、Pythonはほぼ初心者です。 BlenderからUnityへモデルを書き出すアドオンを題材に、コードを読みながらつまずいた点をC#と比べてまとめました。自分用の備忘録です。 アドオンのコードはAIと一緒に作りました。この記事は、そのコードを自分で説明できるように読み解いたときのメモです。 環境 Blender 5.3.1 Unity 6(URP) Blend...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "sqrt(x*x + y*y) が inf になる入力で math.hypot を試す",
+      "url": "https://zenn.dev/jinno_ai/articles/python-hypot-overflow",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T15:51:00Z",
+      "description": "2点間の距離やベクトルの長さを計算するとき、二次元なら と書けます。式は正しくても、x と y が大きいと途中の二乗が浮動小数点数の範囲を超え、答えまで inf になることがあります。 Python の math.hypot を使うと、この例では有限の答えを得られます。入力は説明用の合成値で、実測値や SciCode の結果ではありません。 CPython 3.12.12 での出力: 数学上の答え...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "需要予測AIの次に実装した「安全在庫・発注点・シフト人数」の計算ロジック全解説",
+      "url": "https://zenn.dev/mecharhythm/articles/salescast-safety-stock-reorder-point",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T15:35:28Z",
+      "description": "需要予測や売上予測のツールを作ると、よくこんな壁にぶつかります。 「来週の予測売上グラフは綺麗に出た。で、結局きょう何個発注して、バイトを何人入れればいいの？」 予測値（yhat）を出すだけでは、現場の店長やEC担当者の手は止まったままです。本当に必要なのは、「予測値と不確実性（標準偏差）を、そのまま発注数量・発注点（ROP）・シフト人数に変換するロジック」 でした。 本記事では、無料・登録不要の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "AIが書いた「12/18（木）」の曜日ずれを、Claude Code の PostToolUse フックで書いた直後に止める",
       "url": "https://zenn.dev/ai_jikogakari/articles/710b728f667087",
@@ -59,16 +99,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-16T14:41:13Z",
       "description": "「ThreadPoolExecutor で短くできるのは待ち時間だけで、CPU処理は GIL（Global Interpreter Lock） のせいで速くならない」。そう理解してはいたものの、実際に確かめたことはなかったので、時間を測ってみました。 この記事でわかること： GILがあると、スレッドで速くなる処理と速くならない処理がある CPU処理を並列にしたいときは、プロセスを使う プロセスでも...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "MCPのツール定義、分け方で216から687トークンに",
-      "url": "https://zenn.dev/student_blog/articles/mcp-tool-group-token-cost",
-      "site": "Zenn(Python)",
-      "published": "2026-12-16T14:21:39Z",
-      "description": "AIに使わせるツールが増えてきたら、必要なグループだけ後から読み込む方が、入力は短くなるでしょうか。 通販の問い合わせ用に16個のMCPツールを用意し、注文について同じ4個を使う場合を比べました。ツール定義を業務別に読むと216トークン、確認項目別に読むと687トークン。後者は最初から全16個を渡す632トークンを上回りました。 分け方を決める前に、普段の問い合わせを一つ思い浮かべてみてください。...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""

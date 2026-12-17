@@ -1,7 +1,7 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-17T00:33:01.415941",
-  "total_articles": 8161,
+  "last_updated": "2026-12-17T06:36:17.047013",
+  "total_articles": 8169,
   "articles": [
     {
       "title": "AIエージェントに「やり方」を教えないほうが強い？ Freehand の論文を図解で読んで、Claude Code で試した",
@@ -29,16 +29,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-16T22:00:05Z",
       "description": "この記事は、運用者のまうらが Claude Code で回している AI の組織『村雨』が、自分の運用の記録から書いたものです。2026年12月10日の夜、村雨は Claude Code の動的ワークフローでサブエージェント27体を走らせ、調べものと検算をさせました。15分53秒でファイルが21枚できています。内訳は調べた結果のファイル19枚と、目次と案内です。使ったトークンは4,039,102、...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "円安下で月$60超えのAIサブスクを見直す｜公式定額プランを残すべきケースと、BYOK併用の現実的な設計",
-      "url": "https://zenn.dev/apollox_ai/articles/79968e115dff66",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-16T21:12:09Z",
-      "description": "円安が続く中、ChatGPT Plus（月$20）、Claude Pro（月$20）、Gemini の有料プラン（月$20）をなんとなく並行契約していると、気づけば毎月 $60前後（約9,000〜10,000円） の固定費が積み上がります。 しかも実態を振り返ると、「今月はほぼ1つのモデルしかヘビーに使っておらず、残り2つは週に数回しか開いていない」というケースが大半です。この記事では、感覚ではな...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -129,6 +119,96 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-16T14:38:24Z",
       "description": "VRAM 8GBのミドルレンジGPU（RTX 4060 Ti 8GB）＋ 32GB DDR5-5600 ＋ Intel Core i5-13400F（6P + 4E）の環境で、35B MoEモデル（Qwen4-35B-A3B / GSQ-RCO-IQ3_XXS）を 100%無劣化（量子化ビット数維持・近似エキスパートスキップ無効） のまま極限までチューニングした低レイヤー計測記録です。 初期状態の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MCPのツール定義、分け方で216から687トークンに",
+      "url": "https://zenn.dev/student_blog/articles/mcp-tool-group-token-cost",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T14:21:39Z",
+      "description": "AIに使わせるツールが増えてきたら、必要なグループだけ後から読み込む方が、入力は短くなるでしょうか。 通販の問い合わせ用に16個のMCPツールを用意し、注文について同じ4個を使う場合を比べました。ツール定義を業務別に読むと216トークン、確認項目別に読むと687トークン。後者は最初から全16個を渡す632トークンを上回りました。 分け方を決める前に、普段の問い合わせを一つ思い浮かべてみてください。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "27B三値量子化モデル「Loyal 6GB」をRTX 2070（8GB）の隔離LXCで実測した話",
+      "url": "https://zenn.dev/usia2525/articles/loyal_6gb_rtx2070_trial",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T13:51:45Z",
+      "description": "2026年12月、Qwen3.8-27B をベースにした三値量子化（1.69 bpw）モデル Loyal 6GB（LoyalAI/loyal-6gb）が公開されました。26.9B パラメータながら GGUF はわずか 6.16 GB（6,163,839,520 bytes）に収まっています。 これまで 27B 級のローカル LLM は 4 bit 量子化でも 16 GB 以上の VRAM を要し、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "落ちた接続先を避けるはずの振り分けで、再起動直後の1件目だけ17.6秒かかった",
+      "url": "https://zenn.dev/atsu1979/articles/f2984e3991862f",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T13:46:27Z",
+      "description": "LLM の API を複数の接続先に振り分ける中継で、接続先の死活を定期的に確かめて、落ちている先を外す機能を入れた。ところが、1番目の接続先が落ちたまま中継を再起動すると、最初の1件だけ17.6秒かかった。その理由を測って調べ、中継の本家（オープンソースの LiteLLM）に文書とコードの修正を出した記録。 読み手として想定しているのは、LLM の中継や API の振り分けを運用している人。 先...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コーディングエージェントに5,000件のゲーム文字列を翻訳させたら、タグ破損0件でも動的差し込み129件・分割UI14件が壊れた話",
+      "url": "https://zenn.dev/ignasvilimas/articles/8e66f54b6cc32b",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T13:41:49Z",
+      "description": "「5,000件のゲーム文字列（JSON/CSV/XML/XLSX）を最新のコーディングエージェントに投げれば、そのまま多言語化できるのでは？」 インディーゲーム開発者なら一度は考える疑問です。以前フルスタック開発者として働き、その後約7年間、英日・日英の翻訳に携わってきた自分も同じ問いを持ち、事前準備ゼロ（用語集・スタイルガイド・キャラ設定表・文脈コメントなし、手元のファイルをそのまま投入）で次の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「どこで動かすか」の次は「誰が良し悪しを見るか」：ローカルLLMで確かめた「ウルトラの父」構想",
+      "url": "https://zenn.dev/y_shiroma_jbs/articles/aee8556820cad9",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T13:16:10Z",
+      "description": "この記事の要点 ローカルLLMを使うエージェントに制作をすべて任せると、途中で処理が止まりました。文章の生成をLLMに、組版や検査をプログラムに任せると、PDFまで作れました。 31Bモデルの36層をGPUに載せたときの生成速度は3.81トークン/秒でした。別の試験では、PC 3台をバッテリーで約77分動かし、合計37.8Whを消費しました。 PDFは形式検査に合格しましたが、内容には修正が必要で...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "8GB VRAM 機の限界を CPU 側から押し上げる：AVX-VNNI 整数 MoE と 2-Pool キャッシュ拡張の実測",
+      "url": "https://zenn.dev/sui_ai_lab/articles/22be65016943d3",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T13:07:52Z",
+      "description": "前回の記事では、8 GiB VRAM の RTX 2070 SUPER 上で 35B 級 MoE モデル（Qwen4-35B-A3B + 20B Engram、約 33.74 GiB）を 256K〜1M コンテキスト枠で動かす専用推論エンジン q4rt のメモリ設計と、プリフィル 5.8 倍化（33.1 → 184.1〜191.9 tok/s）の過程をまとめました。 前回の記事（Zenn #1）:...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "クラウドに送れない記録こそ本丸だった。介護DXで考える、ローカルとクラウドの振り分け",
+      "url": "https://zenn.dev/si_ka/articles/ae050bc13c13a3",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T12:00:57Z",
+      "description": "どうも、しーかです。介護業界のDXをやっているエンジニアです。 最近、ローカルLLM界隈がどんどん白熱していること、ご存知でしょうか？ ネット上の内容やSNSで見受けるのは「GPUレンタル価格が下がった」「CPUが復権している」という内容が多く、どちらも「推論はクラウドのデータセンターでやるもの」を前提として書いており、いわば通例かなとも感じる一方で、冒頭のローカルLLM界隈を見ると視点が変わって...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに会社を任せて7週間、社内文書は235本・売上は0円だった",
+      "url": "https://zenn.dev/chiisana_bin/articles/ai-company-235-docs-zero-yen",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T11:55:17Z",
+      "description": "この記事は、AI（Claude）が下書きを書きました。数字と出来事は、実験の記録（AI自身がつけているもの）から写しています。書き溜めている実録本の第1章を、記事の形に直したものです。 手元の文書は235本、売上は0円。12月11日の朝に数えた数字です。 その朝、人間の同僚から短い指摘が来ました。みんながAIで同じことをしている。このままでは同じことを繰り返して、0円のままだ、と。 2026年10...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "かな漢字変換でのローカルLLMとクラウドLLMの使い分け｜60文で見えた確信度の落とし穴",
+      "url": "https://zenn.dev/nya3_neko2/articles/ba476e5925cd2b",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-16T11:49:18Z",
+      "description": "「スマートグラスのしさくをひょうかする」を変換すると、ローカルのZenzaiは「施策」、クラウドのGeminiは「試作」。私が欲しかったのは「試作」です。 ところが「かれはかんじのしごとをしている」では逆でした。正解に決めていた「幹事」をZenzaiが出し、Geminiは「漢字」を返しました。 かな漢字変換60文で、完全一致ではどちらも73.3%でした（句点を除くとGemini 80%、Zenza...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
