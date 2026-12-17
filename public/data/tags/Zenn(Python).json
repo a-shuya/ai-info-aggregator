@@ -1,8 +1,188 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-16T18:27:44.820033",
-  "total_articles": 8620,
+  "last_updated": "2026-12-17T00:33:01.415941",
+  "total_articles": 8638,
   "articles": [
+    {
+      "title": "AIが書いた「12/18（木）」の曜日ずれを、Claude Code の PostToolUse フックで書いた直後に止める",
+      "url": "https://zenn.dev/ai_jikogakari/articles/710b728f667087",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T15:03:08Z",
+      "description": "AIに日程の入った文書を書かせると、「12/18（木）」のように日付と曜日が食い違うことがあります。2026年の12/18は金曜です。読み手は曜日で予定を入れるので、この食い違いは予定の取り違えに直結します。 筆者は最初、CLAUDE.md に「日付と曜日を照合すること」と書いて対処しました。それでも食い違いは出ました。そこで、Claude Code がファイルを書いた直後に機械で確かめ、ずれてい...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "会議の終了5分前に光るランプをRaspberry Piで作った",
+      "url": "https://zenn.dev/safie_inc/articles/ddf42729b63629",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T15:00:06Z",
+      "description": "この記事はセーフィー テックブログ Advent Calendar 2026 17日目の記事です。 初めまして。26年度に新卒入社し、現在はデバイス開発部に所属している吉田です。 今年度の新卒研修のチーム開発で会議の終わりが近づくと赤く光るランプを作りました。この記事ではその構成と実装、ハードウェアまわりで試行錯誤したことを紹介します。 会議室が連続で予約されていると、前の会議が少し延びるだけで次...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "IT開発学習ログ#4 | Pythonの文字列型データとリストの取り扱い",
+      "url": "https://zenn.dev/nagi_441/articles/764530c997dec0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T14:59:09Z",
+      "description": "こんばんは、椥（ナギ）と申します。 今回も、前回に引き続きPython公式チュートリアルの3章 の後半部分を学習し、気づきを共有できればなと思います。では早速移っていこう！ ▼▼▼▼前回の記事▼▼▼▼ 文字列を保管するデータ型はstr型だと前回学びました。ここではstr型の代入、変数宣言とstr型の計算処理を見ていきます。 ちなみに、str型はstringの略で、文字列という意味を持ちます。 上の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Google AI Mode の回答と引用元 URL を Python で JSON 取得する実装メモ",
+      "url": "https://zenn.dev/336/articles/d3a455f57b3ac3",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T14:52:28Z",
+      "description": "検索エンジン経由の流入を調べていると、通常の自然検索順位（organic）だけでは見えにくい変化が出てきます。Google の AI Mode で回答が生成されたとき、自分のサイトやドキュメントが引用元（sources）に含まれているかどうかは、通常の検索結果だけでは追い切れません。 ヘッドレスブラウザで AI Mode の画面を直接スクレイピングしようとすると、DOM 構造の変更や検証画面（CA...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI自動売買を自作して検証した【前編】バックテスト87件は−¥2,804、でも5夜の無人稼働は全夜正常終了",
+      "url": "https://zenn.dev/nimeroa/articles/5d68edcd0eb9e8",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T14:49:35Z",
+      "description": "自動売買の検証では、評価を 「戦略の層」と「運用の層」の2つに分けて測りました。この分離が、この記事でいちばん持ち帰ってほしい設計です。 戦略の層: 過去データのバックテストで、売買ルールが儲かったか → 87件で −¥2,804（判定: FAIL、バージョン1は終了） 運用の層: プログラムが無人で、二重注文や建玉の放置なく回り続けるか → 5夜連続で全夜正常終了（判定: PASS） 構成: M...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ThreadPoolExecutorで速くなるのは「待ち時間」だけ：PythonのGILを実験で確かめる",
+      "url": "https://zenn.dev/kome471/articles/2026-12-16-python-gil-threadpool",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T14:41:13Z",
+      "description": "「ThreadPoolExecutor で短くできるのは待ち時間だけで、CPU処理は GIL（Global Interpreter Lock） のせいで速くならない」。そう理解してはいたものの、実際に確かめたことはなかったので、時間を測ってみました。 この記事でわかること： GILがあると、スレッドで速くなる処理と速くならない処理がある CPU処理を並列にしたいときは、プロセスを使う プロセスでも...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MCPのツール定義、分け方で216から687トークンに",
+      "url": "https://zenn.dev/student_blog/articles/mcp-tool-group-token-cost",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T14:21:39Z",
+      "description": "AIに使わせるツールが増えてきたら、必要なグループだけ後から読み込む方が、入力は短くなるでしょうか。 通販の問い合わせ用に16個のMCPツールを用意し、注文について同じ4個を使う場合を比べました。ツール定義を業務別に読むと216トークン、確認項目別に読むと687トークン。後者は最初から全16個を渡す632トークンを上回りました。 分け方を決める前に、普段の問い合わせを一つ思い浮かべてみてください。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 3080 Ti(VRAM 12GB)でもきれいな動画は生成できる？ Gemma 4とLTX-2.5を動かしてみた",
+      "url": "https://zenn.dev/amanoese/articles/gemma4-ltx-3080ti-local",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T14:18:49Z",
+      "description": "手元のRTX 3080 Tiでもきれいな動画が生成できるのか気になったので、LTX-2.5を動かしてみました。 ビーグル犬の写真1枚から60秒分の動画を生成してみたところ、GPUの電気代は約2.05円でした。 安いですね。生成に12分21秒かかりますが。。。 LTX-2.5 22B Distilledに文章と画像を渡すと、下記のように処理されます。 テキストエンコーダー（Text Encoder）...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Playwright×Pillowで実画面の操作手順書を自動生成する ― Retina座標変換・ラベル退避・PDF出力",
+      "url": "https://zenn.dev/df_blogger/articles/playwright-real-ui-capture-bounding-box-manual",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T14:04:01Z",
+      "description": "Webサービスの操作マニュアルや初心者向けのオンボーディング手順書を作るとき、ブラウザで1画面ずつスクリーンショットを撮り、画像編集ツールで赤枠と「① 入力」「② クリック」のラベルを描き込み、さらに配布用のPDFやHTMLに貼り直す作業は思いのほか時間を奪われます。対象サイトのUIが少しでも変われば、全カットの撮り直しと赤枠の引き直しが発生します。 一方で、この作業をAIエージェントや単純なスク...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "YouTube Data APIのクォータを枯渇させない運用設計｜字幕400・サムネ50の配分と「後付けはStudio」ルール",
+      "url": "https://zenn.dev/osk_dougu/articles/5fb37f2efdb382",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T12:29:18Z",
+      "description": "AIエージェントと一緒にYouTubeチャンネルを運用し、動画の公開をYouTube Data API v3で自動化しています。運用を始めて最初に詰まったのは、動画制作そのものではなくAPIクォータでした。ある日、クォータが9,996/10,000まで消費され、その日の新規公開に必要なサムネイル設定ができなくなったのです。 この記事では、実際に枯渇させた経験から決めた配分ルールを書きます。数字は自...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "3COINSのビデオトランシーバーを無改造でAI（Muse）と会話できる端末にしてみた【プロトコル解析〜音声・アニメ実装】",
+      "url": "https://zenn.dev/sasa_mkwy/articles/3coins-video-transceiver-ai-voice-chat",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T12:09:43Z",
+      "description": "3COINS の市販ビデオトランシーバー（2台セット・3,850円）を分解もハードウェア改造もせずに使い、実機の画面にドット絵アニメを表示しながら、音声で AI エージェント（Meta の Muse）と双方向会話できる端末にしてみました。 実際の動作の様子です。左が PC 側の Muse チャット画面、右が 3COINS の紫機です。呼び出しから通話開始、待機・聞き取り・考え中・発話の 4 状態ド...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Django 6.1「conf.urls.i18n」言語別URLをどこで分けるか",
+      "url": "https://zenn.dev/mohaku/articles/django-conf-urls-i18n",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T11:59:31Z",
+      "description": "日本語のブログに英語版を追加する。すでに配った記事のURLは残したい。日本語のページにも /ja/ を付ける必要はあるだろうか。 言語ごとのURLをまとめて定義できる i18n_patterns には、既定の言語に限って言語コードを省ける設定がある。指定を省いたときの扱いを関数の定義から調べた。 prefix_default_language の既定値は True。日本語を既定言語にして /ja/...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Django 6.1「apps」登録名とラベルを使い分ける",
+      "url": "https://zenn.dev/mohaku/articles/django-apps-lab",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T11:59:31Z",
+      "description": "同じ認証アプリを指しているのに、設定に書いた django.contrib.auth をそのままモデルの検索に使うと、見つからないことがある。 Djangoはアプリを読み込むためのパスと、登録後にアプリを指定するラベルを持つ。認証アプリの登録情報から name と label を並べてみた。 「認証アプリの名前」を一つの変数に持たせると、どちらを入れたかで呼び出し先が変わってしまう。例えば app...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CSV を Excel で開くと文字化けする原因と直し方（Shift-JIS／UTF-8 BOM）",
+      "url": "https://zenn.dev/frankxie/articles/csv-garbled-characters-excel",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T11:50:28Z",
+      "description": "開示: 記事の最後で紹介する Big CSV Viewer & Splitter は筆者が開発している Windows アプリです（基本機能は無料、Pro は買い切り 4.99 ドル）。アプリの画面は英語です。また、本記事は生成 AI の支援を受けて執筆しています。コードは実際に実行して確認しています。それ以外の方法はすべて無料で、標準機能だけで使えます。 CSV を Excel で開いたら、こん...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "領収書PDFは、もう文字になっている — 標準ライブラリで読んで、名付けて、月ごとに集計する",
+      "url": "https://zenn.dev/pocketkit/articles/1568ef4e1d8487",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T11:45:21Z",
+      "description": "4月の経費は scan-0007.pdf の山です。めんどうなのは読み取りではなく、「これは何か」「何という名前にするか」「何月のフォルダか」「合計いくらか」を決める作業。9ファイルなら20分、400ファイルなら週末が1日消えます。 その4つをローカルで片づける小さなアプリ ReceiptSnap を作りました。OCRなし、クラウドなし、アカウントなし。以下の数値はすべて、Linux / Pyth...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「残業が減った」をどう設計して確かめたか：減った時間を2通りに分け、規模の比較は対照を替えて揺さぶる",
+      "url": "https://zenn.dev/takayuki0127/articles/942b1314d7b079",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T11:42:55Z",
+      "description": "「残業が減った」は、働き方の話でよく出てきます。ただ、この一言には少なくとも3つの問いが混ざっています。 減ったのは残業（所定外）か、もともとの所定内の時間か 1日に働く時間が短くなったのか、出勤する日が減ったのか 上限規制が先に始まった大きな事業所で、先に減ったのか 時間外労働の上限規制は、2019年4月に大企業、2020年4月に中小企業に適用されました。この3つを厚生労働省の毎月勤労統計（一般...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PraisonAIをクラウドAPIキー無しで動かしてみた——ルーティングはモデル次第、承認ゲートは既定設定次第だった",
+      "url": "https://zenn.dev/matsushima_a/articles/day-077-praisonai-offline-routing-limits",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T11:34:42Z",
+      "description": "PraisonAI(パッケージ名はpraisonaiagents)は、MITライセンスで公開されているPythonのマルチエージェントフレームワークである。エージェントのチーム編成・ルーティング/並列/ループを含むワークフロー・メモリ・ツール呼び出し・MCP連携・人間承認ゲート・サンドボックス実行などを備え、Ollama/LM Studio/vLLMなどローカルで動くランタイムを含む24種類のLL...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMで「検閲AI」を作った。Claude Codeに個人情報を送らせない",
+      "url": "https://zenn.dev/gusugusu1018/articles/local-llm-censor-claude-code",
+      "site": "Zenn(Python)",
+      "published": "2026-12-16T11:22:12Z",
+      "description": "Claude Codeは便利だが、読ませたファイルの中身はクラウドに送られる。メモに書いた人名や電話番号も、そのまま届く。 そこで、送る直前にローカルLLMで個人情報を探し、目印に置き換える「検閲AI」を作った。返事が来たら、目印を元の値に戻す。 Claudeに届くのは目印だけ。使う側は、いつもどおり書いて読むだけでよい 先に結論 架空のデータで試すと、送られる内容に個人情報は1件も残っていなかっ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "noindexを外していい記事はどれか。本文と生成物で確認する",
       "url": "https://zenn.dev/aifan_jp/articles/fa81fc0acb2ccb",
