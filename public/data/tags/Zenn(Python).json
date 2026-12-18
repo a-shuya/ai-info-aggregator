@@ -1,8 +1,128 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-17T22:35:01.303102",
-  "total_articles": 8677,
+  "last_updated": "2026-12-18T01:45:58.591313",
+  "total_articles": 8689,
   "articles": [
+    {
+      "title": "Revitを使わずに、IFCをPythonで読んで設備の部材を数えてみる",
+      "url": "https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T22:49:35Z",
+      "description": "建築設備の設計をしています。積算では、ダクトや配管の長さ、吹出口やバルブの個数を図面から拾います。最近はBIMで設計する案件も増えてきて、「モデルがあるなら数量はそこから出せないのかな」と思うようになりました。 ただ、私はRevitを使ったことがありません。普段の作図はAutoCADです。そこで私は、BIMの共通フォーマットであるIFCなら、Revitがなくても中身を読めるのでは？と考えて試してみ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PyMuPDFでPDF図面から配管長を拾ってみる",
+      "url": "https://zenn.dev/hitomi_mep/articles/pymupdf-pdf-pipe-length",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T22:48:13Z",
+      "description": "建築設備の設計をしています。積算のたびに図面から配管の長さを拾うのですが、スケールを当てて系統ごとに足していく作業はけっこう時間がかかります。見落としや二重カウントも起きやすいです。 そこで私は、CADから出したPDFがベクターデータなら線の長さをそのまま計算できるのでは？と思って試してみました。この記事では、PyMuPDFで線を取り出し、色（系統）ごとに長さを合計して、縮尺で実寸に直すところまで...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Djangoのatomicとon_commitを使い分ける。記事の保存に失敗してもメールが届く理由",
+      "url": "https://zenn.dev/mohaku/articles/django-db-transaction",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T22:39:41Z",
+      "description": "記事の公開通知が届いた。ところがメールのリンクを開いても、記事が見つからない。 たとえば、記事を保存し、公開メールを送り、最後にタグを登録する処理があるとする。この3つを transaction.atomic() で囲んだ。最後のタグ登録でエラーが起きたら、どこまで取り消せるだろうか。 Django 6.1.4とSQLiteで同じタグを2回登録し、わざと保存を失敗させた。メールは外部へ送らず、Dj...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code と launchd が Drive のファイルを読めない ― 親から受け継ぐ「取りに行かない」I/O ポリシー",
+      "url": "https://zenn.dev/masamitsu_sera/articles/cbd87aa8232ff9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T22:30:05Z",
+      "description": "Mac の Google Drive for desktop の配下にあるファイルを Claude Code の Bash から cp や cat で読もうとしたら、待ちもせずに Resource deadlock avoided で失敗し、コピー先に 0 バイトのファイルだけが残りました（2026年10月19〜20日）。Claude Code のサンドボックスを外しても同じでした。 11日後、今...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "店名が同じでも同じ会社とは限らない — 名簿の重複判定が別会社と加盟店を吸い込んだ",
+      "url": "https://zenn.dev/shinsei99/articles/same-store-name-other-company",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T21:08:24Z",
+      "description": "テナント募集の案内を FAX とメールで送る名簿（SQLite）があります。そこへ、出店担当者の連絡先をまとめた Excel の一覧表から、まだ名簿に入っていない会社だけを足すことになりました。 重複の判定は「会社名・店名の一致と包含」「メールの一致」。足す前に判定の理由を1件ずつ並べて見たところ、別の会社が「登録済み」に、本部が自分のブランドの加盟店に吸い込まれていました。どちらも規則どおりに当...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Slope Explained: Rise, Run, Angle, Intercept and Real-World Gradient",
+      "url": "https://zenn.dev/calculatorlover/articles/91966a1bc6b129",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T20:46:09Z",
+      "description": "Featured image: rise over run, the right-angled triangle behind every slope calculation. Disclosure: I am affiliated with Calculator Lover, the site linked once in this article, so I have a commercial...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Agent SDKチュートリアル00 備忘録",
+      "url": "https://zenn.dev/hirai_r/articles/64362da53a9529",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T16:32:07Z",
+      "description": "claude-cookbooks の claude_agent_sdk/00_The_one_liner_research_agent.ipynb（ワンライナーのリサーチエージェント）を動かしながら、気づいたことと質問したことをまとめた自分用のメモです。01以降は別の記事にする予定です。 出力ログ： 1つ目のセルは準備です。.env からAPIキーを読み込み、使うモデルを決めています utils....",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python 3.13 で小さな項が消える — math.fsum を試す",
+      "url": "https://zenn.dev/jinno_ai/articles/python-fsum-small-term",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T16:14:27Z",
+      "description": "値は単位のない説明用の合成値です。実数の計算なら、1e16 + 1.0 + 1e-16 は 1e16 より少し大きくなります。ところが浮動小数点数では、値の大きさによって表せる刻み幅が変わります。大きな値に小さな項を足すと、その項が結果に残らないことがあります。 次は合成値を使った例です。Python 3.13.14 で sum と math.fsum を比べます。 この環境では、sum の結果に...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python の自作祝日ライブラリが Java でも必要になったので、3言語の決定版を作った",
+      "url": "https://zenn.dev/kurashinadesign/articles/japan-holidays-three-languages",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T15:53:31Z",
+      "description": "営業日や締め日を計算したり、配送日や予約の受付日を決めたりするとき、祝日かどうかを調べる場面があります。 内閣府が公開している「国民の祝日」の CSV があれば、判定はわりと簡単に作れます。自分で作ったことのある人も多いと思います。私も Python で書いたものを自分用に使っていました。それが Java でも必要になりました。 そこで Java・Node.js・Python の3言語で使える j...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "IT開発学習ログ#5 | Pythonのスライスとデータ可変型の注意",
+      "url": "https://zenn.dev/nagi_441/articles/6cdd0b404359fc",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T15:45:40Z",
+      "description": "こんばんは、椥（ナギ）と申します。 12月なだけあってやはり最近は寒いですね。年末も近づいてきて忙しさも相まり私も最近疲弊気味です。そんな日でも暖房で温まりながら記事は書いていきますよ！ ずっとやってたPythonチュートリアルの3章も今日でひとまずクリアの見込みです。最後はインデックスの重要な操作、「スライス」 をしっかりマスターするのを目標にやっていくのでよろしくお願いします！ ▼▼▼▼前回の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "公式Maya MCPを触ってみた話",
+      "url": "https://zenn.dev/reality_tech/articles/f33e96af36c311",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T15:00:05Z",
+      "description": "こんにちは。REALITY株式会社でテクニカルアーティストをしているIKEPです。 この記事はREALITY Advent Calendar 2026の18日目の記事です。 2026年11月ごろ、Maya 2027.3がリリースされ、Maya MCPサーバがテクニカルプレビューとして内蔵されました。 この記事では、テクニカルプレビューとして提供された公式Maya MCPを触ってみて得た知見をまとめ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Waybackから旧Xリプライの会話ツリーをPythonで再構築する",
+      "url": "https://zenn.dev/seedeleted/articles/fc58e907fd6a5e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-17T14:55:48Z",
+      "description": "削除されたX（旧Twitter）のリプライをWayback Machineから拾ってみると、本文が Two more! の二語だけ出てきて手が止まることがある。リプライ単体のテキストが取れても、何に対する返答なのかを示す親ツイートが抜けていれば、前後の文脈がまるで読めない。 そこでWaybackに残ったステータスページのHTMLから会話ツリーごと取り出すスクリプトをPythonの標準ライブラリ h...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "テスラを解剖したら、ロボットの電源の教科書だった ── 48V・SiC・Optimusを計算する",
       "url": "https://zenn.dev/ziyun510/articles/c35fd2121dd738",
