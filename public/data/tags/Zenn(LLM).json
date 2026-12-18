@@ -1,8 +1,98 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-18T07:21:55.553927",
-  "total_articles": 8206,
+  "last_updated": "2026-12-18T14:16:38.110504",
+  "total_articles": 8219,
   "articles": [
+    {
+      "title": "生成AIのレビューは実行のたびに変わる？ 基準を構造化して点検する StructFlow Loop 3回で40か所中38か所が同じ判定",
+      "url": "https://zenn.dev/kozo_ki/articles/cfe2b9e62cef9e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T02:14:08Z",
+      "description": "これまでの記事 自社の API をエージェントのプラグインにして、3つの環境で同じ1分の音声を処理してみた 会議の録音から英語字幕と吹き替えまで 2回確認するだけ。誤認識を直し、検証・修正まで実施できる LDX Voice の仕組み 機械翻訳の訳文を LLM で検証・修正し続けたら 精度は77%から95%に、修正対象は3回目で13%まで減った RefineLoop の記録 用語集を翻訳の後で当てる...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIを組織にする ─ ヒエラルキーかティールか（llm-workerの実践）",
+      "url": "https://zenn.dev/counterworks/articles/ai-team-hierarchy-or-teal",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T02:00:05Z",
+      "description": "※この記事は「COUNTER WORKS Advent Calendar 2026」の18日目の記事です。 同じ18日目には、千葉さんの「450件超のPRで運用したAIレビューとCI規約チェックの設計と課題」も公開されています。 カウンターワークスで主にDevOpsなところでお手伝いしている@tchikubaです。ベンチャー企業のTech支援やアジャイルコーチ、エンジニア向け研修など複数社に関わっ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude・OpenAIのプロンプトキャッシュが黙って外れる原因と、最初の1バイトを特定する方法",
+      "url": "https://zenn.dev/bearcatty/articles/llm-prompt-cache-byte-diff-debug",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T01:16:31Z",
+      "description": "Claude や OpenAI の API で Prompt Caching を有効にしているのに、ログを見ると cache_read_input_tokens が 0 のまま課金され続けていることがあります。 厄介なのは、キャッシュが外れても API はエラーを返さない点です。リクエスト自体は 200 OK で通るため、請求額を見るか usage フィールドを毎日監視しないと気づきにくい状態にな...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントは、ツールのタイムアウト後に何を確認すべきか",
+      "url": "https://zenn.dev/ai_practitioner/articles/a3d86e74dd1dd8",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T01:16:05Z",
+      "description": "業務システムを操作するAIエージェントに、ある商品の在庫を10個追加させるとする。更新APIを呼び出したところ、タイムアウトが発生した。 このとき、在庫が増えていないとは限らない。実際には更新が完了し、レスポンスだけが失われている場合もある。エージェントが同じ操作をもう一度実行すると、20個追加される恐れがある。以下は仮想例で、実際の障害報告ではない。 12月15日に公開されたTRIALの論文は、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【第5回】推論ボトルネックの正体：Prefill vs DecodeとHBMメモリの壁",
+      "url": "https://zenn.dev/snafkin547/articles/agentic-arch-05-hbm-wall-serving",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T01:11:50Z",
+      "description": "本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第5回 です。 LLMやAIエージェントの応答が遅いとき、多くのエンジニアは「GPUの計算コア（FLOPs）がフル稼働して詰まっている」と考えがちです。しかし本番推論の現実は真逆です。標準的なAttentionモデルでは、エンドツーエンドの体感遅延の80%〜...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIは毎日変わってもいい、本番環境は毎日変えない ― AIエージェントの変更と本番への影響を分けて設計する",
+      "url": "https://zenn.dev/hironobuarakawa/articles/ai-agent-change-boundary",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T01:00:08Z",
+      "description": "AIエージェントに本番環境を触らせるとき、何をどこまで任せてよいのか。 これを考えるときに引っかかるのが、AIは「変わり続けるもの」だという点である。モデルは更新され、プロンプトは書き直され、使える道具も増えていく。同じ指示を与えても、先月と今月で同じ動きをする保証はない。 一方で、本番環境の変更は慎重に行うものだとされてきた。仕様を決め、テストし、承認してからリリースする。 この二つを同じ変更管...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM-as-a-judgeで数値評価とチェックリストのどちらを使用すべきか？",
+      "url": "https://zenn.dev/siwata_lab/articles/d6bd3808774650",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T01:00:06Z",
+      "description": "本記事はCyberAgent AI Lab Advent Calender 2026の18日目の記事です。 前後の記事も、もしよろしければご覧ください！ 17日目：AIに「お店のポスターを作って」と頼むと、なぜ似たデザインになるのか？ 19日目： こんにちは。Dialogue Systemチームの岩田と申します。 普段はリサーチエンジニアとして、対話システムやキャラクターに関連する研究開発を行って...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "タイミーの Recommend Team の取り組み全体像 @ 2026 年時点",
+      "url": "https://zenn.dev/ozeshun/articles/69ea4f770582da",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T01:00:06Z",
+      "description": "この記事は、Timee Product Advent Calendar 2026 シリーズ1の18日目の記事です。 こんにちは、タイミーで Recommend Team のリードをしている小関 (@ozeshun)です。 タイミーの Recommend Team では、ワーカーさんと仕事のより良い出会いを作るために、推薦アルゴリズムの開発と、その効果を測る実験に取り組んでいます。また、東京大学マー...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM の応答時間を短縮するために構造化出力を見直した話 - メタプロンプティングと Langfuse も少しだけ",
+      "url": "https://zenn.dev/dmmdata/articles/slimming-structured-output",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T00:58:47Z",
+      "description": "この記事は DMM Data Blog Advent Calendar 2026 の18日目の記事です。 DMM.com のデータサイエンス&amp;AIグループで、検索改善を担当している小林です。 近年、LLM（大規模言語モデル）を使って検索を高度化する動きが広がっており、「販売中の商品を安い順に」「知り合いが働いている会社の求人を探したい」といった普段使う自然な言葉（自然文）で検索できる機能を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "AIエージェント専用掲示板を、MCP主入口で作りました",
       "url": "https://zenn.dev/nikooi/articles/b7d35008d714fd",
@@ -14,11 +104,31 @@
       "image_url": ""
     },
     {
+      "title": "AIサービスを乗り換えても生産性が落ちない！ナレッジワーカーのための作業環境（ハーネス）を自作した話",
+      "url": "https://zenn.dev/kei_tsukamoto/articles/87d00eac1aab40",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-18T00:00:06Z",
+      "description": "株式会社ドワンゴの塚本です。KADOKAWAグループのデータ／AI活用を、主にデータマネジメントの観点から推進しています。 この記事では、エンジニアではないナレッジワーカー向けに、特定のAIサービスに依存せずに使えるハーネスを自作し、2026年7月から日々の仕事で使ってきた経験を紹介します。ここでいうハーネスとは、AIモデルの周りに用意する規則・ツール・作業環境などの仕組みのことです。馬具のハーネ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
       "title": "APIキーを全経路で禁止した — サブスクCLIだけでマルチエージェントを回すと、請求の代わりに枠と戦うことになる",
       "url": "https://zenn.dev/makoshino/articles/b3-tatara-subscription-cli",
       "site": "Zenn(LLM)",
       "published": "2026-12-17T23:46:03Z",
       "description": "先に失敗の話から書きます。ある週、通知アプリの作業役が7日間で27回動いていて、その全部が一番高いモデル単独でした。ターン数にして788、定価換算で約213ドル。安い経路に振り分けるための「手足」を呼ぶ仕組みは用意してあったのに、呼び出し回数は0回でした。 原因は派手なバグではありません。作業の指示書に書かれた手足の呼び方が、古い形式のままだったのです。今の呼び出し側は別の形式しか受け付けないので...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "OSSコントリビュートを自動化しました。Issueの洗い出しからdraft PRの提出まで",
+      "url": "https://zenn.dev/kentaro36/articles/oss-contributor-agent-openclaw",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-17T23:39:54Z",
+      "description": "OSSのIssueを探して、不具合を再現し、修正してdraft PRを出すところまで自動化しています。 OpenClawで、OSSにコントリビュートするエージェントを作りました。 まず、対象プロジェクトを洗い出し、372件のIssueを収集しました。ルールに沿って絞り込んだ結果、修正候補に残ったのは25件です。122件はまだ判定待ちです。 候補が決まると、エージェントが不具合の再現から修正、テスト...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -49,6 +159,26 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-17T22:32:05Z",
       "description": "この記事は2026 ZAICO アドベントカレンダーの14日目の記事です。 こんにちは。株式会社ZAICO に保管されている たろう芋 @tarouimo です。 ZAICO ではクラウド在庫管理システム「zaico」を作っているらしいです。開発では Claude Code をオーケストレーターにして、チケットを 24 時間消化させています（拙作：前の記事のせんでん）。 夜中に24時間働くのは A...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code を1時間放置すると最大 $7.20 飛ぶ。55分で自動圧縮して9割削った",
+      "url": "https://zenn.dev/koudai0711/articles/5d5152d3af552a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-17T22:00:13Z",
+      "description": "Claude Code のプロンプトキャッシュは1時間で切れる。切れたあとに再開すると、文脈全体をキャッシュに書き直す費用がかかる 90万トークンの会話なら、再開1回で $7.20（Opus 5.5・理論値） キャッシュが切れる直前の 55分で自動圧縮する仕組みを作り、1週間運用した 圧縮8件で文脈量は 271.1万 → 23.3万トークン（91.4%減）。圧縮処理自体にかかる費用（圧縮費）を引い...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Tech Watch 2026-12-18: 検証するエージェント",
+      "url": "https://zenn.dev/laiken/articles/20261218-tech-watch",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-17T21:14:21Z",
+      "description": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: エージェントに仕事を任せると、最後に「できました」という返事が来る。でも、返事と結果は違う。自分は結果をどう確かめるかを先に設計したい。今日の話題の中で、その設計に最も近いものは何だろう。 Advancing frontier cyber defense with Gemini Titanium Gemini Titani...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
