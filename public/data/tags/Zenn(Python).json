@@ -1,8 +1,48 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-18T19:02:57.967792",
-  "total_articles": 8731,
+  "last_updated": "2026-12-18T22:44:24.729283",
+  "total_articles": 8733,
   "articles": [
+    {
+      "title": "OpenAPIのスキーマから型を作る：応答がobjectだけのAPIを、pydanticで検証する",
+      "url": "https://zenn.dev/sales_list/articles/4039c02dad6de9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-18T21:56:13Z",
+      "description": "OpenAPI のスキーマ（openapi.json）がある API なら、datamodel-code-generator で Python の型が作れる、と考えて試しました。リストハブの公開 API（/api/ai/v1）で動かしたところ、引数の定義は使えましたが、応答の型は空のクラスしか作られませんでした。この記事では、その結果と、代わりに「保存した応答から pydantic の型を書き、A...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code の web 調査は、調べ方を4段階に決めて、フックで毎回思い出させると安定した",
+      "url": "https://zenn.dev/uzunaru/articles/a8344ca8450f31",
+      "site": "Zenn(Python)",
+      "published": "2026-12-18T21:49:29Z",
+      "description": "Claude Code の web 調査が「浅すぎる」か「重すぎる」になるのは、どの調べものにも同じ調べ方をしていたからでした。 直し方は2つです。 調べ方を、答えを何に使うかで4段階に分ける。 web 検索の直前に動くフックで、その4段階を毎回 AI に思い出させる。 前の記事で作ったフックに、数行足しただけです。 検索結果の要約だけで答えて、「確認できませんでした」で終わる。料金や在庫は古いま...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code が記録を見ずに web 検索するので、検索したかを確かめるフックを作った",
+      "url": "https://zenn.dev/uzunaru/articles/57499ed7be8528",
+      "site": "Zenn(Python)",
+      "published": "2026-12-18T21:32:16Z",
+      "description": "私は、Claude Code に自分の記録（調べたこと、決めたこと、メモを入れたファイル）を持たせて、毎日の相談に使っています。ルールには「調べる前に、記録を検索する」と書いてあります。それでも AI は、記録を見ずに web で調べ、「確認できませんでした」と答えることがありました。答えは、以前に調べた記録の中にありました。 そこで、web 検索の直前に動くフックで、「私の最後の発言のあとに、記...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PWAサイトをAndroidアプリ化した話（TWAでGoogle Play配布まで）",
+      "url": "https://zenn.dev/tokeisan081/articles/zcommunity-post-0044",
+      "site": "Zenn(Python)",
+      "published": "2026-12-18T21:05:06Z",
+      "description": "この記事は、自宅サーバーで運営しているコミュニティサイト「Zコミュニティ」の記事の転載です。 元の記事： このサイトを、Androidアプリとしても配布できるようにしました。今回は、PWA（Progressive Web App）として作っていたサイトを、TWA（Trusted Web Activity）という仕組みでAndroidアプリ化した手順を、実際につまずいた点も含めて書いていきます。 T...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Soccermaticsで学ぶサッカーデータ分析 第4回｜遠藤航選手のパスマップを描いてみた",
       "url": "https://zenn.dev/winuim/articles/soccermatics-04-passes",
@@ -49,16 +89,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-18T15:03:42Z",
       "description": "全国の人口メッシュについて、最寄り駅から一定の距離に住む人口を調べたい。さらに、将来の人口分布が変化したときに、同じ条件でその指標を比較したい。 この処理を年度ごとに実装すると、人口を読み込むたびに、メッシュの位置から最寄り駅を探して距離を計算する構成になりがちです。しかし、駅の位置とメッシュの位置が変わらないなら、人口が変わっても両者の距離は変わりません。 そらとちMLITでは、国のオープンデー...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AI向け人工言語を作って測ったら、36実行すべて満点で形式差が測れなかった ― 構造化日本語との比較実験",
-      "url": "https://zenn.dev/penguin_2026/articles/9fd0ac27c2d9f0",
-      "site": "Zenn(Python)",
-      "published": "2026-12-18T14:59:34Z",
-      "description": "AIに仕様を伝えるための人工言語v0.1を作って、普通の日本語、構造化日本語、構造化英語と比べました。難しくしたつもりの3課題でも、隠しテストで採点した第2段階の36実行すべてが満点で、実装の正しさでは形式の差が見えませんでした。 クーポン割引の配管確認：4形式×3回の12件すべてが隠しテスト17/17でした。 3課題の比較：CSVユーザー取込、在庫引当、通知スケジュールを4形式×3回×2段階の7...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
@@ -119,16 +149,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-18T13:35:41Z",
       "description": "土日の中央競馬について、AIの予想を毎週自動でブログに載せています。 ブログ：予想屋おもちのAI予想（） 実績ページ： 先に結果を書いておきます。このAIの本命（◎）の複勝を毎レース100円ずつ買っていたとすると、回収率は87.2%です。つまり負けています。 この記事は「儲かるAI」の話ではありません。プログラミングが本業ではない個人が、Claude Code と二人三脚で、予想から記事の投稿まで...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "5000万パラメータ未満のOCR「OpenOCRv2」を日本語混在画像で試した",
-      "url": "https://zenn.dev/matsushima_a/articles/day-079-openocrv2-japanese-ocr-test",
-      "site": "Zenn(Python)",
-      "published": "2026-12-18T12:55:02Z",
-      "description": "Topdu/OpenOCRチームが2026-12-15に発表した軽量汎用OCR「OpenOCRv2」を検証した。 論文はarXiv:2612.19433(Hugging Face Daily Papersに掲載、37票)、コードはGitHubリポジトリ(Apache-2.0)、重みはYesianrohn/OpenOCRv2(同じくApache-2.0)として公開されている。 テキスト検出器(約9....",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
