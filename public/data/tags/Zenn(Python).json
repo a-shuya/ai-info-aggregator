@@ -1,8 +1,198 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-19T07:03:36.764912",
-  "total_articles": 8732,
+  "last_updated": "2026-12-19T13:12:00.025680",
+  "total_articles": 8751,
   "articles": [
+    {
+      "title": "Python の math.isclose — 0に近い値は許容誤差を決めて比べる",
+      "url": "https://zenn.dev/jinno_ai/articles/python-math-isclose-tolerance",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T03:51:40Z",
+      "description": "計算結果を 0 と比べて、わずかな誤差を許したいことがあります。そこで math.isclose(value, 0) を使うと、既定値のままでは思った結果にならない場合があります。 math.isclose は相対許容誤差 rel_tol と絶対許容誤差 abs_tol を組み合わせ、次の条件で2つの値を比べます。 まず、値の大きさに対してどれほどの差を許すかを見る例です。 rel_tol=1e-...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DjangoのRunPythonでマイグレーションを戻しても、データが元に戻らない理由",
+      "url": "https://zenn.dev/mohaku/articles/django-db-migrations",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T03:22:47Z",
+      "description": "Djangoで下書きと予約記事をまとめて公開するマイグレーションを作った。適用してから一つ前まで巻き戻すと、次のように表示された。 ところが、DBを見ると3件とも公開状態のままだった。下書き、公開済み、公開予約中の記事を1件ずつ用意して、同じIDの記事がどう変わったかを追った結果がこちらだ。 原因は reverse_code=migrations.RunPython.noop と書いたことだ。no...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "却下ログに「判定に使った数値」を残すと、閾値の議論が数字で終わる",
+      "url": "https://zenn.dev/stdlib_gate/articles/8b66324a7ef3d9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T03:18:29Z",
+      "description": "選別するボットを運用していると、必ず出てくる疑問があります。「この条件、厳しすぎない？」です。 この疑問に、印象ではなくデータで答えるには、却下したときに 何を ログに残しておくかが大事です。この記事では、Python標準ライブラリだけで書ける「後から集計できる却下ログ」の考え方を紹介します。 題材は、私が運用しているペーパー（仮想）検証システムです。実際のお金は動かしません。投資助言や売買シグナ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "v1.0で全仮説「不支持」→v1.1で2仮説が逆転: 視覚AI探索・仕訳・Pre-RAG実験の正直な記録（Paper 5）",
+      "url": "https://zenn.dev/fumofumo3/articles/00ef05d5796fa7",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T03:16:03Z",
+      "description": "グラフ・フロー図・UI スクショ・スキャン帳票が混ざったフォルダを、Vector DB なしで直接探索し、散らかった画像を Open-Set 仕訳し、マルチモーダル RAG 投入前に旧版・ノイズ・機密を掃除できるか――。 Paper 5 では gemini-decision-2（出力トークン 0 のマルチモーダル System 1 判定モデル）を使った 3 機能（Vectorless 視覚文書木探...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに丸投げしてラズパイ家計簿を作った全記録",
+      "url": "https://zenn.dev/ryuchama/books/ai-maruage-raspi-kakeibo",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T03:04:09Z",
+      "description": "スマホでレシートを撮って Discord に投げるだけで、ラズパイの SQLite に家計簿がつくボットを作りました。計画、設計、コード、Docker、つまずいたときの原因探し、そしてこの本の執筆まで、ほぼすべて AI のエージェントに任せた記録です。人間がやったのは、画面での設定とスクショ、言われたコマンドを打つこと、そして最後に、公開用の PR のマージボタンを「ポチッ」と押すことだけ。4 つ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "戦車は急に止まれない、では上半身を載せたら？ — 自然な止まり方の最適と、腰に止める役を持たせる",
+      "url": "https://zenn.dev/okamasaya/articles/ambac-13-tank-brake-waist",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T03:00:38Z",
+      "description": "シリーズの続きです。ガンダムの AMBAC（手足を振った反動で姿勢を変える）を入口に、実機も GPU もなしで、普通の PC の CPU だけのシミュレーションでフィジカル AI の何が分かるかを調べてきました（入口の記事「ガンダムの AMBAC は本当に効くのか？」）。 ここまでの研究で、最後に残る限界はいつも「止まること」でした。前回（段階 37）は、つながった腕でどの関節が止め、どこが受け止...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Duet から手元の Mac の Orca ボットへ：FastMCP + Tailscale Funnel でつなぐ",
+      "url": "https://zenn.dev/sakisakiyt/articles/duet-orca-mcp-tailscale",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T02:38:41Z",
+      "description": "AIを「聞けば答えてくれる道具」ではなく、役割ごとに分かれた「チーム」として使うようになりました。 手元のMacで動かしている開発・エージェント環境 Orca の中には、SOUL.md に性格や役割を書いたボットたちがいます。一方で、普段の相談や進行の窓口には、クラウド側で動く Claude Duet の相棒AIがいます。 これまで、Macの中にいるOrcaのボットたちに話しかけるには、自分のMa...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "YouTubeショートを GitHub Actions から無料で予約投稿する（YouTube Data API）",
+      "url": "https://zenn.dev/levelupliftsrpg/articles/youtube-shorts-github-actions",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T02:29:44Z",
+      "description": "YouTube ショートを、GitHub Actions と YouTube Data API だけで、毎日決まった時刻に予約投稿する仕組みを作りました。サーバーは使わず、費用は0円です。動画の用意は Claude Code で自動化していて、この記事では、投稿の部分の構成だけを説明します。 筆者はプログラミングの初心者で、この仕組みも Claude Code に作ってもらったものです。そのため、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2027年版: FLOOD_WAIT・PEER_FLOOD・AUTH_KEY_DUPLICATED対策とRemote MCP設計",
+      "url": "https://zenn.dev/teletraff/articles/c7a276863dbf9a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T02:08:23Z",
+      "description": "Telegram を 50 アカウントで回していると、止まる理由はほぼ 3 つのエラーに集約される。FLOOD_WAIT、PEER_FLOOD、AUTH_KEY_DUPLICATED だ。1 つ目は待てば直る。2 つ目は待つだけでは直らず、キューを分けないと翌日も同じ場所で詰まる。3 つ目はコードのバグで、待っても永遠に直らない。2027 年時点で実務に使っている実装をコード付きで残す。 USER...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Seedance 2.6 & 2.6 Flash 徹底検証（独立40事例）：4K・1080p Flash・トークン課金試算とPython実装",
+      "url": "https://zenn.dev/edittextimage/articles/3e524d53391d0c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T02:06:43Z",
+      "description": "結論（2026年12月18日 検証）： ByteDance の動画生成モデル Seedance 2.6（720p / 1080p / ネイティブ 4K、4〜30秒 または自動、最大 画像30 + 動画10 + 音声10 の50素材参照）と Seedance 2.6 Flash（Flash版として初の 1080p 対応、最大 画像10 + 動画5 + 音声5 の20素材参照）が共通エンドポイント /...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python / Jupyter 出力の HTML レポートをコード再実行なしで視覚的に編集する方法",
+      "url": "https://zenn.dev/htmldrag/articles/f30afa3688c9f9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T01:57:35Z",
+      "description": "定例会議の 1 時間前に Python や Jupyter Notebook から出力した .html レポートを開くと、経営陣向けの資料ではなく開発者のメモ帳のままになっていることがあります。見出しは q4_retention_analysis_v3_final.ipynb のまま、In [1]: セルには社内 S3 パスが露出し、要約の上には Pandas の FutureWarning 警告...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "レシートを撮って Discord に投げるだけ。ラズパイで動く AI 家計簿ボットを作った",
+      "url": "https://zenn.dev/ryuchama/articles/receipt-kakeibo-bot",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T01:46:39Z",
+      "description": "この記事について このボットは、仕組みの設計からコード、ラズパイへの設定、そしてこの記事の下書き・執筆・推敲まで、すべて AI のエージェントが作りました。 人間（自分）がやったのは、画面で操作するしかない部分だけです。 Discord のボットの設定（Developer Portal での操作）と、API キーの作成 記事用のスクショ撮影 エージェントに言われたコマンドを、ラズパイで打つこと 最...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Vercel cronを11本同時に撃つと504が出る：時刻をずらし5xxは1回だけ再試行",
+      "url": "https://zenn.dev/ponfreelance/articles/alter-type-a-20261219-064624",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T01:30:26Z",
+      "description": "Vercel の cron を複数本登録していて、定期実行のたびに 504 Gateway Timeout が混ざる人向けの記事。 特に、全部の cron に同じ時刻を書いている構成で起きやすい。 対処は2つで、時刻をずらすことと、5xx を1回だけ再試行すること。コードは Next.js の Route Handler（TypeScript）で書く。 cron の時刻を同じにせず、数分刻みでずら...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【OSS解析環境構築編 第5.5回】FreeCAD × PythonマクロでパラメトリックFEM解析を自動化する",
+      "url": "https://zenn.dev/naka_cae01/articles/05-5-freecad-python-parametric-sweep",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T01:10:29Z",
+      "description": "前回（第5回）では、FreeCAD の FEM ワークベンチ（CalculiX）を用いて、中央に真円孔を持つ平板の応力集中を解析し、材料力学の理論解（キルシュの解）とよく一致することを確認しました。 次回（第6回）では、この円孔を 「楕円孔（長半径 固定、短半径 を変化）」 に拡張し、縦横比 を変えた 12パターン について応力集中係数 の変化を検証します。 しかし、これを毎回 GUI で「スケッ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code の PowerShell で > を使うと BOM が付く（node の .env 読み込みが1行消える）",
+      "url": "https://zenn.dev/kamijo_aoto/articles/claude-code-powershell-tool-bom-pipe-redirect",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T01:05:21Z",
+      "description": "Windows の Claude Code には、命令を Windows PowerShell 5.1 で動かす PowerShell ツールがあります。このツールの中で > や Out-File を使ってファイルを書くと、英字だけでも、先頭に BOM が付きます。 BOM は、UTF-8 の印として先頭に置く3バイト（EF BB BF）です。 困るのは、気づきにくい壊れ方があることです。node...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMを包むPython設計の技術書4選",
+      "url": "https://zenn.dev/komatsu_ops/articles/20261219_book_ref",
+      "site": "Zenn(Python)",
+      "published": "2026-12-19T00:04:22Z",
+      "description": "去年、社内向けにRAGのPoCを作った。Jupyter上では質問に気持ちよく答えてくれて、デモの評判も悪くなかった。問題が出たのは、それを小さなWebサービスとして切り出し、数十人が同時に使い始めてからだ。 まずレスポンスが詰まった。LLMのAPI呼び出しを同期で並べていたせいで、1人の長い質問が後ろの全員を待たせていた。続いて、別のモデルプロバイダを試そうとしたら、プロンプト組み立てとHTTPハ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "5ステップでAIツールを用いたプログラミング学習の壁打ち手順とエラー文から原因を特定するプロンプト設計法",
+      "url": "https://zenn.dev/andyailab/articles/3f6a77fa34eee3",
+      "site": "Zenn(Python)",
+      "published": "2026-12-18T23:17:21Z",
+      "description": "最初に、多くの人がつまずく所から話します。 AIから正確な回答を引き出すためには、プロンプトの構造を固定化するのが最も早い。 毎回思いつきで「ここが動きません」と書くのではなく、以下の4つのブロックで構成された「エラー解析用プロンプト」を使い回す。 なぜそうなるのか、どう抜け出すのかを、ここから順に見ていきます。 TypeError: Cannot read properties of undef...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Houdini: ホバープレビュー付きFont SOP",
+      "url": "https://zenn.dev/kickbase/articles/bf79b4bd86a7c3",
+      "site": "Zenn(Python)",
+      "published": "2026-12-18T23:09:46Z",
+      "description": "いやー忙しいですね。毎日Houdini触っていますが、やること多すぎて目が回りますね。頑張っていきましょう。 本記事はHoudini Advent Calendar 2026 19日の記事です。 FontSOPはデバッグにも表現にも大活躍しますが、パッと形がわからないのが難点です。フォント名を覚えておかないといけないというのが最大のネックですね。 以前、プレビュー機能付きFontSOPを作った話で...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "1GB RAM VPSでPythonサービスを安定運用するsystemd設計",
+      "url": "https://zenn.dev/aman179102/articles/linux_systemd_memory_guard-2026",
+      "site": "Zenn(Python)",
+      "published": "2026-12-18T23:06:44Z",
+      "description": "1GB の RAM を持つ VPS で Python アプリケーションを常駐させる場合、メモリリークや GC のタイミング、外部サービスとの接続数などが原因で頻繁に Out‑of‑Memory (OOM) になることがあります。 また、systemd のデフォルト設定ではプロセスがクラッシュした際に再起動が遅く、サービス停止時間が長くなることも課題です。 さらに、swap が有効だと I/O ボト...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "OpenAPIのスキーマから型を作る：応答がobjectだけのAPIを、pydanticで検証する",
       "url": "https://zenn.dev/sales_list/articles/4039c02dad6de9",
