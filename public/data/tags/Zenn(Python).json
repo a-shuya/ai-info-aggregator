@@ -1,8 +1,188 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-20T14:52:34.799068",
-  "total_articles": 8790,
+  "last_updated": "2026-12-20T19:09:25.654034",
+  "total_articles": 8808,
   "articles": [
+    {
+      "title": "Jevの判断費用は入力長でどう変わる？60回測定と試算ツールで検証",
+      "url": "https://zenn.dev/kanta13jp1/articles/jev-latency-input-size-60-calls",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T17:12:44Z",
+      "description": "文章を生成する代わりに、用意した選択肢を判定するAIモデル Jev（提供元はTypeSafe）は、どのくらい速く、いくらかかるのでしょうか。「1,000回の判断で約2セント」といった目安をよく見かけますが、実際には渡す入力の長さで費用が大きく変わります。 本記事では、TypeSafeの直接API（アプリから処理を呼び出す窓口）を同じ問い合わせ・3段階の入力長で各20回、計60回測った結果と、手元の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GPU+InfiniBand+NVMe×2、P2P DMAがしたくてPCIeスイッチ「PEX88048」のROMを解析した",
+      "url": "https://zenn.dev/kotarotechmemo/articles/pex88048-mixed-width",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T16:38:10Z",
+      "description": "NVMe SSDから読み出したデータを、PCのメインメモリにいったん置かずにGPUへ直接送れないだろうか。せっかくなら、InfiniBand経由で別のマシンともGPUのデータをやり取りしてみたい。 その実験のためにPCIeスイッチを買った。つなぎたい機器は4台。下流を4ポートに設定すれば、数はぴったりだ。ところが配線を考えてみると、SSD側ではレーンが余るのに、GPU側では足りない。 SSD 2台...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "安い透明PETGを透明に印刷するコツ｜充填は1本おき",
+      "url": "https://zenn.dev/pockypen/articles/clear-petg-interleave-infill",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T16:30:46Z",
+      "description": "ぼくめは、3Dプリンターで透明PETGを透明に印刷したくて、設定を試し続けたのでございます。使ったのは Amazon のセールで 1kg 1,563 円だった eSUN ベーシック PETG（クリア）。効いたのは温度でも流量でもなく、充填の線を刷る順番でございました！ 1本おきに刷ると透明になり、G-code を Python で後から並べ替えたのでございます。 用途は学生フォーミュラのダッシュボ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMにピクセルアートをコードで描かせる設計 ── 笑顔は4画素、色違いは132画素",
+      "url": "https://zenn.dev/volcane/articles/52e5ab8a69902f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T15:51:40Z",
+      "description": "冒頭は生成AIによるイメージです。本文の画像はStudioの実画面です。 AIにドット絵を頼むとき、難しいのは「かわいいスライム」という注文より、「さっきのスライムの目と輪郭はそのまま、口だけ変えて」 という注文かもしれません。 画像生成AIがドット絵らしい絵を描けても、見かけ上の1ドットの幅が揃っているか、修正前と同じ座標に同じ色が残っているかは別々に確かめる必要があります。 そこで、LLMに絵...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "300行でつくるエフェクトハンドラ付き言語",
+      "url": "https://zenn.dev/sankantsu/articles/104e8c019fe534",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T15:19:46Z",
+      "description": "この記事は 言語実装 Advent Calendar 2026 の 21 日目です。 「代数的エフェクト」や「エフェクトハンドラ」という言葉をどこかで耳にしたことがある人は多いと思います。少し調べてみたけどよくわからなかった、という経験がある人も少なくないのではないでしょうか。かくいう筆者もその一人です。 実のところ、エフェクトハンドラの核になるアイデアはシンプルです。関数の中では操作を呼ぶだけに...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Does the Earth Rock? 地震計と音楽を Microsoft Fabric で同じ地図に置く",
+      "url": "https://zenn.dev/nekotrack/articles/e4499b5c47f41d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T14:55:11Z",
+      "description": "例えば、地震計の記録を 1000 倍の速さで再生すると音として鑑賞できます（Audification）。 聴いてみると、鳥のさえずりのような音がしました。その正体は人間でした。 地球のふだんの揺れは、音楽ジャンルとしてはロック的なのかクラシック的なのか？この記事は、そこから始めた遊びの記録です。地震計の連続記録と音楽（クラシックとロック）を同じ特徴量に変換して、1 枚の地図の上に置いて比較してみま...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Muse Glimmer 1.5 を16GBのGPUで動かして、Claudeと同じ採点にかけた",
+      "url": "https://zenn.dev/cruizlab/articles/2e873e69a67bee",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T14:50:29Z",
+      "description": "Meta が12月18日に出した Muse Glimmer 1.5（30B）を、VRAM 16GB のゲーム用 GPU で動かした。やらせたのは、小学校のお便りなどの画像から行事を拾う仕事。同じお便りを Claude とほかのローカルのモデルにも読ませて、同じ採点で比べた。 行事の見落としは、3回で123件中1件。測ったローカルのモデルの中で一番少なかった。でも、間違いが1つも無かったお便りの割合...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Automating Print-Ready Amazon KDP Books with LaTeX",
+      "url": "https://zenn.dev/devtino2605/articles/a89a6cbe2f2ab9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T14:38:04Z",
+      "description": "Disclosure: This technical article is part of a paid promotion campaign for BookTemplatesPro arranged through promotedby.ai. Every Amazon KDP specification cited below was checked directly against KDP...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "flexpydcmで学ぶ診断分類モデル",
+      "url": "https://zenn.dev/takuizum/books/flexpydcm-dcm",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T13:50:55Z",
+      "description": "診断分類モデル（DCM、認知診断モデル）を、Python のパッケージ flexpydcm を動かしながら学ぶ本です。DINA から G-DINA と下位モデル、EM と変分ベイズ、標準誤差、モデル比較と適合度、Q 行列の検証と LLM による作成、構造モデルまでを、PISA 2000 の読解データなどで順に試します。各章のコードは Google Colab で実行できます。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GPT-6.3 Astraによるキャラモデリング",
+      "url": "https://zenn.dev/yy7613/articles/aa6c924fc8c88c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T13:46:15Z",
+      "description": "GPT-6.3 Astra(以下、Astra)を使ってみると下絵の作成、3Dモデリング、修正でそれなりのクオリティのキャラモデリングができたのでその手順や考え方を紹介します。 今回、Astraで狼耳のキャラクターを3人作り、ダンス動画を撮影に挑戦しています。 この記事では3人のうちの1人「雪山の案内人」を例に、私がAstraに何を伝えたかを紹介します。 図1. 左から下絵・最初の試作・現在のモデル...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自律レッドチームAIエージェント「Decepticon」のRoEスコープエンジンをコードレベルで検証した",
+      "url": "https://zenn.dev/matsushima_a/articles/day-081-decepticon-roe-fail-closed-check",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T13:36:38Z",
+      "description": "本記事は、GitHub Trendingで急伸していた自律レッドチームAIエージェント BitterSecurity/Decepticon(Apache-2.0)を扱う。 Decepticonは、Kali Linuxサンドボックス内で偵察からC2(コマンド&コントロール)までの攻撃チェーンを16種の専門エージェントで自律実行するツールで、READMEには次の免責事項が明記されている。 Do not...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ChatGPTとClaudeに互いの盲点を突かせる UC_AutoMaiL β版のブラインド検証",
+      "url": "https://zenn.dev/okamasaya/articles/diy-automl-beta-blind-validation",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T13:04:27Z",
+      "description": "私は、機械学習モデルを比較し、評価値の不確かさや予測の誤差を記録するPythonパッケージ UC_AutoMaiL（旧DIY AutoML）を開発しています。 2026年12月20日にβ版 0.4.1b4 をPyPIで公開しました。公開前に実施した合成データ412ケースの正式判定はFAIL 0件・WARN 3件でした。 CLIとPython APIで、分類・時系列予測・状態推定・線形拘束などを実行...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AttentionとTransformerの理論と実装：因果マスク付きSelf-Attention",
+      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-08",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T12:28:52Z",
+      "description": "LogicKitの第8回です。前回はPyTorchで多層ニューラルネットワークを実装しました。今回は大規模言語モデルの基礎となるTransformerを理解するため、Scaled Dot-Product AttentionをPyTorchの基本演算から実装します。 実装：learning/attention.py 自然言語では、ある語の役割が前後の語によって変化します。各トークンを独立に処理するだ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "スキャン画像をPythonで一括処理するとき、失敗したページだけをどう再開するか",
+      "url": "https://zenn.dev/removehw/articles/263b924fece360",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T12:18:01Z",
+      "description": "複数ページの処理は、リクエストを送るよりも、中断後に「どのページをもう一度送ってよいか」を判断する方が難しいことがあります。RemoveHandwritingの開発チームとして、公開しているPythonの1枚処理サンプルを使い、成功・HTTP 402・HTTP 429・タイムアウト・API側エラーをローカルで再現しました。本番APIには接続していません。 今回のサンプルは、HTTPが成功してもすぐ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントに本番コードを触らせても壊さない「4層安全統治設計」――AGENTS.md・聖域SHA-256監視・実験台帳・非接触テスト",
+      "url": "https://zenn.dev/studio_jia/articles/e159e6b2f8fadb",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T12:00:05Z",
+      "description": "この記事の位置づけと前提 本記事は、前編：AIコーディングで本番常駐Pythonボットを運用して踏んだ2大障害と防御設計 の続編（後編）です。 特定の金融商品の売買手法・銘柄選定・運用成果に関する記述や投資助言は一切含まず、**AIコーディングエージェントに本番コードを継続改修させても壊さないための「安全統治設計（ガバナンス）」と「開発体制」**のみを扱います。 前編では、AIコーディングで構築し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIで個人情報保護法をデバッグ",
+      "url": "https://zenn.dev/memory_stuff/articles/appi-formal-verification",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T11:57:07Z",
+      "description": "日本の法律がGitHubで公開され、改正に合わせて更新されている。その活用法の一つとして、法律を仕様とみなし、AIを使った形式検証で抜け漏れをチェックすることを目指した。 我々は、人の判断を介さずに、より高度な意思決定をAIに任せる方法を研究している。法律の解釈が分かれるたびに人に確認を求めていては、自動化できる範囲が限られる。具体的な事例に基づく判断はLLMに任せ、条文の適用条件は論理モデルを用...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「東京一極集中は若者の話」をどう設計して確かめたか：片道ではなく差し引きで数え、東京都と東京圏の両方で見る",
+      "url": "https://zenn.dev/takayuki0127/articles/b66b74df5b6362",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T11:48:38Z",
+      "description": "「東京一極集中」は、若い人が地方から出てくる話として語られることが多いです。地方創生の資料でも「東京圏への転出は15〜29歳が約5割」と説明されています。総務省「住民基本台帳人口移動報告」年報の第3-3表（2010〜2025年）を使って、差し引き（転入超過）で見たときにどの年齢が効いているのかを確かめました。 この記事では、分析をどう設計し、どう確かめたかを書きます。実装（Excel の読み方やコ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Arduino UNO R4のメモリを動かしたままブラウザで観察するツールを作った",
+      "url": "https://zenn.dev/tanayuuu/articles/85c2785d43932d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-20T11:46:44Z",
+      "description": "Arduino UNO R4 WiFiのメモリとレジスタを、スケッチを動かしたままブラウザで観察できるツール「MCU Visualizer」を作りました。 malloc でヒープが埋まっていく様子や、関数を呼ぶたびにスタックが積まれる様子を、実機の値で見られます。 作ったきっかけは、マイコンのことをもっと知りたいと思ったことです。プログラムが動いている間、マイコンの中で何が起きているのかを自分の目...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "`Decimal(\"0.1\")` と `Decimal(0.1)` はなぜ違う？",
       "url": "https://zenn.dev/jinno_ai/articles/python-decimal-string-vs-float",
