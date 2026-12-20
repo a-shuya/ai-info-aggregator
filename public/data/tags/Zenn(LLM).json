@@ -1,8 +1,38 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-19T23:31:25.470025",
-  "total_articles": 8261,
+  "last_updated": "2026-12-20T02:21:59.464020",
+  "total_articles": 8271,
   "articles": [
+    {
+      "title": "ゲートは全部合格した。でもモデルは可愛くない――LLM 3D「鞭」方式を自前で再現した失敗の記録",
+      "url": "https://zenn.dev/gogashare/articles/ecda713212146c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T14:53:30Z",
+      "description": "結論から書くと、実験は成功して、モデルは失敗しました。 コードだけでキャラクターを生成し、12項目の機械判定（ゲート）を全部通すところまでは、実際にできました。最終版は11,946三角ポリゴン（上限12,000）、退化面0、非多様体辺0、許可リスト外のパーツ交差0、VRM 1.0のhumanoidリグと表情モーフ10種入りです。数字だけ見れば、立派な「ゲームで使えるモデル」です。 ところが、そのモ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T13:37:16Z",
+      "description": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エン...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "llmfitの推定tok/sを実測と比べた——CPUでは実測の4分の1以下、GPUではほぼ一致",
+      "url": "https://zenn.dev/matsushima_a/articles/day-080-llmfit-estimate-vs-measured",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T13:00:21Z",
+      "description": "AlexsJones/llmfitはCPU・RAM・GPU(NVIDIA CUDA・Apple Silicon・AMD ROCm・Intel OneAPI)を検出し、GGUF/AWQ/GPTQ/EXL2などの量子化形式ごとにメモリ使用量とtokens/secを推定して、自分のマシンに合うオープンLLMをランキングしてくれるRust製のCLI/TUIツールである。 2026-12-16時点でGitH...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Knowledge Catalog を試してみました:載せ方2つと、エンリッチメント",
       "url": "https://zenn.dev/yuji_sakurai/articles/02d19020c88fab",
@@ -18,7 +48,17 @@
       "url": "https://zenn.dev/kisaburo_y/articles/i-was-choosing-the-fish",
       "site": "Zenn(LLM)",
       "published": "2026-12-19T12:28:46Z",
-      "description": "私は、AI に読ませる規則（CLAUDE.md）を、命令の羅列ではなく論理で書いています。定義があり、理由があり、「∴」で規則が導かれる。そう書けば AI は賢くなるはずだ、と予想していました。 そしてある晩、Claude Code の答えに驚きました。予想が当たった、と思いました。 その驚きを目隠しで試したら、私が選んでいたのは論理ではなく、魚でした。 驚きを記事にしたくて、こう話しかけました。...",
+      "description": "私は、AI に読ませる規則（CLAUDE.md）を、命令の羅列ではなく論理で書いています。定義があり、理由があり、「∴」で規則が導かれる。そう書けば AI は賢くなるはずだ、と予想していました。 そしてある晩、Claude Code の答えに驚きました。予想が当たった、と思いました。 その驚きを目隠しで試したら、私が選んでいたのは論理ではなく、魚でした。 （公開の直後に、末尾へ追記しました。結末は...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "900ページ超ある本 \"Understanding the Linux Kernel\" を構造化してみた",
+      "url": "https://zenn.dev/coffeecupjp/articles/8782d0906734fa",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T11:41:37Z",
+      "description": "\"Understanding the Linux Kernel, 3rd Edition\" が某米国の大学のサイトで公開されていたので、内容をささっと読めるように構造化してみた。 構造化するアイデアは、\"Walking Down the Memory Maze: Beyond Context Limit through Interactive Reading(2023)\" という論文を参考にした。...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -29,6 +69,66 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-19T11:21:01Z",
       "description": "「テストが落ちる理由を調べて」とOpenCodeに1回頼んだとします。APIの利用履歴には、入力が10,000、16,000、18,000トークンの3行。最後の入力にそれまでの会話が全部含まれているなら、入力料金は18,000トークン分でしょうか。 この例で数えるのは 44,000トークン分 です。2回目に同じ会話を送れば、1回目の入力もまた処理されます。さらに、端数をどこで丸めるかによって、トー...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIが自己改善する時代を、サイト修正ログの小さなズレから考える",
+      "url": "https://zenn.dev/mokudesignworks/articles/ai-self-improvement-site-fix-log",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T11:02:12Z",
+      "description": "12月16日の朝8時台の日報を読み返していて、手が止まりました。 同じ記事について、8時00分、8時21分、8時22分と、20分ほどの間に3回も直しが入っています。直したのはサイト運営アシスタントというAIです。 直したのに、まだ合っていない箇所が残っている。それを、AI自身が日報に正直に書いていました。 きっかけは、MacネタDBに自動で溜まる要約カードです。12月15日の夜の分に「AIが自己改...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Light SDD の手順を GPU 1枚のオープンウェイトのモデルで回してみた — 完走できたが、遅く、文書に他の言語が混ざった",
+      "url": "https://zenn.dev/kenichi_mishina/articles/5b3861e705d038",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T10:44:32Z",
+      "description": "GPU 1枚で動かすオープンウェイトのモデル（Qwen3.8-27B）を Claude Code で作業をさせるモデルにして、仕様駆動開発の手順を最後まで回せるか 回したときに、どこがこれまでの記事の Claude Code（Opus 5.5、Fugu Max）と違ったか CLAUDE.md の規約とぶつかる依頼に、3つのオープンウェイトのモデル（Qwen3.8-27B ほか2つ）がどう応じたか ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2026年 日中欧米AIツール比較：Kling・DeepSeek・Coze・ChatGPT・Claude・Grok Build",
+      "url": "https://zenn.dev/aiboss88/articles/4a43d9340c43b5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T10:25:38Z",
+      "description": "中国本土で文章作成、動画制作、エージェント開発を始めるなら、DeepSeek、Kling中国版、TRAE Lite（旧Coze中国版）が候補です。日本、米国、欧州の対応地域では ChatGPT や Claude を検討し、開発作業には Grok Build（旧Cursor）も比較できます。越境案件では、機能だけでなくアカウント資格、決済、データの扱い、成果物の利用条件を確認してください。Kling...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI が書いた文章の「電子透かし」は偽造できる？SynthID-Text の仕組みと偽造のリスク",
+      "url": "https://zenn.dev/bamboo_nova/articles/80d6e860947543",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T09:47:24Z",
+      "description": "2026年8月、EU AI 法 50 条の適用開始と「AI 生成コンテンツの透明性に関する行動規範」への署名をきっかけに [1][2]、Anthropic が Claude の出力テキストに電子透かしを入れると発表しました [3]。方式は、Google DeepMind が 2024 年に Nature で発表し、Gemini で運用している SynthID-Text の一種と説明されています [...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMという巨大な鏡――世界の宗教・思想OSから読み解くAI受容の多様性",
+      "url": "https://zenn.dev/forlornhope1021/articles/1325fb6590b4a8",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T09:15:05Z",
+      "description": "SNSやニュースを眺めていると、AIをめぐる極端な言説が目につく。 「AIは人類を滅ぼす」 「AIは人類を救済する」 「人類はAIという次の知性を生み出すための踏み台にすぎなかった」 こうした言説は、技術的特異点や超知能の議論と結びつき、しばしば人類全体の未来を語るかのように扱われる。 しかし、少し立ち止まって考えてみたい。 そもそも、世界中の人々が同じようにAIを見ているのだろうか。 ある人にと...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（上）結論と全体像",
+      "url": "https://zenn.dev/zuck3r/articles/266535a8b4a6b4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-19T08:56:58Z",
+      "description": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第1回は Claude Code に最初から入っている /security-review で、上編・中編・下編の3本に分けています。上編では結論と全体の流れを、中編ではプロンプトが何をどう見るよう指示しているかを、下編では何を報告しないと決めているかと Gi...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
