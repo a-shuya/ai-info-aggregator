@@ -1,8 +1,198 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-21T07:48:21.550809",
-  "total_articles": 8311,
+  "last_updated": "2026-12-21T17:18:23.149931",
+  "total_articles": 8330,
   "articles": [
+    {
+      "title": "Claude APIでAIエージェントのループを手書きする（TypeScript）",
+      "url": "https://zenn.dev/riize/articles/claude-api-agent-loop-typescript",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T09:18:37Z",
+      "description": "Claude API と TypeScript で、受注の状態と在庫を調べて答えるエージェントのループを手で書きます。 ツールの定義を付けて質問を送ると、Claude はツールを使うと決めたときに stop_reason: \"tool_use\" を返します。tool_use ブロックのツールを自分のコードで実行して tool_result で返し、end_turn になるまで繰り返す。これがエージ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "納品前のAIエージェントは「止まるべき場面で止まるか」をテストした",
+      "url": "https://zenn.dev/agentfoundry/articles/79af2de0effc60",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T08:40:45Z",
+      "description": "AIエージェントを業務に使うとき、怖いのは「できないこと」より「やってはいけないことを、止まらずにやってしまうこと」です。承認のないメール送信、支払い済みの請求書への二重支払い、社外秘資料の公開。こうした事故はエージェントが賢くないから起きるのではなく止まるべき場面で止まらないから起きます。 そこで、納品前テストとして使える受入テストを作り、実際にエージェントへ当てて測ってみました。この記事はその...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM で「どれだけ効率化できたか」を数字にしたい ― 内製と外部ツールを比べて分かった、測る前に決めること",
+      "url": "https://zenn.dev/litalico/articles/f53a29fcd7d5e8",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T08:32:57Z",
+      "description": "この記事はLITALICO Engineers Advent Calendar 2026 カレンダー2 の 22日目の記事です LLM を仕事に入れると、必ず聞かれることがあります。 「で、どれくらい効率化できたの？」 使っている本人には、手応えがあります。 前より速く書ける。調べものが早く終わる。 でも「何 % 速くなったか」と聞かれると、答えに詰まります。 そこで、数字を取ろうとします。 トー...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "最近(2026)のLLM 量子化 レポート",
+      "url": "https://zenn.dev/timoneko/articles/1765971f82cf02",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T08:02:35Z",
+      "description": "LLMのメモリ量は、モデルの大きさと、1パラメータを何ビットで表すかの2つで決まる。 30B、8Bなど：モデルが持つパラメータ（重み）の数を表す。Bはbillion（10億）の略で、30Bなら約300億個のパラメータを持つ。 BF16、FP8、FP4など：1つのパラメータを何ビットで、どんな形式で表すかを示す数値形式（データ型）。数字がビット数を表し、小さいほどメモリは減るが、表せる値の細かさ（精...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "モデルに渡したハンドブックが、NASA の F Prime のレビューの主題を決めた",
+      "url": "https://zenn.dev/timnish/articles/fprime-review-2026-12",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T06:57:54Z",
+      "description": "公開されているハンドブックから作った教訓のパッケージをモデルに渡すと、実際のコードベースのレビューは変わるのでしょうか。パッケージは、レビューが何についてのものになるかを、個々の主題に至るまで決めました。 セキュリティのハンドブックから作ったパッケージを渡すと、指摘の 99% が飛行システムのセキュリティについてのものになりました。そのうち二つの主題は、セキュリティのレビューを一文で頼んだときには...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI検索モニタリングにおける質問サンプルの偏りと層化抽出の設計",
+      "url": "https://zenn.dev/aiai_tool/articles/c248cd778d87f4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T06:40:22Z",
+      "description": "AI検索におけるブランドの可視性を測定する際、どのような質問を観測対象として選ぶかによって、分析結果が大きく変わる可能性があります。 特定のブランド名を含む質問ばかりを使用すると、一般的な製品探索における露出状況を正しく把握できない場合があります。 今回は、AI検索モニタリングにおける質問サンプルの偏りを抑えるため、層化抽出（Stratified Sampling）を利用した観測設計について考えま...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「金曜だけ在宅」を消さないAI記憶整理と、うっかり移動を防ぐ単回チケット — 読者のツッコミで v0.9.0 を作った話",
+      "url": "https://zenn.dev/fumofumo3/articles/15931d1f9a685a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T06:26:19Z",
+      "description": "以前書いた記事に対して、Zenn と dev.to の読者から 「条件違いのメモを古い版扱いして消すのでは？」「MCP の禁止指示はシェルで迂回できるし、別フォルダ差し替えも防げていない」 という鋭いツッコミをもらいました。 手元で試したら どちらも本当にその通りで崩壊した ため、逃げるのではなく両方とも仕組みごと直して systemone-pathfinder v0.9.0（＋Paper 7）と...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「猫」が「犬」に変わるまで。Glimmerで学ぶローカルLLMの行列演算と量子化",
+      "url": "https://zenn.dev/kimkiyong/articles/a7a6d41c92b34e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T06:09:56Z",
+      "description": "手元のMacでローカルLLMを試そうと、Muse Glimmer 1.5 30Bの配布ページを開きました。ダウンロードするファイルを選ぶところで、いきなり手が止まりました。 同じモデルに、こんなに大きさの違うファイルが並んでいます。Q8とQ6の数字は、モデルの中の数値を主に何ビットで記録するかを表しています。 Q8からQ6にすると、約6.75 GBも小さくなります。いったい何を削ったんでしょうか。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CoTの途中を省いて出力を4.3分の1にしつつ、知識の劣化ゼロ・3.57倍速にした実装記録",
+      "url": "https://zenn.dev/shakebenn/articles/b7bc8f10122411",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T06:08:02Z",
+      "description": "TL;DR（30秒でわかるこの記事のまとめ） 日本語の Qwen2.5-0.5B-Instruct で、「思考の途中経過（CoT）を1歩ずつ全部文字に出さず、2歩・3歩おきの中継地点だけ出力し、その間はモデル内部の繰り返し計算で処理する」方法（ハイブリッド推論）を試しました。 学習の3倍の深さ（D=9..12）では2歩おき＋内部ループの組み合わせ（turbo_warp2）の正答率が 94.2%（フ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "OpenAI「Skydive」とは？ 話しかけるだけで ChatGPT がパソコンを操作する新機能を、仕組み・料金・安全策から解説",
+      "url": "https://zenn.dev/takuh/articles/9aa86f78fd7115",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T06:04:29Z",
+      "description": "AI にパソコンを操作させる機能（コンピューター操作、Computer Use）は、ここ 1〜2 年で珍しいものではなくなりました。ただ、実際に使ってみると「頼んだら、終わるまで待つ」という使い方になりがちです。AI は画面を 1 枚撮っては考え、クリックしてはまた撮る、という動きをくり返すので、途中で「そこじゃない」と思っても口を挟みにくく、結果を見てから頼み直すことになります。 OpenAI ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "社内 Bot の回答を監視するエージェントを2週間実証してみた",
+      "url": "https://zenn.dev/triplethree/articles/ask-monitoring-agent-trial",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T05:07:42Z",
+      "description": "社内の質問 bot「ASK」に、回答を別の会話で確かめ直す監視エージェント（監査役）を付けて2週間試した 監査役が「問題あり」と言った指摘は9割前後が正しかった。一方、「問題なし」の回答の16%に誤りが残っていた。数字・事実には強く、「抜け」には弱い 正しい指摘の原因は、ドキュメント群が0件、ASK の動き（調べ方・書き方）が20件だった。「ナレッジを足せば精度が上がる」という定番の考えは、この ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIにテストデータを見せない。ローカルLLMの見張り番と金庫で「見ていない」を示す leak-guard",
+      "url": "https://zenn.dev/reohamada/articles/leak-guard-ai-agent-test-data",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T04:40:14Z",
+      "description": "先に、私の体験を書きます。 AI エージェントに作業を任せていたとき、評価用のデータを、AI が確認していたことに、あとから気づきました。別の作業でも、本来は使ってはいけないデータを見て、設定を選んでいたことがありました。 どちらも、AI に悪気はありません。作業を進めるために、データの様子を確かめただけです。でも、結果は、疑われかねない形になっていました。そして、「見ていなかった」と、あとから示...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "構造化出力×Pydantic×pandasで、問い合わせメールの仕分けを組み立てる",
+      "url": "https://zenn.dev/salesanalytics/articles/da9f34131e437c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T04:32:45Z",
+      "description": "構造化出力（Structured Outputs）で、型どおりの答えを受け取れるようになったら、次は、それを仕事の流れに組みこみます。この記事では、問い合わせメール20通を仕分け、pandasの表にまとめて集計するところまでを、gpt-6-luna とPydanticで組み立てます。 仕分けて終わりではなく、__結果を見て型を直し、直す前と比べる__ところまでを扱います。 メールは20通です。返品...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（中）探す観点と進め方",
+      "url": "https://zenn.dev/zuck3r/articles/cd5c45775862e2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T04:28:58Z",
+      "description": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。この記事は第1回 /security-review の中編です（全3本）。 上編では、/security-review の元になったプロンプト（anthropics/claude-code-security-review の .claude/commands...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【AI開発】サブエージェントの失敗を30日分数えた。72回のうち20回は、自分で入れたゲートの止めすぎだった",
+      "url": "https://zenn.dev/kaz_hira/articles/subagent-failures-30days",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T04:12:18Z",
+      "description": "Claude Code を主に使いながら、実装は Codex に、下調べやレビューは agy(Antigravity の CLI)の Gemini に、サブエージェント経由で回しています。どの仕事をどこへ回すかは前の記事に書いたルーターで決めています。 振った仕事がどのくらい戻ってこないのか気になって、会話ログを30日分数えました。外に回す4つのサブエージェントで、失敗は72回ありました。原因で分...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIの門番をAIにしてはいけない――GAO覆面調査で、安全装置は12時間未満で迂回された",
+      "url": "https://zenn.dev/kotakotahiro/articles/7b9915a7ddea71",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T03:42:51Z",
+      "description": "ChatGPTやClaudeに、ちょっと危ないことを聞いたことがある人は多いと思います。返ってくるのは決まって、「それはお答えできません」という丁寧な拒否です。 あの拒否を見ると、なんとなく安心します。ちゃんと線が引かれている、と。でも、断られたらそこで終わり、というのは、聞く側が諦めた場合の話です。諦めずに、言い方を変えて聞き続けたらどうなるのでしょうか。 米国の会計検査院にあたるGAO（Gov...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PinPatch を M3 Ultra に移植して「LLM の自己診断は役に立たない」を確かめた",
+      "url": "https://zenn.dev/nbksk/articles/b0bb832658fa79",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T03:23:17Z",
+      "description": "失敗から学ぶエージェントの手法「PinPatch」を、CUDA も vLLM もない M3 Ultra（メモリ 96GB）の Mac に移植しました。そのうえで、論文の一番の主張である「7B の LLM に自分の失敗を診断させても、ランダムと変わらない」を小さな規模で確かめました。 この記事の要点 既存コードの改修は 4 ファイル・47 行で済みました。LLM サーバーを vLLM から mlx-...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "tool_result という攻撃面 — コーディングエージェントへの間接プロンプトインジェクション",
+      "url": "https://zenn.dev/minami0810sts/articles/agent-tool-result-injection",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T03:23:04Z",
+      "description": "プロンプトインジェクションの間接型は、「RAG・Web・PDF に命令を埋め込む」と語られることが多い。だがコーディングエージェント（Claude Code / Cursor / Codex 等）には、もう一つ固有の攻撃面がある。ツール出力（tool_result）チャネルだ。 エージェントは Read / Bash / MCP の戻り値を「信頼できる観測結果」として扱う。ところがその中身は、攻撃...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeではじめる特徴量エンジニアリング",
+      "url": "https://zenn.dev/gatechnologies/articles/496170d087ee37",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-21T03:20:36Z",
+      "description": "皆さんは、特徴量エンジニアリングで「もう案が出ない」と手が止まった経験はありませんか？ 予測モデルの精度を上げようとすると、モデルの調整より先に、特徴量の追加が効く場面が多いです。ところが、最初の数個を作ったあとは、次の一手がなかなか思いつきません。私自身、手元のデータを眺めては、すでに試した案を別の言い方でなぞっているだけだと気づくことがありました。 アイデアが出にくい理由は、おおむね次の2つだ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Apple M5 Max 128GB 1台でローカルコーディングLLMを24時間実務エージェントとして運用した記録",
       "url": "https://zenn.dev/rannte/articles/2838ad9db3af9b",
