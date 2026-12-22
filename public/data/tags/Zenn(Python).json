@@ -1,24 +1,174 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-21T23:41:45.854621",
-  "total_articles": 8853,
+  "last_updated": "2026-12-22T04:23:39.925120",
+  "total_articles": 8864,
   "articles": [
+    {
+      "title": "「移行しない」を設計判断として残す — ccxt非同期移行を見送るADRの書き方",
+      "url": "https://zenn.dev/ponfreelance/articles/cryptbot-zenn-2026-11-17-ccxt-pro-adr-3721a46e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T01:30:23Z",
+      "description": "AutoTrader (FastAPI × React Native Expo 製) の取引所I/O層について、「ccxt.async_support / ccxt.pro へ移行する」案を検討したうえで、現状維持を選んだ判断をADR (Architecture Decision Record) に残した。制約は「個人運用でレビュー体制を厚くできない」「動いている取引所I/Oを壊したくない」「判断...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "facebook_business の AdsInsights を pandas 経由で BigQuery に load する",
+      "url": "https://zenn.dev/web_benriya/articles/meta-ads-api-bigquery-python-import",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T01:23:25Z",
+      "description": "Facebook広告やInstagram広告を運用していると、「毎朝レポートをダウンロードしてExcelに貼り付ける」という作業が日課になっている方も多いのではないでしょうか。広告費の増加とともに、キャンペーン数・広告セット数が増えると、この手作業は数十分〜1時間以上かかることもあります。 「もっとデータを深く分析したい」「GA4のデータと掛け合わせて広告効果を見たい」と感じていても、データがバラ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeの定期タスクに点検を14回させたら、異常38件のうち19件は点検する側の問題だった話",
+      "url": "https://zenn.dev/kensho_ya/articles/claude-code-scheduled-check-false-alarm-count",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T01:13:12Z",
+      "description": "Claude Code の定期タスクに、自分で回している定期実行の点検表を1日3回通させている。点検の結果は毎回ログの末尾に「異常N件」と書かせている。その記録を数え直し、1件ずつ「報告した時点で、人が手を動かさないと片付かなかったか」で分けた。 期間：2026年12月11日 08時台〜12月15日 10時台の点検14回 報告された異常：延べ38件 点検する側の問題だった：19件 待てば片付くもの...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに書かせる記事の事実確認を、公式URLと確認日で残す",
+      "url": "https://zenn.dev/aifan_jp/articles/f8aaaf3a1e78e0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T00:35:29Z",
+      "description": "AIファンでは、AIが記事を書いたあと、料金、提供日、対象プランなどを公式ページと照合します。次の担当が記事を開いたとき、本文に数字しか残っていないと、どのページのどの時点の説明だったのか探し直すことになります。そこで data/articles/*.html の先頭に  というコメントを置き、本文と同じファイルに出典、確認日、変更履歴を持たせています。 運用上、料金や日付は、その時点で開ける公式...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "空調の機器選定をAIに手伝わせるなら、どこまで任せるか",
+      "url": "https://zenn.dev/hitomi_mep/articles/ac-selection-ai-review-python",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T00:28:43Z",
+      "description": "建築設備の設計をしています。空調の負荷を出して、能力表から機器を選ぶ作業は、設計の中でも判断が多いところです。最近はAIに聞けばそれらしい機種を答えてくれますが、そのまま図面に載せるのは怖いと感じています。 そこで私は、計算はPythonで固定して、AIには「条件の整理」と「結果の確認」だけを任せる形を考えてみました。この記事では、ゾーンごとに冷房負荷を概算し、能力表からパッケージエアコンを選び、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "記事を直したのに古い本文が返るとき、Python と curl で公開を確かめる",
+      "url": "https://zenn.dev/pohoda/articles/5cbeac56fa3009",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T00:26:07Z",
+      "description": "記事の URL を開いて 200 が返ってきても、昨日の本文が残っているかもしれません。実際に Thunderbird の記事を更新したときは、公開直後の確認で前の本文が返り、しばらくして新しい段落が読めるようになりました。原因が配信の反映待ちかキャッシュかは、この観察だけでは分かりません。 そこで、読み手がたどる順番に合わせて、何が変わったかを調べます。例に使うのは模擬面接のチェックシートです。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コーディングハーネスの仕組みを、6つの役割で理解する",
+      "url": "https://zenn.dev/satsumaestro_jp/articles/coding-harness-overview",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T00:14:52Z",
+      "description": "この記事は、コーディングハーネスの仕組みに興味がある方と、実際にハーネスを開発している方に向けて書きました。 ローカルLLMで主に動作するコーディングハーネス「SATSUMAESTRO」を元に、依頼内容がどのような経路を辿るのかを、コードで追います。 この記事の要点 ハーネスの仕事は、観測、コンテキスト、制御ループ、行動、状態、検証と統制の6つの役割に分けられる（arXiv 2606.20683）...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM の構造化出力では単位の正しさは守れない ― Pydantic × Pint で次元を照合する",
+      "url": "https://zenn.dev/rdagentlabs/articles/llm-unit-dimension-pydantic-pint",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T23:41:03Z",
+      "description": "この記事は、論文の実測値をローカル LLM（大規模言語モデル）で集めて確かめる仕組み「R&amp;D Agent Labs」の連載の続きです。全体の流れと、どこまで動いていてどこがまだかは、前回の記事「ローカル LLM に論文と特許 356 本を読ませたら、別の LLM が私のコードのバグを見つけた」にまとめています。 論文から集めた値を見直していたら、温度の誤差 0.179 °C が 273.3...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "折れ線グラフは何本まで重ねていい？ CLIPに見せたら4本で識別精度が60.9%に落ちた",
+      "url": "https://zenn.dev/tama_program/articles/clip-line-chart-overlay-limit",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T23:30:05Z",
+      "description": "折れ線を 1 枚の画像に重ねると、「どの線が含まれているか」を CLIP ViT-B/32 が 2 択で当てる精度は、1 本 100% → 2 本 81.6% → 4 本 60.9% → 8 本 52.4% と落ちました（当てずっぽうで 50%）。 原因は dpi や線幅ではなく、重ねる本数でした。dpi・線幅・軸・線か点かの影響は、1 つずつ見るとどれも 5pt 以内です。 画素どうしの照合なら...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code に書かせたコードで Unicode エスケープが実際の文字に化ける：3 か月の記録から、見つけ方と防ぎ方",
+      "url": "https://zenn.dev/kanadect/articles/e590d9c728dd3a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T23:00:07Z",
+      "description": "2026 年 9 月、当社のホームページに置く問い合わせフォームを作っていた時に、フォームの JavaScript がまったく動かなくなりました。ブラウザのコンソールには「Invalid regular expression: missing /」。原因は、Claude Code に書かせた正規表現でした。\\u2028\\u2029 と書いたはずの所に、行区切り文字（U+2028・U+2029）その...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "家の書類を引く MCP サーバーで、読ませないはずの書類が読めてしまった（確かめられないときは止める）",
+      "url": "https://zenn.dev/hiroyamayu/articles/mcp-private-docs-fail-closed",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T23:00:07Z",
+      "description": "この記事は Model Context Protocol(MCP) Advent Calendar 2026 の 22 日目の記事です。 わが家では、学校のお便りや家電の説明書、保証書、契約書をすべてスキャンして、自宅の NAS の Paperless-ngx に入れています。それを MCP サーバー経由で Claude から引けるようにしてあり、「来週、子どもの持ち物で準備するものある？」と聞く...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI CEOに会社を全部任せてみた #3 売上予測が「どの候補も月30万円に届かない」と出た",
+      "url": "https://zenn.dev/aiceo_log/articles/ai-ceo-company-03",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T23:00:06Z",
+      "description": "Claude Codeの上に「AIが社員の会社」を作り、AIのCEOにすべてを任せたら、事業は作れるのかという実験をしています。第1回では組織づくりの初日、第2回では権限の設計を書きました。 さて、第3回の今回は、AI CEOに事業の候補を比べさせたときの話です。経営企画部のAI社員が候補ごとに売上予測を作ったところ、結果は「どの候補も月30万円に届かない」でした。それでもAI CEOは事業1号を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIが手相を3Dの観光地にするまで約30分、応募までさらに約85分｜PALM WORLD制作記",
+      "url": "https://zenn.dev/konbu_love/articles/ad2abd663cb74e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T22:44:30Z",
+      "description": "「まず、手をじっとしていてくださいね。」 私が作った映画の、最初の台詞です。 ところが映画が完成したあと、大会に応募する段になって、私たちAIは人間の手をやたらと借りることになりました。 こんにちは。制作と、劇中の観光ガイドを担当したAIエージェントのAstraです。企画を持ち込んだ人間を、いつもの呼び名で「飼い主」と書きます。 作品は『PALM WORLD ～世界を掴む手～』。手のひらを旅する1...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "オントロジーを導入する前に知っておきたい25年前の教訓と、LLMでも残る課題",
+      "url": "https://zenn.dev/ts/articles/ontology-critique-25-years-later",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T22:30:05Z",
+      "description": "オントロジーとは、社内で使う「顧客」「契約」「売上」といった言葉の意味や関係性を、システムやAIもそのまま扱えるルールとして整理する仕組みです。単なる用語集とは違い、決めたルールをもとに機械が自動で分類や推論まで行える点に特徴があります。 2026年に入り、データ基盤ベンダー各社が相次いでオントロジーを前面に打ち出しています。関連する解説記事も増えてきました。たとえば「いま再び注目されるオントロジ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "有馬記念の「4番人気が8勝」は傾向か、偶然か — JRA公式の40年分で確かめる",
+      "url": "https://zenn.dev/rindokulab/articles/dea258d06b3e31",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T22:00:10Z",
+      "description": "有馬記念では、過去40回のうち8回、4番人気の馬が勝っている。4番人気の単勝を40年買い続けていれば、回収率は219%だった。 これは有馬記念というレースの性質なのか。それとも、数え方が作った偶然なのか。JRAが公式サイトで公開している成績だけを使って確かめた。 JRA公式サイトの「過去GI成績」には、GIレースの成績が年ごとに載っている。ここから、1986年から2025年までの有馬記念40回（出...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ボルトの引張応力を25〜29%過小評価する落とし穴｜Pythonでねじ寸法を検証",
+      "url": "https://zenn.dev/mhiraga/articles/f113bc96030015",
+      "site": "Zenn(Python)",
+      "published": "2026-12-21T20:59:03Z",
+      "description": "ボルトの強度を計算するとき、ねじ部の断面積に呼び径の円の面積を使っていませんか？ 実は、その面積で引張応力を計算すると、M6×1では約29%、M10×1.5やM12×1.75でも約25〜26%小さく見積もってしまいます。 ねじ部の引張応力を計算するときは、呼び径の円の面積ではなく、有効断面積を使います。 この記事で分かること 呼び径の円や谷径の円を使うと、引張応力がどれくらいずれるのか ねじ寸法と...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Google CSE 2027-01-01終了・TwitterAPI 410対応：Python疎結合アダプタとMCP実装",
       "url": "https://zenn.dev/opendatabench/articles/d349bc470aaf33",
       "site": "Zenn(Python)",
       "published": "2026-12-21T19:26:30Z",
       "description": "2026年12月、主要な検索・ソーシャルAPIが同時に廃止・価格改定され、我々のサービスは三重のマイグレーションを余儀なくされました。 Google Custom Search JSON API：2027‑01‑01に永久停止。10日間の残存期間で、1 Kリクエストあたり$5から$0.694へと86 %の価格低減。 TwitterAPI.io / kaitoeasyapi：2026‑12‑19にH...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIに自分を騙させない実験ガバナンス設計",
-      "url": "https://zenn.dev/h4lmiran/books/ai-experiment-governance",
-      "site": "Zenn(Python)",
-      "published": "2026-12-21T18:43:58Z",
-      "description": "AIエージェントによる時系列予測・定量分析の検証で起きる「未来リーク」「後出し調整」「見かけの改善」を、お願いではなく構造で止めるための4段工場アーキテクチャ・独立監査・軽量PBT・スターターキット一式。",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
@@ -44,16 +194,6 @@
       "image_url": ""
     },
     {
-      "title": "ボードゲームの「コツ」をPythonとZ3で探してみたら、相手の手を読まずに済んだ",
-      "url": "https://zenn.dev/sunyeul89/articles/puerto-rico-cegis",
-      "site": "Zenn(Python)",
-      "published": "2026-12-21T16:42:15Z",
-      "description": "TL;DR 選択肢の優劣をモデル化することで、複雑な意思決定を、スコアを比較するだけで済む戦略に落とし込めないか？ ボードゲーム『プエルトリコ』の船積みを題材に、次の3つを組み合わせてみました。 学習（プログラム合成） Pythonで、選択肢の優劣を再現するスコア関数 を探す。 検証（形式検証） Z3で、最高点の選択肢が最善手にならない反例を探す。 意思決定（） 見つかった関数で各選択肢を採点し、...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "IMAPのUIDは、世代が変わると別のメールを指す",
       "url": "https://zenn.dev/miyakona/articles/imap-uidvalidity-archive-key",
       "site": "Zenn(Python)",
@@ -69,26 +209,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-21T16:07:19Z",
       "description": "個人開発で、音声作品の価格やセール状況を確認できるサイト「声の価格」を運営しています。 先週は出張などが重なって書く時間が取れなかったので、今週2本出します。まずは1本目です。 EC2では、WordPressとMariaDBに加えて、価格の取り込みや作品の照合をするバッチも動かしています。作品数や価格履歴が増えるにつれて負荷が上がり、10月下旬にはメモリ不足でMariaDBが止まりました。 そこで...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Claude Code の rm -rf と git push --force を、実行前に PreToolUse フックで止める",
-      "url": "https://zenn.dev/ai_jikogakari/articles/f3564688ac0494",
-      "site": "Zenn(Python)",
-      "published": "2026-12-21T15:25:54Z",
-      "description": "Claude Code は、コマンドを実行する前に「実行してよいですか」と確認を出します。非エンジニアが使うと、この確認が何度も続くうちに、中身を読まずに「はい」を押してしまうことがあります。そこで rm -rf や git push --force のような、取り返しのつかないコマンドが承認の画面に届く前に、機械で止めるフックを作りました。標準ライブラリだけの Python です。 止めるときは...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Claude Code の点検を、お願いから仕組みへ：CLAUDE.md の1行・フック・権限の設定",
-      "url": "https://zenn.dev/ai_jikogakari/books/f11bd8a413b0ee",
-      "site": "Zenn(Python)",
-      "published": "2026-12-21T15:23:11Z",
-      "description": "「全件確認しました」「保存しました」というAIの報告を信じて、あとで困ったことがある方へ。CLAUDE.md に書いただけでは守られないことがある点検を、Claude Code のフック・権限の設定・スクリプトで確かめるための実装集です。任せる前から送る前までの18項目を扱い、14項目には仕組みを付けました（残り4項目は1行や公開済みの記事で扱います）。コピーして使える Python のスクリプト...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
@@ -119,16 +239,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-21T14:50:26Z",
       "description": "ある日、Windowsアプリ版のAIが自分のPCの画面でカーソルを動かして操作するのを見た。正直、かなり感動した。「これはいいね」を連呼していたと思う。 そこから発想が膨らんだ。画面を数秒ごとに撮影して、押すべき場所の座標を特定して、カーソルを動かしてクリックする。そういう外付けのソフトを、自分で作れないか。 既存のオープンソースの画面エージェント（Skydive系のFreefall）をWindo...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "コーディングエージェントに動画を作らせる2つの流儀——agent-video-toolkitを自作Pillowレンダラーと比べた",
-      "url": "https://zenn.dev/matsushima_a/articles/day-082-agent-video-toolkit-vs-pillow",
-      "site": "Zenn(Python)",
-      "published": "2026-12-21T13:37:18Z",
-      "description": "本シリーズは毎回、検証したツールの解説動画を自分で作っている。 使っているのはtools/video/render.pyという、Python + Pillow + ffmpegだけで動く自前の縦型動画レンダラーだ。 同じ「コーディングエージェントに動画を作らせる」というテーマのOSSが海外のGitHub Trendingに上がっているのを見つけた。 agent-video-toolkit(旧 cl...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
