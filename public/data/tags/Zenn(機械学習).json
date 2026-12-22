@@ -1,8 +1,58 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2026-12-22T04:23:39.925120",
-  "total_articles": 2568,
+  "last_updated": "2026-12-22T11:59:00.424342",
+  "total_articles": 2572,
   "articles": [
+    {
+      "title": "全二重音声対話モデルに相手の記憶を渡す: 帰属誤りと対話の破綻を抑えるロジット補正",
+      "url": "https://zenn.dev/tash_base/articles/haru-partner-memory-contrast",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-22T05:37:41Z",
+      "description": "全二重の音声対話モデル（聞きながら話すモデル）に以前の対話で相手から聞いたことを記憶として渡すとモデルがそれを自分のこととして話す場合があります。たとえば「相手は本屋で働いている」という記憶を渡した時に「バイトも本屋でしっかり確保できるようになったし」と話します。この記事では記憶が誰のことかを帰属と呼び別の人のこととして話す誤りを帰属誤りと呼びます。 この記事では追加学習をせずに記憶を渡し帰属誤り...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "対話の途中で届く指令に全二重音声対話モデルを追従させる",
+      "url": "https://zenn.dev/tash_base/articles/haru-mid-dialogue-directive",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-22T05:37:05Z",
+      "description": "全二重の音声対話モデル（聞きながら話すモデル）は相手に速く自然に応答できます。しかし指示追従の学習を受けていないモデルは対話の途中で「次は週末の予定を聞いて」と指令を渡しても従うとは限りません。この記事ではそのようなモデルを追加学習せずに指令へ追従させる方法を紹介します。まずバックエンドの LLM に指令を読ませます。次に指令の有無による LLM のロジット（softmax に入れる前の値）の差を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "古いデータは残すべきか：継続学習の「復習」と「勾配射影」を同じバイト数で比べた",
+      "url": "https://zenn.dev/imateapot0x21/articles/74c25045e77057",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-22T05:20:58Z",
+      "description": "AIに新しい事を追加で学ばせると、前に学んだ事を忘れる。防ぎ方は、大きく2つある。 復習：古いデータを何枚か残しておき、新しいデータに混ぜて学ばせる。 勾配射影：古いデータは残さない。代わりに、前の課題に大事な方向を行列で覚えておき、そこを動かさずに学ぶ。 勾配射影のほうが身軽に見えるが、行列も場所を取る。記憶の量をバイトでそろえたら、どちらが勝つのか。手書き数字（MNIST）と写真（CIFAR-...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "一次法だけど二次も三次も大事！ 勾配降下法と central flow の紹介",
+      "url": "https://zenn.dev/exwzd/articles/20261222_gradient_descent_higher_order",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-22T04:36:41Z",
+      "description": "【ExaWizards Advent Calendar 2026 22日目】 この記事は エクサウィザーズ Advent Calendar 2026 の 22 日目の記事です。 こんにちは！ エンタープライズソリューション事業ユニット エネルギー・インフラ部に所属している AI エンジニアの宋です。普段は、機械学習や数理最適化を用いてお客様の課題を解決する業務に従事しています。特に私は数理最適化を...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Using vision models to detect foreign matter in spice lines",
+      "url": "https://zenn.dev/wanshanqiu/articles/848ca7acf7b0c6",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-22T02:30:45Z",
+      "description": "High-speed line-scan vision models catch low-density foreign objects, hammer-mill screen wear, and excess fines on spice conveyors before blends reach pouches or bulk totes. Optical and short-wave inf...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "高校生が3億パラメーターのLLMをゼロから作り、Qwen・GemmaのQLoRAと比較する研究計画",
       "url": "https://zenn.dev/zuho653/articles/b2bc033121d952",
@@ -149,16 +199,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-21T03:00:09Z",
       "description": "「海辺の夕日」「雪の中の犬」といった言葉で動画ライブラリを検索し、該当する場面から再生する機能を、個人で開発している Mac 向けの動画再生アプリに実装しました。Google の画像・テキストモデル SigLIP 2 を Core ML に変換し、画像エンコーダとテキストエンコーダをそれぞれアプリに組み込んでいます。映像を外部に送信することなく、検索に必要な処理は Mac 上で完結します。 本稿で...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "【深掘り解説】「LLM＝チャットAI」ではない｜AIモデルの全体像と因果言語モデル・マスク言語モデル・タスク特化型モデルの分類",
-      "url": "https://zenn.dev/shineos/articles/ai-model-architecture-classification-guide",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-21T02:08:50Z",
-      "description": "※本記事では数式や実装コードは扱わず、システム設計の視点からモデルの役割と全体像を整理することに焦点を当てています。 本記事は、社内の勉強内容も含めてナレッジを共有することを目的に書いています。「またChatGPT導入を売り込む記事では？」と思われるかもしれませんが、主題はむしろその逆で、「LLM＝チャットAI=AI」ではない、という話です。 きっかけは社内の勉強会でした。「結局、生成AIとLLM...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
