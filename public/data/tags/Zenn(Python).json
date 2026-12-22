@@ -1,8 +1,158 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-22T11:59:00.424342",
-  "total_articles": 8864,
+  "last_updated": "2026-12-22T19:08:49.473596",
+  "total_articles": 8878,
   "articles": [
+    {
+      "title": "Claude Code に Blender で 4K の短編を作らせた。屋上がスクリーンになる仕掛けと、かかった費用",
+      "url": "https://zenn.dev/renderjanction/articles/771a2a40d5e7aa",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T16:39:53Z",
+      "description": "公式: グラフィックカードのチップの上に街がある、という 30 秒の短編です。街が目を覚ますと、屋上の灯りが画素になって 1 枚の絵を描きはじめます。描き上がった絵に写っているのは、その街が入っているカードです。 3DCG は 648 コマで、すべて 3840x2160 です。形も材質も光もカメラも音も、Claude Code（Opus 5.6）が Python で書きました。約 5,900 行で...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Muse Video 2 API 設計・実装ガイド：10秒約16.2円の音声付き動画基盤を非同期・Webhookで構築",
+      "url": "https://zenn.dev/beatapi/articles/9f3b9cbb9c8632",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T16:17:38Z",
+      "description": "Meta の Muse Video 2 と Muse Image 2 を本番バックエンドへ組み込む際、BeatAPI の統合タスク API を使うと、720p・ネイティブ同期音声付き動画（4〜30秒）を 1 秒あたり約 ¥1.62（10 秒クリップで約 ¥16.2）、静止画を 1 枚あたり約 ¥1.30 で生成できます。Meta 公式の秒単価（10 秒で約 ¥129.7 相当）と比べて 87.5%...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Apple Silicon Mac で 35B ローカルLLMを定期実行するとき、メモリ占有とスリープ停止を防ぐ設定",
+      "url": "https://zenn.dev/ps012025/articles/ollama-35b-memory-keepalive-cron",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T15:29:50Z",
+      "description": "Mac Studio や MacBook Pro で qwen3.6:35b-mlx クラスのローカル LLM をバッチ処理に使うと、単発テストでは動いたのに夜間や早朝の定期実行で失敗することがあります。原因のほとんどは次の 2 つです。 画面消灯・アイドルスリープで Ollama 推論が止まり ReadTimeout になる バッチ終了後も 20GB 超のモデルがメモリに居座り、他アプリや次回実...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "量子時代を先取り！IBM認定量子資格に挑戦",
+      "url": "https://zenn.dev/nttdata_tech/articles/79cae01b2df8f5",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T15:00:06Z",
+      "description": "こんにちは。株式会社NTTデータグループ 技術革新統括本部 Innovation技術部で、量子コンピューティングの研究開発をしている磯部太吾と申します。大学4年生で研究を始めて、量子歴は今年で7年目になりました。 最近、特に「昔と違うな」と感じるのは、量子に関心を持つ人の広がりです。私が研究を始めた頃、私の周りで量子の話をしていたのは、いち早く量子の研究に取り組んでいた一部の大学や企業の研究者だけ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Databricks ConnectでローカルのVS Codeから需要予測の特徴量生成と学習を動かしてみた",
+      "url": "https://zenn.dev/fusic/articles/178ec94e958624",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T14:45:02Z",
+      "description": "Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの22日目です。 21日目はGit Foldersで、需要予測のノートブックとコードをGitHubのリポジトリと連携しました。 今回はそのリポジトリを手元のVisual Studio Code(VS Code)で開き、Databricksのサーバーレスのコンピュートにつないで動かします。 この連...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Google 広告透明性センターで競合の出稿を調べ、CSV と pandas で比較する",
+      "url": "https://zenn.dev/frankxie/articles/google-ads-transparency-python",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T13:31:57Z",
+      "description": "Google 広告にお金をかける前に、競合がすでに何を出しているかを知っておくと役に立ちます。検索広告なのか YouTube なのか、両方なのか。何か月も出し続けている広告はどれか。今月新しく始めたものは何か。Google の広告透明性センター（Ads Transparency Center）を使えば、広告アカウントがなくても誰でも無料で調べられます。 ただ、このサイトは 1 広告主ずつ見る作りで...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "検査台帳の「径」は部署が変わっても同じか：4つの照合ルールを26件で比較",
+      "url": "https://zenn.dev/yasur34/articles/aa4c4a3f190ab9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T12:42:18Z",
+      "description": "前回のRTX 2060実測では、ロットIDで原文を抜粋すると待ち時間は短くなりましたが、それだけでは旧版の採用を防げませんでした。今回はモデルを速くする話ではなく、抜粋の前後で何をコードが検査すべきかを調べます。 先に正解を固定した架空の26件で、外径を探します。内訳は確定10、該当なし3、保留13。確定の正解には測定値と証跡IDの一致が必要です。「誤確定」は各方式が確定した件数を分母とし、「余計...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Steam 833作品の言語別好評率を集計し、低評価レビュー3,528件をAIで分類した（2026年12月）",
+      "url": "https://zenn.dev/ignasvilimas/articles/0893016f8fe68e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T12:01:56Z",
+      "description": "「英語では好評なのに、日本語や中国語のレビューだけ評価が低い」。Steamでよく聞く話ですが、どのくらいの作品で起きていて、そのうちどのくらいがローカライズの話なのか、数字で見たことはあまりありません。 そこで、Steamのインディータグ検索（基本プレイ無料を除く / hidef2p=1）から抽出した833作品で言語別の好評率を集計し、差の大きい120作品から低評価レビュー3,528件を抜き出して...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「新築の家は狭くなった」をどう設計して確かめたか：平均の縮小を構成と種類の中に分け、外れた仮説を残す",
+      "url": "https://zenn.dev/takayuki0127/articles/26e537257f35fc",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T11:51:33Z",
+      "description": "「新築の家は狭くなった」とよく言われます。国土交通省「建築着工統計調査」の時系列表（利用関係別の新設住宅の戸数と床面積の合計、年計）を1956年から2025年まで並べ、これがどういう意味で本当なのかを確かめました。 この記事では、分析をどう設計し、どう確かめたかを書きます。実装（Excel の読み方やコード）は Qiita に、結果の読み方は note に書いています。 結論を先に書くと、新設住宅...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "特徴量の効きを測る前に、値の散らばりを見る ── 競輪のギヤ比は 7 割超が同じ値だった",
+      "url": "https://zenn.dev/yutakacraft/articles/d1b6ec0e0ebf00",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T11:33:35Z",
+      "description": "個人で競輪の予想アプリとデータのサイトを作っています。競輪の出走表には、選手ごとの「ギヤ比」(ペダル側と後輪側の歯数の比)が載っています。「軽いギヤは先行向き、重いギヤは差し向き」と語られる事があるので、サイトで脚質ごとに数えてみました。最初に分かったのは、効き方より前に、値そのものがほとんど散らばっていない事でした。 頁の集計は、2021-06-22〜2026-08-17 の男子・7 車立て・確...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "手元では動くのに配った版だけ落ちる — PyInstaller が新しいフォルダを知らなかった",
+      "url": "https://zenn.dev/shinsei99/articles/new-folder-not-in-the-bundle",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T11:07:18Z",
+      "description": "不動産管理会社向けに売っているデスクアプリ（不動産AIデスク）の、重説を作る画面に機能を1つ足しました。試験は全部通り、手元の画面でも動きました。それでも、そのまま配っていれば書類アシスタントは起動の時点で落ちていました。 配る前に気づいたので実害は出ていませんが、気づけなさの形が分かりやすいので残します。 足したのは「お客さんの手持ちの Excel の書式で重説を出す」機能 画面の JS は、既...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonで生成AI APIを自動実行すると止まる5大罠と安全ラッパー【ローカル実測】",
+      "url": "https://zenn.dev/ochioyoutube/articles/a6c70248e94ae6",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T10:44:15Z",
+      "description": "ChatGPT・Gemini・Claude などの生成AI APIを Python の定期バッチや自動化スクリプトに組み込むと、手元で1回テストしたときは動いたのに、夜間や年末年始の自動運用に入れた途端に次のような事故で止まりがちです。 混雑時間帯の 429（Rate Limit） に対して time.sleep(1) で連打し、さらに連続エラーで止まる 401（APIキー切れ）や 400/404...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Kling 4.5に「6秒で板を離して」と頼んだ。球と板の隙間を241コマから探す",
+      "url": "https://zenn.dev/omnikros/articles/ai-video-kling45-squishy",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T10:26:49Z",
+      "description": "PR Nereoから提供されたクレジットで動画を生成しました。この記事を公開すると、Nereoから追加のクレジット(生成に使うポイント)を受け取ります。記事内の紹介リンクから登録して有料プランを契約すると、初回の支払いから12か月間、支払額の25%が筆者に入ります。 6秒ちょうどで動画を止めると、オレンジ色の球はまだ高さ86pxでした。最初は214px。透明な板は、もう球から離れているはずの時間で...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "gemini-relay実践編：スキル目録でAI同士の前提共有を仕組み化した話",
+      "url": "https://zenn.dev/equalmuse/articles/gemini-relay-skills-catalog",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T09:28:28Z",
+      "description": "Muse と Gemini が API なしで指示を受け渡す仕組み gemini-relay については、構築記を先に公開しました。 AI同士の指示受け渡しシステム「gemini-relay」構築記 続編では、Gemini 側のスキル（カスタム指示的な設定）はリレー経由では自動では効かず、効かせたければ スキル定義をファイルとして依頼文に同梱する のが対処法だ、というところまで整理しました。 とこ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GitHubのプロフィールを季節ごとに自動で着せ替える",
+      "url": "https://zenn.dev/nislab/articles/1795ebc75b52b8",
+      "site": "Zenn(Python)",
+      "published": "2026-12-22T09:02:01Z",
+      "description": "GitHubのプロフィールが、季節によって変化するようにしました。 12月1日から25日までは雪が降り、電飾が点滅し、クリスマスまでの日数が毎日減っていきます。 実物は github.com/fkoki0309、コードは fkoki0309/fkoki0309 にあります。 この記事では、READMEを季節ごとに作り直す仕組みについて解説します。 次の流れで着せ替えを実行しています。 GitHub...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Jevでモデルを振り分けたら？12課題で費用とJSON形式を実測",
       "url": "https://zenn.dev/kanta13jp1/articles/jev-routing-json-contract-12-tasks",
@@ -29,16 +179,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-22T01:30:23Z",
       "description": "AutoTrader (FastAPI × React Native Expo 製) の取引所I/O層について、「ccxt.async_support / ccxt.pro へ移行する」案を検討したうえで、現状維持を選んだ判断をADR (Architecture Decision Record) に残した。制約は「個人運用でレビュー体制を厚くできない」「動いている取引所I/Oを壊したくない」「判断...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "facebook_business の AdsInsights を pandas 経由で BigQuery に load する",
-      "url": "https://zenn.dev/web_benriya/articles/meta-ads-api-bigquery-python-import",
-      "site": "Zenn(Python)",
-      "published": "2026-12-22T01:23:25Z",
-      "description": "Facebook広告やInstagram広告を運用していると、「毎朝レポートをダウンロードしてExcelに貼り付ける」という作業が日課になっている方も多いのではないでしょうか。広告費の増加とともに、キャンペーン数・広告セット数が増えると、この手作業は数十分〜1時間以上かかることもあります。 「もっとデータを深く分析したい」「GA4のデータと掛け合わせて広告効果を見たい」と感じていても、データがバラ...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
