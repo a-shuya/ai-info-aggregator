@@ -1,8 +1,148 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-22T23:49:52.888764",
-  "total_articles": 8375,
+  "last_updated": "2026-12-23T03:42:40.174496",
+  "total_articles": 8388,
   "articles": [
+    {
+      "title": "NVIDIA ModelExpress で推論エンジン起動を速くする仕組み",
+      "url": "https://zenn.dev/tosshi/articles/eed443dd94fd8c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T00:52:21Z",
+      "description": "LLM の推論を Amazon EKS のようなクラスタでスケールさせると、新しいレプリカを起動するたびに同じ下準備を最初からやり直すことになります。モデルの重みをストレージから読み込み、推論エンジンが使える形に並べ直し、GPU 上で実際に計算するプログラムであるカーネルをコンパイルしてから、ようやくリクエストに答え始めます。この下準備には数分かかることが珍しくなく、その間は複数枚の GPU をも...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【MiniMax M3.1 Flash】高速推論のエージェント向けモデルをSQL100問で評価",
+      "url": "https://zenn.dev/jaic_pub/articles/98aacc4811816a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T00:12:48Z",
+      "description": "MiniMax M3.1 Flashは、2026年10月19日にMiniMaxが公開したモデルです。 高速な推論を実現し、コーディングや業務自動化など、複数の工程を伴うエージェントタスクにも対応しています。画像や動画などの視覚情報も扱えるほか、推論の深さを柔軟に調整でき、用途に応じて処理コストをコントロールできます。 本記事では、MiniMax M3.1 Flashの技術面やベンチマーク評価などを...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMアプリを壊れにくくする技術書4選",
+      "url": "https://zenn.dev/makitech/articles/20261223_book_ref",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T00:03:21Z",
+      "description": "去年、社内向けに問い合わせ対応のチャットボットを作った。最初の数週間は順調だった。社内ドキュメントを検索して、それっぽい回答を返す。デモの評判も悪くなかった。 困り始めたのは運用に入ってからだ。SDKのメジャーアップデートで呼び出し部分が動かなくなった。モデルを新しいものに切り替えたら、回答の口調も精度も微妙に変わった。ある週は正確なのに、次の週は同じ質問で的外れな答えが返ってくる。ログを眺めても...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントを本番で動かす——評価・安全・MCPの実測ノート",
+      "url": "https://zenn.dev/jackey_watawata/books/1e6be23eeeb40e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T23:11:37Z",
+      "description": "プロンプトを直す前にテストケースを作る。AIエージェントの評価、コンテキスト圧縮、ガードレール、承認ゲート、間接プロンプトインジェクション対策、並行実行と非同期タスク、AGENTS.mdとリモートMCPまでを、依存なしの小さなプログラムを実際に動かして測った記録です。個人開発でエージェントに仕事を任せたい人のための、失敗と実測からできた実践ノート。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Gemini Helium に乗り換えるべき？ Flash・Hydrogen と料金・精度・注意点を比べた",
+      "url": "https://zenn.dev/hiroyamayu/articles/gemini-helium-switch",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T23:01:44Z",
+      "description": "2026 年 12 月 18 日に、Google から Gemini Helium が出ました。11 月に出た Gemini 4 Hydrogen の後継で、単価は同じです。 モデル名を替えてよいのか、Flash・Hydrogen と同じ書類を読ませて比べました。作り物の書類で 1,065 回、家に届いた本物のお便り 20 枚で 60 回です。書類から情報を取り出す使い方での結果で、コーディングや...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "方眼紙ExcelをLLMなしで読んでみたら、最後に残ったのは「色」だった",
+      "url": "https://zenn.dev/hyeonsang/articles/b8a3a027309930",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T23:00:07Z",
+      "description": "この工程表を、Markdown に変換します。 結果はこうなりました。 きれいな表です。でも、いつ何をするのかが、ひとつも残っていません。エラーも警告も出ません。 白状すると、これは私が作っているライブラリの出力です。MarkItDown でも Docling でも、期間は同じように消えました。 この記事では、LLM を使わずに方眼紙 Excel をどこまで読めるかを試し、最後にこの工程表から次の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【アドベントカレンダー21日目】Ternary Bonsai 27Bとgemma-4-12bの速さと日本語能力を、手元のMacで比較してみた",
+      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-ternary-bonsai",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T21:36:40Z",
+      "description": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ21日目で、合計63本になる予定です。 ここ2日くらい、無理が祟って体調を崩していたので、ブログそのものは23日目の朝に出しています。結果だけ揃えた状態で体調崩したので、なんとか23日目まで今日中に書き切れそうです。ここまできてやめるのは勿体ないので、気合いで25日まで走り続けます！ ローカルLLMを試してみたい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "FP32マスター重みを消す4-bit AdamW「ZipSR-AdamW v0.2.7」(3.06 B/p・純Triton)",
+      "url": "https://zenn.dev/kitkyo/articles/99cb5a51bd47b7",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T20:33:02Z",
+      "description": "既存の 4-bit AdamW 実装の多くは、オプティマイザ状態（1 次・2 次モーメント）を 8.0 B/p から 1.00 B/p や 0.51 B/p へ圧縮する一方、4.0 B/p の FP32 マスター重みを別途保持したままです。そのため永続メモリは 4.51〜5.52 B/p 付近で頭打ちになり、24 GB クラスのコンシューマ GPU では数 B 規模のフルパラメータ学習が依然として...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Kura開発記(1) LiteLLMは重いしライセンスも気になるのでGoでLLMゲートウェイを作ってみた",
+      "url": "https://zenn.dev/northfield/articles/kura-dev-01-why-i-built-it",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T20:15:39Z",
+      "description": "Tollgate に続いて2つ目のプロダクト、 Kura の開発メモを書いていく。 Kura はマルチテナント向けの軽量 LLM ゲートウェイ。 名前は「蔵」から取った。 複数のプロダクトやテナントから Azure OpenAI（Microsoft Foundry）とか Gemini、 Amazon Bedrock を叩く構成にしようとすると、 手前に LLM ゲートウェイを1枚置きたくなる。 調...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MCPサーバーのtools/listが463KBあった — 道具を増やすほど損をする設計と、3ツールに集約するCode-Mode",
+      "url": "https://zenn.dev/gogashare/articles/e7731a8d3c1081",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T20:10:20Z",
+      "description": "AIエージェントに道具を渡すとき、道具の説明そのものがコストになります。MCPサーバーは接続時に tools/list で全ツールの説明を返すため、道具を増やすほど、仕事を始める前にコンテキストが埋まっていきます。 先に開示しておくと、筆者はGogashareの運営会社ユーズ株式会社の関係者で、AIエージェントにゲーム制作の道具を渡す側の設計をしています。その実測で見えた数字が、かなり分かりやすい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェント設計パターン8選:違いは「手順を誰が決めるか」",
+      "url": "https://zenn.dev/yaahmi/articles/ai-agent-8-patterns-who-decides",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T15:56:50Z",
+      "description": "AIエージェントの設計パターンは、名前が多くて整理しづらいものです。Prompt Chaining、ReAct、Orchestrator-Workers など、並べて眺めても「結局どれを選べばいいのか」が見えてきません。 本記事では、8つのパターンを「手順を誰が決めるか」という1つの軸で整理します。決めるのは次のどれかです。 コード:開発者があらかじめ手順を書いておく LLM:LLM自身が実行中に...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "オントロジーを4回勘違いして、地図の凡例にたどり着いた",
+      "url": "https://zenn.dev/acrosstudioblog/articles/d133eb37a057a6",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T15:18:18Z",
+      "description": "オントロジー。 声に出すと、ちょっと必殺技っぽいです。 日本語では「存在論」と訳すらしく、調べたら余計に遠くなりました。 AIに組織のことを理解させる、という話を追いかけていると、この単語が何度も出てきます。私は分かったつもりになっては「あれ、違うな」と引き返し、それを4回やりました。 正解だけ書くと3行で終わってしまうので、間違えた順に書きます。 お題は、忘年会の幹事です。12月なので。 「今年...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM の推論レベルを low から始める設計の損益計算",
+      "url": "https://zenn.dev/id774/articles/cd04efc90cea3a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T15:03:05Z",
+      "description": "推論レベルは、モデルが回答を確定する前に使う推論計算の量を調整する設定である。推論レベルを指定できるモデルをシステムに組み込むとき、すべての要求を high で処理する構成と、まず low で回答を生成し、検証で不合格になった回答だけを high で再実行する構成を選べる。後者は low で済んだ要求の分だけ計算費用が下がる。一方、検証が誤答を合格にすると、high なら正答できた問題の誤答をその...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ARC-AGI-3の上位解法に学ぶLLMの推論高速化",
+      "url": "https://zenn.dev/mkj/articles/arc-agi-3-inference",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-22T15:00:09Z",
+      "description": "こんにちは、株式会社松尾研究所の奥村です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 KaggleでARC-AGI-3というコンペティションが最近開催されていました。 ARC-AGI-3[1]ではゲームを操作しながらルールとクリア条件を推測します。スコアはクリアしたレベルと人間の基準手数に対する操作回数で決まります。実行環境はRTX PRO 6000が1枚、制限時...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "「猫の話しかしないLLM」を作りたい。Codexとの会話でファインチューニングから公開までできた",
       "url": "https://zenn.dev/uniale/articles/e3da3da59470f4",
@@ -49,16 +189,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-22T10:57:32Z",
       "description": "銀行口座の連携やクラウドへのレシート送信なしに、iPhoneの中だけで完結する家計簿アプリ「ちょうぼまる家計簿」を個人開発し、日本のApp StoreとGitHub（Apache-2.0）で公開しました🦝 この記事では、なぜ完全オフラインにしたのかと、iPhone上で日本語レシートを安定して構造化するためのローカルOCR＋小規模LLMパイプラインの構成を紹介します。 既存の家計簿アプリでは、口座連...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "「エラーは出ないがズレる」と「止めすぎ」のあいだ。インフラ屋がAIエージェントに入れた最小権限と生ログのMVP",
-      "url": "https://zenn.dev/snowlan/articles/db01bbdb117af5",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-22T10:28:38Z",
-      "description": "ここ最近のZennを眺めていると、AIエージェントの実戦投入に伴う地味でリアルなつまずきがいくつも並んでいた。 BigQueryのエージェント検証でエラーは一切出ないまま売上が11.5%多く計算されていた話、Claude Codeの /compact で未決の事項がいつの間にか「決定」として要約されていた話、そしてサブエージェントの失敗を30日分数えたら72回のうち20回は自分で入れたゲートの止め...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
