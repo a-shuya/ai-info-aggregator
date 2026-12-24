@@ -1,7 +1,7 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-24T17:14:46.534960",
-  "total_articles": 8939,
+  "last_updated": "2026-12-24T22:03:10.500326",
+  "total_articles": 8941,
   "articles": [
     {
       "title": "スクリプトから claude -p を呼んだら、次の行のコマンドを「依頼文の続き」として読まれた：stdin を3通り試した",
@@ -54,16 +54,6 @@
       "image_url": ""
     },
     {
-      "title": "大規模言語モデルのアーキテクチャと推論：小さなDecoderを実装する",
-      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-09",
-      "site": "Zenn(Python)",
-      "published": "2026-12-24T14:38:34Z",
-      "description": "LogicKitの第9回です。前回は因果マスク付きScaled Dot-Product Attentionを実装しました。今回はその関数を再利用し、トークン化、位置埋め込み、次トークン予測、自己回帰的生成までを小規模なDecoderモデルで確認します。 実装：learning/tiny_lm.py 今回のモデルは大規模言語モデルではありません。大規模言語モデルの基本的な計算構造を、CPUで実行でき...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "IT開発学習ログ#10 | Pythonの関数定義3：dictionaryとパラメータまとめ",
       "url": "https://zenn.dev/nagi_441/articles/9ce5e981edbb1c",
       "site": "Zenn(Python)",
@@ -74,41 +64,11 @@
       "image_url": ""
     },
     {
-      "title": "コーディングエージェントに映像演出をさせる「Cinetic Studio」を実際に動かしてみた",
-      "url": "https://zenn.dev/matsushima_a/articles/day-085-cinetic-studio-agent-video",
-      "site": "Zenn(Python)",
-      "published": "2026-12-24T14:10:11Z",
-      "description": "GitHub Trendingで急伸していたLeonxlnx/cinetic(MITライセンス)を検証した。 これはClaude CodeやCodexのようなコーディングエージェントに組み込んで使う「Cinetic Studio」というスキルで、短いブリーフ(指示文)を渡すとエージェントが台本作成・モーショングラフィックスの作画・音楽への尺合わせ・書き出し確認までを行い、レンダリング済みの動画と編...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIに「JSONで答えて」と頼んだのに壊れている問題を、Python標準ライブラリだけで直す",
-      "url": "https://zenn.dev/tatsuhishop/articles/c49e9bc1569a2e",
-      "site": "Zenn(Python)",
-      "published": "2026-12-24T14:09:55Z",
-      "description": "LLM（ChatGPT や Claude など）に「JSONで答えてください」と頼んで、そのまま json.loads() に渡すと、ときどきエラーで止まります。 この記事では、AIの出力でよく起きる「JSONの壊れ方」と、Python の標準ライブラリだけでできる直し方をまとめます。 実際によく見るのは、次のようなものです。 たとえば、こんな出力です。 人間が見れば言いたいことはわかりますが、j...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "Google ニュースの記事を毎日 CSV に追記して、自社・競合の報道を記録する",
       "url": "https://zenn.dev/frankxie/articles/google-news-monitoring-python",
       "site": "Zenn(Python)",
       "published": "2026-12-24T13:33:29Z",
       "description": "広報やマーケティング、IR の仕事をしていると、「今週うちについて書かれた記事を一覧にして」と頼まれることがあります。数千の媒体を集約している Google ニュースを見るのが手っ取り早いのですが、Google ニュースが返してくれるのは読むためのページで、表ではありません。見出し、媒体名、日付、リンクを手でコピーするのは 1 週間なら何とかなっても、毎日、しかも競合 5 社分となると続きません。...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "土台変更を固定リストの外に分離する：OpsFoundationとPython 3.14切替の記録",
-      "url": "https://zenn.dev/ya7yuki9612/articles/8920e4ab01dc9c",
-      "site": "Zenn(Python)",
-      "published": "2026-12-24T13:27:20Z",
-      "description": "2026年12月23日、相棒 AI「Dot」との画面操作型の受け渡しをやめ、日常作業は固定リストだけを実行する常駐係「OpsAgent」と、承認付きで更新を行う「OpsUpdater」で回す形に移行しました。その経緯は先行記事にまとめています。 ただ、移行が終わった直後に問題が残りました。OpsAgent と OpsUpdater に「何ができるか」は固定リストで縛ってありますが、エージェント自身...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
@@ -169,6 +129,66 @@
       "site": "Zenn(Python)",
       "published": "2026-12-24T11:12:09Z",
       "description": "不動産の売買で使う重要事項説明書を、AI に下書きさせています。 出来上がるのは Excel なので、そのままでは画面で中身が見えません。 そこで、Excel を HTML の表に写して、画面の右に「下見」として出すことにしました。 方眼紙のように細い列を何十本も並べ、セルを結合して欄を作る、よくある書式です。 列幅を読んで  に置き換えれば済む、と思っていました。 宅建協会が配っている重要事項説...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIの無人運転を独立審査に4回出して見つかった穴：手動フラグ・孤児プロセス・日本語のps",
+      "url": "https://zenn.dev/craftia/articles/3939f3a12fa500",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T10:59:45Z",
+      "description": "Claude Code を claude -p で毎日1回動かす「無人運転」の制御プログラムを Python で書き、別の AI に独立審査を4回してもらいました。判定は「修正後に再審査」が2回、「限定試験へ移行可・本番は保留」が1回、4回目で「条件付き合格」です。 審査は、提出したコード・試験の記録・設計の文書を読んで行われたものです。審査する側が試験を再実行したり、Mac で動かしたりはしてい...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "送れたか分からないとき、もう一度送る？ Pythonで試すチャット中継の再送判断",
+      "url": "https://zenn.dev/blauhimmel525/articles/4bd6c8a4e81278",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T10:48:26Z",
+      "description": "検証範囲の明記: 本記事で扱うサンプルコードおよび検証結果は、外部アプリへ実送信を行わないオフライン模擬試験によるものです。実アプリのUI操作・IME入力・実ネットワーク通信の挙動は別途実機検証が必要です。 タイムアウトしたら、まず自動再送を止めます。送信前に止まった場合も、相手側のサービスが受け付けた直後に確認応答（ACK）だけが失われた場合も、送信元からは同じエラーに見えるからです。 この例で...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ffmpegのmp3をpipe:1で受け取ると、ループの継ぎ目に無音の隙間ができる",
+      "url": "https://zenn.dev/ninomaedev/articles/ffmpeg-mp3-pipe-loop-gap",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T10:10:22Z",
+      "description": "ffmpegが標準出力(pipe:1)に書いたmp3をPythonで受け取ると、2秒のループ音源に約38ミリ秒の無音が付きました。ループさせると1周ごとにこの隙間が入ります。同じ設定でファイルに直接書かせたmp3には付きません。 標準出力に書いたmp3には、余分なサンプルの数を伝える先頭の「Infoフレーム」が入りません。これから作るならファイルに直接書かせます。手元にあるmp3は、Web Aud...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【デタマチ開発記 #1】公的データの「泥」を取っても誰にも届かなかったので、入口を12問の診断にした",
+      "url": "https://zenn.dev/jpopendata/articles/cee2b642698da4",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T09:37:50Z",
+      "description": "Japan Open Data Lab（サイト名「デタマチ」 ）の開発記録です。日本の公的統計・オープンデータを、検証して、すぐ使える形にして公開する個人運営のラボで、2026年9月に兵庫県神戸市で活動を始めました。 第1回は立ち上げの話です。きれいなデータを用意しても誰にも届かなかった最初の1週間と、入口を変えた統計診断「何県人？」の誕生までを書きます。 日本の官公庁データは、精度と網羅性では世...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Kling 4.5とWan 3.0の料金を日本円に直す。10秒473円が、月5本だと1本1,261円",
+      "url": "https://zenn.dev/omnikros/articles/ai-video-cost-jpy",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T08:26:12Z",
+      "description": "PR この記事の末尾にNereoの紹介リンクとクーポンがあります。リンクから登録するか、クーポンを使って有料プランを契約すると、初回の支払いから12か月間、支払額の25%が筆者に入ります。この記事を公開すると、Nereoから追加のクレジット(生成に使うポイント)も受け取ります。動画は、登録時の無料クレジットとNereoから提供されたクレジットで作りました。 AI動画の料金は「1秒3クレジット」のよ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "クリスマスなのでClaude Codeで『AIの彼女』を自作してみた（Live2D風＋ローカルTTS）",
+      "url": "https://zenn.dev/wwwave/articles/074e8636050e9b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T07:03:18Z",
+      "description": "こんばんは。久しぶりに書きます。 最近、プライベート用の Claude Code を MAX プランにしました！ もうこれがないと生きていけません。 そこでクリスマスも近いので「彼女ほしいな」って感じで、Claude Code で作ることにしました。 昔 AIで Live2D みたいに作ってみたいなと思って挑戦したことがあるんですが、 その時はパーツ分けが AI ではかなり厳しくて断念しました。 ...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
