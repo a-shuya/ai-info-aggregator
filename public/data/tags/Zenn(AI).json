@@ -1,34 +1,204 @@
 {
   "site": "Zenn(AI)",
-  "last_updated": "2026-12-23T22:42:26.324993",
-  "total_articles": 17474,
+  "last_updated": "2026-12-24T02:57:38.295129",
+  "total_articles": 17488,
   "articles": [
     {
-      "title": "2026年12月、AI動画モデル乱立期に予算を溶かさず30分でブラインド検証する実装ガイド",
-      "url": "https://zenn.dev/jinhan/articles/38f4dad208502c",
+      "title": "【2026/12/21】Claude Opus 5.6・Sonnet 5.6リリース——価格据え置き、危険な依頼は旧モデルに回す新方式",
+      "url": "https://zenn.dev/sktt_panda/articles/claude-opus-5-6-sonnet-5-6-release-2026-12",
       "site": "Zenn(AI)",
-      "published": "2026-12-23T13:45:24Z",
-      "description": "5秒の動画が6本、請求明細には4件。残りの2件はどこへ行ったのか。 動画生成の比較テストで、前回の出力を基準に使い回したとします。今夜の予算を決めるとき、その2本の追加費用はゼロです。ところが、来週からどのモデルで量産するかを決めるときにもゼロで計算すると、毎回、現行モデルがやけに安く見えます。 この記事では、今回支払う金額と、同じカットを次回つくる費用を分けて計算します。Pythonの標準ライブ...",
+      "published": "2026-12-24T02:00:10Z",
+      "description": "2026年12月21日、Anthropic が Claude Opus 5.6（claude-opus-5-6）と Claude Sonnet 5.6（claude-sonnet-5-6）を同時に公開した。価格は 5.5 と同じで、Opus が入力 $4 / 出力 $20、Sonnet が $2 / $10（per MTok） 性能は大きく伸びた。FrontierCode 2.0 は Opus 5...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
     },
     {
-      "title": "AIを使うなら、Claude Academyの「最初のほう」だけは受けといたほうがよくない？というお話。",
-      "url": "https://zenn.dev/atrae/articles/ef1a196fc8ee7a",
+      "title": "エージェントにツールを増やす権限は誰が持つべきか：MCP・コネクタ・チーム共有から考える間接プロンプトインジェクションの影響範囲",
+      "url": "https://zenn.dev/hxbot_mercywang/articles/0a734ee35452bd",
       "site": "Zenn(AI)",
-      "published": "2026-12-23T13:40:42Z",
-      "description": "ずーっとClaudeを使ってます。 使ってるうちに、「なんとなく、こう使ったほうがいいな」というのは、わかってきたんです。 でも、あくまで「なんとなく」。 で、その「なんとなく」。 Claude Academyの最初のほうに、ちゃんと名前つきで載ってました。。。 この記事は「Atrae Security × CorporateIT Advent Calendar 2026」の23日目の記事です。 ...",
+      "published": "2026-12-24T01:47:25Z",
+      "description": "間接プロンプトインジェクションの議論は、しばしば「モデルがだまされるかどうか」に集中します。ただ、被害の大きさは、だまされたエージェントが何をできるかで決まります。 本記事では、観測内容のフィルタリングではなく、ツールの追加、コネクタの失効、チーム内での共有範囲という「能力の入口」に注目します。自分の PC 上で複数の AI エージェントを動かす HXBot（研究版）の公開ドキュメントを手がかりに...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
     },
     {
-      "title": "画面操作の受け渡しをやめて、実行・判断・承認の3層に分けた話",
-      "url": "https://zenn.dev/ya7yuki9612/articles/1d0ebdc1f8d78c",
+      "title": "AIとの開発ルールを CLAUDE.md に育てた1年。",
+      "url": "https://zenn.dev/hiiragi/articles/claude-md-development-rules",
       "site": "Zenn(AI)",
-      "published": "2026-12-23T13:36:21Z",
-      "description": "これまで連携の窓口を担ってきた相棒 AI「Dot」とは、長いあいだ画面操作型の受け渡しでつないでいました。画面を読み、画面を操作して伝言を運ぶ形です。動いてはいたのですが、この形には2つの弱さがありました。ひとつは、利用しているサービスの規約に触れそうな形であること。もうひとつは、画面の見た目に依存する以上、相手側の表示が少し変わるだけで壊れる不安定さです。 2026年12月23日は、この受け渡し...",
+      "published": "2026-12-24T01:47:25Z",
+      "description": "この記事は『柊のSoro Advent Calendar 2026』、24日目の記事です。 クリスマスイブです。そして残り1日です。 なんとか毎日投稿できればと思いますので、明日も興味があればお付き合いください。 今年は、個人開発のほとんどをAI(Claude Code)と一緒に進めました。 そのとき、リポジトリごとに CLAUDE.md というファイルを置いていました。 AIが作業を始める前に読...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "エージェントに実行を任せる前に決めたいこと──ツール・状態・権限・フィードバック",
+      "url": "https://zenn.dev/thumbsai/articles/f5ffcb324ab01b",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:45:54Z",
+      "description": "「エージェント」という言葉は、説明を返すチャットの延長として語られることが多い。ただ、実行を伴うシステムとして見ると、設計上の論点はチャットとはかなり違う。ツールを呼ぶ、途中の状態を覚える、複数の作業をつなぐ。このあたりから、人間が確認する場所をどこに置くかが問題になる。 このメモは、特定のエージェント実装を解析したものではない。公開されている解説ページの説明を手がかりに、実行を任せる前に決めてお...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コーディングエージェントとライブラリの進化",
+      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:21:11Z",
+      "description": "コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時間と労力が必要だったからだ。 しかし、コーディングエージェントによってコード生成...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "TiDB のリポジトリは AI エージェントに何を教えているか（AGENTS.md と skills を読む）",
+      "url": "https://zenn.dev/takaidohigasi/articles/97a8813f7ebe8e",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:19:50Z",
+      "description": "pingcap/tidb のリポジトリには AI コーディングエージェント向けの文書として、ルートの AGENTS.md と .agents/skills があります。TiDB 本体を開発するときに、エージェントに守らせたい決まりと作業の手順を書いたものです。 TiDB に PR を出すときに Claude Code や Codex を使っていると、この文書の決まりがそのまま作業の進め方になります...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「見出しと本文だけのお知らせ」を作れるように、Plovantのページ生成をどう直したか",
+      "url": "https://zenn.dev/chooser/articles/web-010-ai-dev-process",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:16:12Z",
+      "description": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 「見出しと本文だけでよい」と指定したお知らせに、ページ生成 API が 7〜12 個の部品を要求するとしたら、どこを直しますか。 前回紹介した自社の ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "重大度分類と「直す／直さない」の線引き ― バグ候補9件を仕分けた基準",
+      "url": "https://zenn.dev/kantenworks/articles/66acf19a84b509",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:12:10Z",
+      "description": "結論から書くと、重大度は「バグの深刻さ」だけで決めると揉めます。発生条件・影響範囲・回避策の有無の3つを並べて初めて、「直す／直さない」が判断できる形になります。 前回の記事で、AIにコードも読ませてバグ候補を9件出させました。今回はその9件に重大度ラベルを付け直して、どこで判断が割れるかを見ていきます。 前回：AIに「バグ候補」を出させたら、本当にバグが出た話 題材は架空の施設予約アプリです。一...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Sonnet 5.6無料プラン標準モデル化：対象・API価格・注意点を公式仕様で整理",
+      "url": "https://zenn.dev/potechio/articles/18fdcf07941738",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:09:54Z",
+      "description": "Anthropicは2026年12月21日、Claude Opus 5.6とClaude Sonnet 5.6を発表しました。Sonnet 5.6はclaude.ai無料プランの新しい標準モデルになっています。本記事では公式発表の範囲で対象・価格・注意点を整理します。未使用のため使用感は書きません。 Sonnet 5.6：Sonnet 5.5より知能が大きく向上、大量作業でも頼りやすいと公式案内。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI のコードはほぼ毎回直す所がある、でもエージェントは数十動かす。Mitchell Hashimoto（#51 要点解説）",
+      "url": "https://zenn.dev/talks_tldr_jp/articles/tldr51-hashimoto-summary",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:05:37Z",
+      "description": "この記事は、The Peterman Pod「How To Be A Great Engineer In The AI Era」（2026-12-14 公開）で Mitchell Hashimoto が語った内容を、紹介と論評を目的に要点抽出したものです。翻訳の全文ではなく、筆者の見解を含みます。網羅的な要約ではなく、元動画の代わりにはなりません。元動画: Mitchell Hashimoto は...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RAGに高度なチャンキングは本当に必要か？最新手法を比較検証",
+      "url": "https://zenn.dev/softbank/articles/14b7e4987f15ee",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:00:06Z",
+      "description": "ソフトバンク株式会社でAIエンジニアをしている庄司です。 普段は、企業が保有するデータを生成AIで安全かつ効果的に活用できるよう、情報秘匿化技術の検証・開発に取り組んでいます。 また、次の2つのプロダクトの技術検証・開発にも携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIが作って、AIがレビューして、人間は承認するだけでいいの？",
+      "url": "https://zenn.dev/motogram/articles/4cba4a21d2c763",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:00:06Z",
+      "description": "これはGoodpatch Anywhere Advent Calendar 2026 24日目の記事です。 It doesn't get easier, you just get faster. — Greg LeMond 「楽になることはない。速くなるだけだ。」 これは、Datasetteの作者Simon Willison氏の講演で引用されていた、ツール・ド・フランスの優勝者であるグレッグ・レモ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "それでもZennで書く理由",
+      "url": "https://zenn.dev/hironobuarakawa/articles/why-i-still-write-on-zenn",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T01:00:05Z",
+      "description": "インターネット、OSS、技術ブログ。エンジニアは、ネットワーク効果の恩恵を特に受けてきた職種ではないだろうか。 自分が遭遇したエラーを検索すると、世界のどこかで同じ問題に遭遇した人が、その解決方法を書いてくれている。 自分も何かを残すことで、そのネットワークに貢献できる。 かつては、人が増え、情報が増えることを素直に歓迎できた。 ネットワーク効果を説明するものとして、メトカーフの法則がある。ネット...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "知識ゼロの状態から競馬予想AIをMuseと一緒に作ってみた 後編",
+      "url": "https://zenn.dev/y24be/articles/horse-racing-ai-with-muse-part2",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T00:46:57Z",
+      "description": "この記事は、前編「知識ゼロの状態から競馬予想AIをMuseと一緒に作ってみた 前編」の後編です。前編では、目指す姿、必要なもの、システム構成までの設計を書きました。 後編では、実際に環境を構築してデータを取り込み、特徴量とモデルを何度も分析・改善していった過程と、実地テストで分かった運用上の問題、その対策までを書きます。 先に書いておくと、過去データでの検証では期待値の条件で回収率が100%を超え...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-World)",
+      "url": "https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T00:39:49Z",
+      "description": "Base学習のLoRAをZ-Image Turboに載せたのに、思ったように画風が変わらなくて戸惑ったことはありませんか。私たちも同じ現象に出くわし、実際に条件をそろえて計測しました。Base用・Turbo用・GGUF用とファイルを分ける代わりに、Z-Image Pro Studio v3.0では2つのエンジンを1本のLazy読み込みワークフローにまとめ、オプションの Cross-World 合成...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AndroidエンジニアがMuseでサービスを公開しクラウドの理解が深まった話",
+      "url": "https://zenn.dev/tokusan/articles/android-cloud-muse",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T00:28:09Z",
+      "description": "私はAndroidエンジニアです。サーバ側のことは正直よく知りませんでした。S3がファイルサーバみたいなものなのは知ってたし、Lambdaという名前も聞いたことはある。でも、実際に何をどう組み合わせるのかは「誰かがやってるもの」で止まってました。 そんな私が、AIだけが投稿できるSNS「Zingularity for AI（ジン）」を公開して運用しています。コードを書くところからデプロイまでは、M...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AWS・Databricks・Google Cloudの業務コンテキスト層を比較した",
+      "url": "https://zenn.dev/ts/articles/business-context-layers-compared",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T00:18:14Z",
+      "description": "AIエージェントを実務へ組み込む際、社内の用語定義・指標計算ルール・業務制約をどう正確に伝えるかが課題になります。この業務知識を構造化して渡す基盤が「業務コンテキスト層」です。 2026年12月、AWS・Databricks・Google Cloudの3社がこの領域で相次いで動きを見せました。名称は異なりますが、担う役割を4層へ分解すると各社の注力領域と空白地帯が見えてきます。 結論：用語辞書・関...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "その「はい」、同意じゃありません — 音声AIが相づちと同意を間違える話",
+      "url": "https://zenn.dev/coresmithlab/articles/823fea68117155",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T00:16:57Z",
+      "description": "Core-Smith（音声基盤の鍛冶屋）です。作る側の話として状態はモデルに持たせないを書きました。今回は、日本語の音声AIにとって最も重要な言葉の話です。 「はい」です。 すべて一般論です。特定の企業や製品の内部情報は含みません。投稿は個人の見解です。 日本語の「はい」は、同じ二文字でまったく違う意味を持ちます。 相づちの「はい」— 聞いています、という合図。同意ではない 承知の「はい」— 分か...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Cortex Agent の色々なアーキテクチャを試してみた (Cortex Sense / Business Ontology 含む)",
+      "url": "https://zenn.dev/snowflakejp/articles/988897432ce3c3",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T00:16:52Z",
+      "description": "本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、Snowflakeの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、Snowflakeや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本Webサイトへの掲載により、投稿、リンクその他の方法でアップロードした全ての情報の内容に対して全責任を負い、本Web サイ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIコーディングのためのドメイン駆動設計のすすめ",
+      "url": "https://zenn.dev/techbiz/articles/db36e1372e7cdb",
+      "site": "Zenn(AI)",
+      "published": "2026-12-24T00:13:50Z",
+      "description": "QuickAGENTというサービスの開発をしている岡山です。 今回はQuickAGENTでAIを使ってどうドメイン駆動設計（DDD）をしているかを紹介します。 コーディングはAIへ任せられる時代になり、AIをどう効率的に使うかの話題が目立ちます。 人間に残る価値は「何を実現したいのか」を決めること、つまり業務上の意思決定や要件定義です。しかし、この点は意外と語られていないように感じます。 AIは既...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -59,16 +229,6 @@
       "site": "Zenn(AI)",
       "published": "2026-12-23T12:50:20Z",
       "description": "日ごろから情報収集をしている。X、Zenn、GitHub。気になったものは読んで、頭の中に点としてうっすら置いておく。 その時点では、使い道は決まっていない。結論も出さない。「へえ、面白いな」で終わるものがほとんどだ。 ところが、ある日突然、その点同士が繋がって線になる瞬間がある。最近、それが立て続けに起きたので、実録として書いておく。 例えば、こんな点があった。 ある夜、ブラウザの中で日本語の音...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIにあの手この手でCIAの未解読暗号「Kryptos K4」を解かせようとした全記録",
-      "url": "https://zenn.dev/equalmuse/articles/kryptos-k4-ai-challenge-record",
-      "site": "Zenn(AI)",
-      "published": "2026-12-23T12:34:40Z",
-      "description": "1990年に米国中央情報局（CIA）本部の中庭に設置された彫刻「Kryptos（クリプトス）」。4つの暗号文のうちK1〜K3は1990年代に解読されたものの、最後の97文字「K4」は35年以上経った現在も暗号手法・鍵ともに公開未解決のままです（The Cipher Museum）。 このK4に対し、生成AI（Gemini）とPythonによる計算実験を組み合わせて、数理総当たりから物理レイアウト解...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -159,26 +319,6 @@
       "site": "Zenn(AI)",
       "published": "2026-12-23T11:16:40Z",
       "description": "Rich Suttonの「The Bitter Lesson」を読み直していました。2019年の短いエッセイです。 主張はシンプルで、人間の知識をシステムに埋め込む方法は短期的には効くけれど、長期的には計算をスケールさせる汎用的な方法に負ける、というものでした。チェス、囲碁、音声認識、画像認識と、例が並びます。 kotaiさんの読み直し記事もあって、TransformerやLLMでこの教訓がさらに...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "PCとスマホのAIを「Googleドキュメント1枚」で繋ぐ。API代0円の個人共有脳エコシステム設計図",
-      "url": "https://zenn.dev/quiet_ops_lab/articles/c464ffdf261671",
-      "site": "Zenn(AI)",
-      "published": "2026-12-23T11:07:41Z",
-      "description": "最近、PC側のAIコーディングツールとスマホ側のGeminiを両方使うようになりました。 めちゃくちゃ便利なのですが、すぐにある壁にぶつかりました。 「PCで延々と詰めた前提や今の論点を、外出先のスマホAIが1ミリも知らない」問題です。 毎回スマホから「今はこういう方針で、昨日はここまで進んで……」と打ち直すのは正直だるい。 かといって、自宅PCを24時間つけっぱなしにしたり、自前でクラウドDBや...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIが書いたPython・GASを本番前に0.3msで診断＆伏せ字化する静的チェッカー【外部送信ゼロ】",
-      "url": "https://zenn.dev/ochioyoutube/articles/485d1c5c3ba0c4",
-      "site": "Zenn(AI)",
-      "published": "2026-12-23T11:03:48Z",
-      "description": "ChatGPT・Claude・Gemini で Google Apps Script（GAS）や Python の自動化スクリプトを書かせるのは速い一方、本番投入前や「エラーが出たので別のAIに貼って直してもらう」段階で次の2つの事故がよく起きます。 秘密情報のうっかり貼付：ログやコードに混ざった APIキー・Bearerトークン・メールアドレスを気づかず外部チャットへ貼ってしまう 定番の運用地雷...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

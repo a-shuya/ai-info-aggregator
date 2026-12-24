@@ -1,14 +1,194 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-23T22:42:26.324993",
-  "total_articles": 8405,
+  "last_updated": "2026-12-24T02:57:38.295129",
+  "total_articles": 8422,
   "articles": [
     {
-      "title": "RAGの資料に終了日を持たせる　去年の料金表を根拠に答えさせないために",
-      "url": "https://zenn.dev/vaonvn/articles/782b53f5671e17",
+      "title": "AI機能のコストをどう設計するか｜トークン単価から成功タスク単価へ",
+      "url": "https://zenn.dev/zhao_xinyou/articles/717080248f825e",
       "site": "Zenn(LLM)",
-      "published": "2026-12-23T10:56:37Z",
-      "description": "前回の記事「LINE×RAGのチャットボットで、資料にない質問をどう扱うか」に、コメントで質問をいただきました。去年の料金表が残っていて、根拠つきで古い金額を答えてしまう。こういう資料の棚卸しを、どれくらいの頻度で回しているか、という質問です。 前回の記事の最後にも、資料そのものが古い場合はこの仕組みでは気づけない、と書きました。古い資料を根拠にした回答は、引用の照合も通りますし、未回答一覧にも載...",
+      "published": "2026-12-23T22:56:17Z",
+      "description": "AI機能をリリースすると、最初は便利さに注目が集まる。利用が広がった段階で、APIの請求額や処理待ちが気になり始める。そこでモデルを安いものに替えても、タイムアウト後の二重実行や、毎回大量の履歴を送る処理が残っていれば、負担は思ったほど減らない。 私がAI基盤の設計で重視したいのは、プロダクトごとに費用対策を作り直さずに済むことだ。モデル選択、再試行、キャッシュ、利用量の計測を共通の仕組みにまとめ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "KVキャッシュはいつ SSD に書かれるのか：vLLM・LMCache・SGLang・Dynamo のソースを読んだ",
+      "url": "https://zenn.dev/kiratomato/articles/0dc18b15668191",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T22:42:38Z",
+      "description": "2026年12月23日時点のソースコードを読んだ記録です。対象は vLLM v0.35.0、LMCache v0.5.9、SGLang v1.0.1、Dynamo v1.8.0 で、一部で vLLM v0.36.0rc1 と Dynamo v1.6.2 も読みました。コードの調査と動作の確認は AI（Claude Code）に任せました。GPU とストレージは代用品に差し替えて動かしたので、実機で...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【アドベントカレンダー22日目】Muse GlimmerがMacで動くかとその性能、DFlash-2などの工夫をした時の速度を確かめてみた",
+      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-muse-glimmer",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T21:55:53Z",
+      "description": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ22日目で、合計66本になる予定です。 体調は回復したのですが、作業できる余裕がなかったので、23日の深夜に書いています。今日のうちに24日の分まで全て終わらせて、昼夜逆転している生活リズムを正常に戻して、25日までがんばります！ 21日目では、重みを3値にした27BのLLM「Ternary Bonsai」を手元...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Gemma 4とQwen3.5で768応答を比較：時系列をコードに任せると誤発行は減るか",
+      "url": "https://zenn.dev/yasur34/articles/881ba7ad34ed39",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T21:45:20Z",
+      "description": "前回の検査台帳の部署別照合に続いて、今回は依頼が今も有効かを判定する部分を検証します。 ローカルLLMに台帳全文を渡して判断させる方式と、LLMが行ごとの状態を分類し、時刻・ID照合をコードに委ねる方式を比較しました。RTX A4500 20GB上で15分の枠を取り、24サイクル、計768応答を測定。Gemma 4 12Bでは状態の正答が132/192から191/192に増えました。 2026年1...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MMLUとは？LLMの実力を測る代表的ベンチマークをやさしく解説",
+      "url": "https://zenn.dev/yoshinn/articles/mmlu_benchmark_llm",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T20:56:42Z",
+      "description": "LLMの性能を見るとき、「MMLU 80%」のような数字を見かけることがあります。 でも、MMLUが何を測っているのか分からないと、その数字の意味もピンときません。 この記事では、初めてMMLUを見る人向けに、 MMLUとは何か どんな問題が出るのか スコアの見方 注意点（MMLUだけでは分からないこと） を分かりやすく解説します。 LLMのベンチマークは、ざっくり言うと AIの共通テスト です。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Cherry StudioでOpenAI互換AIモデルを切り替えるときの基本設定と確認ポイント",
+      "url": "https://zenn.dev/codefashiondev/articles/25ace9cd3e810e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T17:51:14Z",
+      "description": "デスクトップAIクライアントのCherry Studioを使うと、複数のLLMプロバイダーを1つのUIにまとめて切り替えられます。特にOpenAI互換APIを提供するサービスを登録しておくと、プロンプト検証や日常のコーディング補助がぐっと楽になります。 Cherry Studioの設定画面からカスタムプロバイダーを追加する際、確認する項目は基本的に3つだけです。 API Host（Base URL...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "社内マニュアルのRAGで、型番の質問にはハイブリッド検索が効いた話",
+      "url": "https://zenn.dev/hirai_r/articles/76b32d01227676",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T17:41:55Z",
+      "description": "社内マニュアルPDFを対象にしたRAGで、型番を含む質問への回答が不安定でした。ベクトル検索だけだと、聞いた型番とは別の型番の情報が返ってくることがあったのです。 前回の記事「社内マニュアルPDFのRAGで、ColPaliよりテキストに寄せた方が安定した話」では、PDFの図や表をテキストに寄せる前処理を中心に書きました。その中で後段の検索の改善として少しだけ触れたハイブリッド検索について、今回はも...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMに中古車を査定させて、LLMを信用しすぎない仕組みを作った",
+      "url": "https://zenn.dev/parasite_notify/articles/67bae567aa00c5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T17:05:56Z",
+      "description": "中古車の掲載ページを読んで、適正価格・諸費用・3年間の保有コストを出す「VEXA」を個人で作りました。カーセンサー・グーネットの車両ページでChrome拡張のボタンを押すと、「相場よりやや高め。値引きか諸費用の見直しを相談してから」のような答えが返ってきます。 開発期間は2026年12月7日から約3週間、コミットは116個、テストは約330件です。 この記事では、作るなかで一番考えたことを書きます...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DenseとMoEの中身を図解する｜SwiGLU・RouterからMixtralの46.7Bまで",
+      "url": "https://zenn.dev/warabiimochi/articles/f628d6b63a6442",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T15:57:35Z",
+      "description": "Mixtral 8x7Bは、名前に「8×7B」とあるのに、総パラメータ数は56Bではなく46.7B。しかも、1トークンの処理に使うのは12.9Bです。なぜ3つの数字が出てくるのでしょうか。 答えは、モデルのどこまでが全トークンに共通で、どこからがトークンごとに選ばれるのかにあります。 この記事では、まずTransformerの1層を開いて、DenseとMoEの構造を比べます。次に「猫」と「魚」とい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 3060で判断モデルClef-2を動かす推論エンジン「Torifuda」を作りました",
+      "url": "https://zenn.dev/kotarotechmemo/articles/torifuda-clef2-rtx3060",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T15:37:23Z",
+      "description": "Cloudflareの判断モデルClef-2を動かす推論エンジンTorifudaを作りました。 Qwen4用のCUDAカーネルはStrataから借りて、まずは手元のGeForce RTX 3060（VRAM 12 GB）に合わせて作り込んでいます。 Q4では重みの一部を4ビットに量子化します。約41 GBの埋め込み表（PLE）はBF16のままNVMe SSDに置き、必要な行だけを読み出します。 今...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIトレードが実戦で詰まる「2つの壁」と、ローカル検証ツールでの解決の試み",
+      "url": "https://zenn.dev/tredfolio/articles/822f94dc167ae6",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T15:05:43Z",
+      "description": "最近、海外を含むいろいろなトレーダーやチームと話す機会が増えているのですが、共通して感じるのは「AIをトレードに組み込みたい」という関心の高さです。すでに実際にテストを始めているチームも少なくありません。 ただ、正直なところ、実戦での結果はかなり厳しいという声ばかりでした。 みんなの失敗談を突き合わせながら、私自身の約10年のトレード経験も重ねて整理してみると、AIトレードやAIを使った戦略開発が...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自作オンデバイスLLMで物語を生成させる",
+      "url": "https://zenn.dev/wansuko_cmd/articles/03ce01fc47321f",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T15:00:09Z",
+      "description": "自作オンデバイスLLMはあまりにもロマンの塊である(個人の意見です)。 1から学習させることも出来れば尚ロマンポイントが加算される(これも個人の意見です)。 ただ、残念なことにデータも計算資源も個人レベルでは到底用意できる代物ではない。 ロマンにはロマンたる理由がある。 とはいえ、せめて触りだけでも...と思い、試しにそれっぽい物語を生成するオンデバイスLLMを作ってみた。 Pixel 7で動作さ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeと協業で作ったポートフォリオサイトをさらに改善した話",
+      "url": "https://zenn.dev/chisamikan/articles/b35e3b4a3664b3",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T15:00:08Z",
+      "description": "この記事はシュリンピア (1) Advent Calendar 2026の12/24の記事です。 以前、自分のポートフォリオサイトをバイブコーディングでリニューアルした話を書きました。 あれから4ヶ月以上経ち、新しく追加した機能や仕様の変更など、前回の記事と食い違っているところも増えてきたので、何が変わったのかをまとめておきます。 現在使用しているモデルはOpus 5.5です。 実はリニューアルの...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T15:00:06Z",
+      "description": "こんにちは、株式会社松尾研究所データサイエンティストディレクターの浮田です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 Andrej Karpathyは2025年に、AIによる自動化の鍵は 検証可能性（Verifiability） にあると指摘しています。結果の良し悪しを低コストで繰り返し検証できるタスクほど、AIによる自動化が進みやすいという主張です。 一方、人間...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PDF を Markdown にする道具12個を、日本の統計と公開ベンチで比べた",
+      "url": "https://zenn.dev/shotanagafuchi/articles/5d9767f58230ab",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T14:18:03Z",
+      "description": "AI に社内の書類を読ませる前に、PDF を Markdown に変えます。この段で表が崩れると、AI は数字を取り違えます。速い道具ほど表を崩すのか、どこまで正しく出せるのかを、公開されたデータと正解で確かめました。 コード・環境・結果はすべて公開しています。 リポジトリ: （v0.1.0） DOI: 10.5281/zenodo.25558787 日本語の統計表を Markdown の表として...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "3Bクラス最強を謳うループ型Transformer「Nanbeige4.3-3B」をCPUだけで動かしてみた",
+      "url": "https://zenn.dev/matsushima_a/articles/day-084-nanbeige-looped-transformer-cpu",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T14:09:41Z",
+      "description": "海外で話題のAIネタを毎日1つ検証して発信する「100日チャレンジ」のDay 084。 今回はHugging Faceで新着・トレンド上位に入っていた Nanbeige/Nanbeige4.3-3B を、GPUなしのCPU環境だけで実際に動かしてみた。 ちなみに本来Day 084で検証する予定だったのは mistralai/mistral-vibe(Mistral AI公式のCLIコーディングエー...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMだけで、普段使いの音声入力はどこまで作れるか",
+      "url": "https://zenn.dev/kenshintatsumi/articles/03fe77ad1331b6",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T13:57:31Z",
+      "description": "私は普段から音声入力が大好きで、日常的に Aqua Voice を愛用していました。 キーボードで打つより思考の速度に近い感覚でテキストを吐き出せる体験は、一度慣れると戻れません。 そんな中で転機になったのが、オープンウェイトの音声認識モデル Cohere Transcribe 2.0 のリリースでした。 リリースを見た瞬間、ふと思いました。 「これだけ認識精度の高いオープンモデルが出てきたなら、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2026年12月、AI動画モデル乱立期に予算を溶かさず30分でブラインド検証する実装ガイド",
+      "url": "https://zenn.dev/jinhan/articles/38f4dad208502c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T13:45:24Z",
+      "description": "5秒の動画が6本、請求明細には4件。残りの2件はどこへ行ったのか。 動画生成の比較テストで、前回の出力を基準に使い回したとします。今夜の予算を決めるとき、その2本の追加費用はゼロです。ところが、来週からどのモデルで量産するかを決めるときにもゼロで計算すると、毎回、現行モデルがやけに安く見えます。 この記事では、今回支払う金額と、同じカットを次回つくる費用を分けて計算します。Pythonの標準ライブ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "根拠を行番号で返すローカルLLM：表記補正で誤確定が生じた12件の実測",
+      "url": "https://zenn.dev/yasur34/articles/73c1b2636c47c5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-23T13:32:46Z",
+      "description": "前回の部署別定義の検証では、部署ごとに意味が違う用語を検査台帳から照合しました。今回は、その前段階にある自由記述の検査メモから、どの行を根拠にするかを比較します。 根拠の原文をLLMに再生成させるより、行番号だけを返させてコードで原文を取得すれば、引用の抜けを防げるのではないか。RTX A4500 20GBで測定したところ、行番号方式は全文引用方式より正しい確定が増えました。しかし、表記ゆれを後処...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -139,16 +319,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-23T07:37:11Z",
       "description": "この記事は、どこかのアドベントカレンダーに乗っかるつもりで書いていたものの、テーマに合いそうなカレンダーは軒並み埋まっていたため、アドベントカレンダーとは一切関係のない記事です。 2026/10/07にPLaMo翻訳にPLaMo 3 Translateの情報が公開され、11/05にオープンウェイト版が公開されました。31B級のモデルであるにも関わらず、日英翻訳・多言語翻訳において当時の最新モデルG...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Gemini Decision 2 でPC操作ツール63本問題を解決する — GCP利用法とJev比較",
-      "url": "https://zenn.dev/helmetti/articles/befd533be2a5a3",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T07:16:20Z",
-      "description": "画像出典：Google Keyword Blog \"Gemini Decision 2: A frontier decision model\" 少し前にJevが話題になりましたが、文章を生成せず 出力トークン0 で「判定と確率だけ」を返す判定専用AIが注目されています。DiffusionGemma（djev）などと同じく、重い推論の前の振り分けに徹するアプローチです。 本記事では Gemini D...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
