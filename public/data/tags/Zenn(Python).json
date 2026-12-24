@@ -1,8 +1,178 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-24T10:01:53.702152",
-  "total_articles": 8923,
+  "last_updated": "2026-12-24T17:14:46.534960",
+  "total_articles": 8939,
   "articles": [
+    {
+      "title": "スクリプトから claude -p を呼んだら、次の行のコマンドを「依頼文の続き」として読まれた：stdin を3通り試した",
+      "url": "https://zenn.dev/sekaitools/articles/e921609b1db29c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T16:28:34Z",
+      "description": "Claude Code をスクリプトから無人で動かすとき、claude -p \"依頼文\" の書き方は合っていても、標準入力（stdin）をどう渡すかで結果が変わります。2026-12-25 に Claude Code 2.1.334（--model haiku、--output-format json）で、同じ依頼文を stdin の渡し方だけ変えて実行しました。 この記事で手に入るもの: std...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Go 1.27 標準のみでNIST FIPS 204(ML-DSA-65)を0.248ms検証し、AIエージェントに強制予算上限を実装",
+      "url": "https://zenn.dev/nyxsynth/articles/5f9839c900067b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T16:08:26Z",
+      "description": "自律型AIエージェント（MCP経由で外部ツールやAPIを叩くエージェント）を本番に近づけるほど、必ず同じ2つの壁にぶつかります。 暴走ループやプロンプトインジェクションによる課金事故: 会社のクレジットカードや無制限APIキーをエージェントにそのまま渡すと、1回の無限リトライや悪意あるプロンプトで残高が数分で溶けます。 長期耐量子性 (PQC) の欠如: 従来の楕円曲線署名 (secp256k1 ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "スクショ19組が全部「差分なし」？ PillowのRGBA比較で18組を見落とす理由",
+      "url": "https://zenn.dev/kanauworks/articles/2aea41a166d8fb",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T16:03:04Z",
+      "description": "アプリの更新前後で、同じ名前のスクリーンショットを19組集めました。Pillowで2通りの差分判定を試すと、こんな結果になりました。 どちらも同じPNGを読み、同じ差分画像を調べています。違いは、差分を取った後で、どのチャンネルを見ているかです。 Python 3.11.9、Pillow 12.2.0で検証しました。手元にスクショがなくても、次の例で再現できます。 白から黒に変えた座標の差は (2...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DNA 配列の偏りが偶然かを Python で検定する",
+      "url": "https://zenn.dev/id774/articles/77407d8c198c1e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T15:03:05Z",
+      "description": "ヒトのタンパク質コード配列を 2 塩基ずらして読むと、1 塩基ずらした場合よりも、終止コドンが現れるまでの距離の中央値が長い。Nomura と Dohmae は、既存のコード配列に重なる別の読み枠について、その距離が無作為化した配列の平均を標準偏差の 2.5 倍以上上回るものの割合を、1 塩基ずらした読み枠で 4.0%、2 塩基ずらした読み枠で 15.8% と報告した[1]。 標準遺伝暗号では、2...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "量子ビットを256個から205個へ。QEC Challengeの2D-local部門で同率優勝した方法",
+      "url": "https://zenn.dev/doraking/articles/d8f19fbcf85541",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T15:00:08Z",
+      "description": "この記事の作り方について 本文は、私の研究記録（実験ログ・研究ノート・公開PR）と公式の結果をもとに、AIエージェント（Claude Code / Claude Opus 5.5）が調査・執筆しました。掲載したPythonコードとコマンドは、エージェントが2026年12月16日に空の作業ディレクトリで実行し、出力を確認したものです。当時の研究で使ったモデルは、公式記録のとおり Claude Opu...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "大規模言語モデルのアーキテクチャと推論：小さなDecoderを実装する",
+      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-09",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T14:38:34Z",
+      "description": "LogicKitの第9回です。前回は因果マスク付きScaled Dot-Product Attentionを実装しました。今回はその関数を再利用し、トークン化、位置埋め込み、次トークン予測、自己回帰的生成までを小規模なDecoderモデルで確認します。 実装：learning/tiny_lm.py 今回のモデルは大規模言語モデルではありません。大規模言語モデルの基本的な計算構造を、CPUで実行でき...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "IT開発学習ログ#10 | Pythonの関数定義3：dictionaryとパラメータまとめ",
+      "url": "https://zenn.dev/nagi_441/articles/9ce5e981edbb1c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T14:32:34Z",
+      "description": "こんにちはー！椥（ナギ）と申します。 今回も変わらずPythonの関数定義学んでいきます！まだ半分程度しか読めてないってマジ？？ ▼▼▼▼前回の記事▼▼▼▼ という簡単な関数があるとします。（唐突） もしここに、 みたいな感じで知らない引数が来たらエラーが起きます。 こういった定義されていない知らない引数をまとめて補完できる方法として、可変長キーワード引数数というものを定義することができます。使い...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コーディングエージェントに映像演出をさせる「Cinetic Studio」を実際に動かしてみた",
+      "url": "https://zenn.dev/matsushima_a/articles/day-085-cinetic-studio-agent-video",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T14:10:11Z",
+      "description": "GitHub Trendingで急伸していたLeonxlnx/cinetic(MITライセンス)を検証した。 これはClaude CodeやCodexのようなコーディングエージェントに組み込んで使う「Cinetic Studio」というスキルで、短いブリーフ(指示文)を渡すとエージェントが台本作成・モーショングラフィックスの作画・音楽への尺合わせ・書き出し確認までを行い、レンダリング済みの動画と編...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに「JSONで答えて」と頼んだのに壊れている問題を、Python標準ライブラリだけで直す",
+      "url": "https://zenn.dev/tatsuhishop/articles/c49e9bc1569a2e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T14:09:55Z",
+      "description": "LLM（ChatGPT や Claude など）に「JSONで答えてください」と頼んで、そのまま json.loads() に渡すと、ときどきエラーで止まります。 この記事では、AIの出力でよく起きる「JSONの壊れ方」と、Python の標準ライブラリだけでできる直し方をまとめます。 実際によく見るのは、次のようなものです。 たとえば、こんな出力です。 人間が見れば言いたいことはわかりますが、j...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Google ニュースの記事を毎日 CSV に追記して、自社・競合の報道を記録する",
+      "url": "https://zenn.dev/frankxie/articles/google-news-monitoring-python",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T13:33:29Z",
+      "description": "広報やマーケティング、IR の仕事をしていると、「今週うちについて書かれた記事を一覧にして」と頼まれることがあります。数千の媒体を集約している Google ニュースを見るのが手っ取り早いのですが、Google ニュースが返してくれるのは読むためのページで、表ではありません。見出し、媒体名、日付、リンクを手でコピーするのは 1 週間なら何とかなっても、毎日、しかも競合 5 社分となると続きません。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "土台変更を固定リストの外に分離する：OpsFoundationとPython 3.14切替の記録",
+      "url": "https://zenn.dev/ya7yuki9612/articles/8920e4ab01dc9c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T13:27:20Z",
+      "description": "2026年12月23日、相棒 AI「Dot」との画面操作型の受け渡しをやめ、日常作業は固定リストだけを実行する常駐係「OpsAgent」と、承認付きで更新を行う「OpsUpdater」で回す形に移行しました。その経緯は先行記事にまとめています。 ただ、移行が終わった直後に問題が残りました。OpsAgent と OpsUpdater に「何ができるか」は固定リストで縛ってありますが、エージェント自身...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "WordPress保守・納品チェックをPythonで自動化する実務ガイド",
+      "url": "https://zenn.dev/yohakulab/books/6f04238dfaac20",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T13:23:44Z",
+      "description": "Python標準ライブラリのみ（外部パッケージ不要）で、複数WordPressサイトのトップページ中心のHTTP・SSL期限・セキュリティヘッダー・noindex誤設定・debug.log露出を一括監査し、クライアント提出用（納品時・月次報告用）HTML/CSVレポートとGitHub Actions定期監視まで構築する、トップページ中心の定期監査・納品前点検の実践書。監査スクリプト一式を収録したZ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Rokusai（六彩）を作った ― 6色電子ペーパーキーホルダーにPCからNFCで直接画像を書き込む",
+      "url": "https://zenn.dev/catspawengineer/articles/9a6501f5b612d5",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T12:25:53Z",
+      "description": "Amazon経由でXYZAの「6色E Inkスマートキーホルダー」を入手しました。 試しにELDEN RING NIGHTREIGNの追跡者の画像を表示してみましたが、PCで丁寧にディザリングしても、スマホのアプリに読み込ませると暗い部分のドットが消えてしまうことが分かりました。 ELDEN RING NIGHTREIGNとは、ELDEN RINGのシステムを使ったローグライクなゲームです。発売か...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude には見分けられない漢字が、22個あった",
+      "url": "https://zenn.dev/maura/articles/4d135b52b2eec7",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T12:02:04Z",
+      "description": "年賀状の住所録を Claude に整えてもらう時は、名前の字に気をつけてください。見た目はよく似たまま、字が黙って変わっている事があります。 試しに作った20人の名簿に、Claude でふりがなを付けました。ふりがなは、ちゃんと付きます。でも、6人の名前の字が、元とは違う字に変わっていました。Opus・Sonnet・Haiku に4回ずつ頼んで、12回ともです。報告には、1回も書いてありませんでし...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「雪は大きく減った」をどう設計して確かめたか：最深積雪を主にし、地点ごとの基準で大雪と少雪を数える",
+      "url": "https://zenn.dev/takayuki0127/articles/4f036177a7c94a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T11:54:18Z",
+      "description": "「昔に比べて雪が減った」とよく聞きます。気象庁の過去の気象データ（気象台など地点ごとの年ごとの値）で、1962〜2025年の冬にどれだけ減ったかを確かめました。 この記事では、分析をどう設計し、どう確かめたかを書きます。実装（HTML の表の読み方やコード）は Qiita に、結果の読み方は note に書いています。 結論を先に書くと、82地点の最深積雪（1冬でいちばん深く積もった雪の深さ）は、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "n8n × MCP 業務自動化をフェイルクローズ設計で安全に組む実務ガイド",
+      "url": "https://zenn.dev/stdlib_gate/articles/c3afdd2fe25b69",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T11:29:46Z",
+      "description": "n8n と MCP（Model Context Protocol）や Webhook を組み合わせると、問い合わせ振り分けや外部ツール同期、日次 KPI 集計などのバックオフィス業務を短い工数で自動化できます。 しかし実運用で最も起きやすい事故は、入力データの欠損や型崩れを黙って通過させてしまうことです。必須キー（event_id や source_tool）が抜けた JSON が届いたり、amo...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "openpyxl の列幅は1列ずつ引くと嘘をつく — 範囲で持たれた幅の読み方",
+      "url": "https://zenn.dev/shinsei99/articles/openpyxl-column-width-range",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T11:12:09Z",
+      "description": "不動産の売買で使う重要事項説明書を、AI に下書きさせています。 出来上がるのは Excel なので、そのままでは画面で中身が見えません。 そこで、Excel を HTML の表に写して、画面の右に「下見」として出すことにしました。 方眼紙のように細い列を何十本も並べ、セルを結合して欄を作る、よくある書式です。 列幅を読んで  に置き換えれば済む、と思っていました。 宅建協会が配っている重要事項説...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Designing a Screening Bot with Only the Python Standard Library",
       "url": "https://zenn.dev/stdlib_gate/books/0aad9cd2f9ce7b",
@@ -49,16 +219,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-23T23:01:28Z",
       "description": "取引先のMac環境から届いた入稿素材ZIPをWindowsで展開したら、ファイル名が 繧ｵ繝ｳ繝励Ν に化けた。慌てて7-Zipで展開し直すと文字化けは消えたのに、今度はエクスプローラーの検索窓に ガイドライン と打っても、目の前にある ガイドライン.pdf が1件もヒットしない――。 デザインデータやEC商品画像の受け渡し現場で頻繁に起きるこのトラブルは、解凍ソフトを変えるだけでは半分しか直...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "高ノイズなパチスロ公開履歴に対する「条件付き直交ベイズ推定 × 階層直交GBDT」の設計と90日OOS検証",
-      "url": "https://zenn.dev/slotquant_jp/articles/025969f7c6dd56",
-      "site": "Zenn(Python)",
-      "published": "2026-12-23T23:00:06Z",
-      "description": "パチスロホールの公開出玉履歴（日次・台別の総回転数・BB/RB回数・差枚）から翌営業日の設定配分を推定するタスクは、一見すると単なるテーブルデータの時系列回帰に見えます。しかし本格的なモデリングを設計すると、実世界のデータサイエンスにおける厄介な課題がほぼすべて凝縮されていることが分かります。 極端に低いS/N比（信号対雑音比）：現行AT機では1日（8,000G）の出玉標準偏差 が数千枚に達し、設...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
