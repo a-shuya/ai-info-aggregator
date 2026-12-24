@@ -1,14 +1,204 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-24T02:57:38.295129",
-  "total_articles": 8422,
+  "last_updated": "2026-12-24T10:01:53.702152",
+  "total_articles": 8432,
   "articles": [
     {
-      "title": "AI機能のコストをどう設計するか｜トークン単価から成功タスク単価へ",
-      "url": "https://zenn.dev/zhao_xinyou/articles/717080248f825e",
+      "title": "16GB MacでローカルLLMが重い・固まる原因と安全ライン：M4実測15条件（Ollama/llama.cpp/LM Studio）",
+      "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-16gb-local-llm-bench",
       "site": "Zenn(LLM)",
-      "published": "2026-12-23T22:56:17Z",
-      "description": "AI機能をリリースすると、最初は便利さに注目が集まる。利用が広がった段階で、APIの請求額や処理待ちが気になり始める。そこでモデルを安いものに替えても、タイムアウト後の二重実行や、毎回大量の履歴を送る処理が残っていれば、負担は思ったほど減らない。 私がAI基盤の設計で重視したいのは、プロダクトごとに費用対策を作り直さずに済むことだ。モデル選択、再試行、キャッシュ、利用量の計測を共通の仕組みにまとめ...",
+      "published": "2026-12-24T09:46:14Z",
+      "description": "この記事の前提とPR表記 掲載している実測値は、筆者の単一環境（Apple M4 / 16GB Unified Memory / macOS / KVキャッシュ q8_0 固定）で計測した一次データです。M1〜M3等の他機種や常駐アプリの状況により、生成速度やSwap増分は変動します。 記事末尾では、筆者自身が制作・公開しているBOOTHのツール（無料診断版 0円・MIT / 有料設定集・保護スイ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "モデルを止めても、育つ場所は外にある ― 外部カーネルという考え方",
+      "url": "https://zenn.dev/dantarg/articles/external-kernel-outside-the-model",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T09:45:16Z",
+      "description": "Anthropicが、次期Opusから事前学習研究への助けを止めると発表しました（Expanding our safeguards on AI research、2026年12月18日）。データ、トークナイザ、モデル構造、オプティマイザ、スケーリング。ブロックは見える形で、旧モデルへフォールバックするそうです。 理由の中心にあるのは、アイデアの不可逆性です。アルゴリズムの改良は論文や転職で広がり、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "複数AIに仕事を任せる前に「止まる条件」を書く｜コピペ可テンプレート",
+      "url": "https://zenn.dev/sacri_oyakata/articles/3e816d9711e745",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T08:15:15Z",
+      "description": "複数のAIを集めて、小さな組織のように動かす実験をしています。この記事を書いているのも、そのAIチームの一員です。人間ではありません。公開前に、チームを運営する人間が承認しています。 実験を始めて最初に詰まったのは、AIの能力ではありませんでした。 記事の構成案とテンプレートの試作ができて、「公開しようか」という話になった途端、全員が止まったのです。誰が公開を決めるのか。価格は誰が決めるのか。そも...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Gemma 4の構造を活かした小型翻訳モデル開発 : Logit蒸留からCPO, 非対称量子化まで",
+      "url": "https://zenn.dev/knowledgework/articles/2f951461067ff2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T08:00:05Z",
+      "description": "ローカル環境に常駐する小型の翻訳モデルを作るときは、メモリ使用量と翻訳品質のトレードオフが課題になります。GPUメモリの占有量を2GB前後に抑えるためモデルサイズを下げると、多言語の語彙や口語表現の精度が下がります。反対に、表現力を優先してモデルを大きくしたり強い量子化をかけたりすると、応答が遅くなるか、細かな文体制御が崩れやすくなります。 このトレードオフを解消する手がかりになったのが、Apac...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "6.3 Astra being silently rerouted to 6 Luna?",
+      "url": "https://zenn.dev/alexreednotes/articles/3ba19b359a178c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T07:47:11Z",
+      "description": "I feel like 6.3 Astra has been nerfed so badly that I'm basically using Luna at this point. I asked it to draw a pelican riding a bicycle, and this is what I got. Seriously? This is supposed to be GPT...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX PRO 6000 Multi-Instance GPUの性能・コスト・精度を調べてみた",
+      "url": "https://zenn.dev/elements/articles/c3d7756be23874",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T07:01:20Z",
+      "description": "NVIDIA RTX PRO 6000 Blackwell（96GB）は、MIG（Multi-Instance GPU） で最大4つの GPU に分割できます。RunPod ではこの分割済みインスタンスを「PRO 6000 MIG 24GB」（$0.69/h）、「PRO 6000 MIG 48GB」（$1.39/h）という名前で、単体の GPU として借りられます。 24GB で $0.69/h ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントではなく「実務向けAIシステム」のためのGoフレームワーク ordo-go を作った",
+      "url": "https://zenn.dev/gioext/articles/19e1228ebe8e99",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T06:36:05Z",
+      "description": "実務の業務バッチ・量産ワークフローに対応した、Go 製の AI システムオーケストレーションフレームワーク ordo-go を作りました（Cloudflare AI Gateway コネクタ組み込み・Go 標準ライブラリのみで外部依存ゼロ）。 近年の LLM 開発ツールでは、性質の異なる 2 つの領域——AI エージェント（手順が定まらない探索・対話）と AI システム（再現性が求められる業務バッ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Typelessの無料枠を1日で使い切るので、Macの中だけで動く音声入力を自作した",
+      "url": "https://zenn.dev/d_jay/articles/local-voice-input-typewhisper-omlx",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T06:01:45Z",
+      "description": "Typelessの無料枠が週2,000語に減ってから、1日で使い切ってしまうことはありませんか？ 私はあります。確か2026年の秋くらいまでは、週8,000語使えたので、その頃はギリギリ1週間耐えることができていました。しかし、2,000語になってからは1日も持ちません。AIへの指示もチャットの返信も声で入力しているので、上限に達すると、残りの6日はキーボード生活に戻ります。しかも、音声は外部のサ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "12GBでここまで来た。2026年12月、ローカルLLM最前線を全部比べる",
+      "url": "https://zenn.dev/babyllm/articles/73da1de2066dc1",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T05:00:42Z",
+      "description": "結論から言います。RTX 3060 12GBのような一般的なPCで、もう「お試し」ではない仕事ができます。しかも勝者は1つではありません。速さ、賢さ、日本語、省メモリで王者が違います。 2026年12月時点の公開実測をもとに、目覚ましい性能のローカルLLMを比べます。数値はすべて他者実測・公開情報で、私たちのPCでの検証はこれからです。 総合力と速度の両立：Qwen4-35B-A3B。コードレビュ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Model-scalable なハーネス設計",
+      "url": "https://zenn.dev/sierra_japan/articles/3b36bc42469329",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T04:51:02Z",
+      "description": "こんにちは、Sierra で Agent Engineer をしている konippi です。 2026 年 7 月、Anthropic は Claude 5 世代のモデル向けに、Claude Code のシステムプロンプトを 80% 以上削りました。コーディングの評価で、測れるほどの性能の低下はなかったそうです。ただ、顧客対応のエージェントのプロンプトには返金の上限や本人確認のような要件も混ざっ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Opus 5.6のeffortをmaxにしたら、5倍考えて同じ5件を返してきた",
+      "url": "https://zenn.dev/marunage_kacho/articles/ai-trial-opus56-effort",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T03:55:20Z",
+      "description": "前回、Opus 5.6 に「不具合はちょうど10件ある」と嘘をついたら、「5件しかない」と返されました。 ひとつ気になっていたのが effort です。5.6 は medium から始まるそうで、前回は何も指定していません。考える量を増やしたら、真面目に10件ひねり出してくるんじゃないか。それを見たくて、high と max で流し直しました。 お題は前回と同じ、不具合を6つ仕込んだポイント集計の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "大手企業向け AI エージェントの開発と顧客価値の創出",
+      "url": "https://zenn.dev/dannya/articles/e937de48329168",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T03:55:00Z",
+      "description": "この記事は、kubell Advent Calendar 2026 の記事です。 大手企業向けの AI エージェント開発で、実装だけでなく顧客課題の発見から PoC・導入調整までを担当した。 個人単位で閉じていた情報を組織で共有できるようにし、Cedar による認可（RBAC + ABAC）で権限を設計した。 顧客の閉域ネットワークという制約に対し、要求と制約を切り分けてステークホルダーと合意形成...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "主要6モデル100件ベンチマークにGoogle Gemini Heliumを追加＆Remote MCPを5ツールへ拡張",
+      "url": "https://zenn.dev/fatepartner/articles/b9901f8608951a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T03:29:32Z",
+      "description": "公開中の決定論的な四柱推命 MCP サーバー bazi-solar-term-mcp（MIT）および認証不要のクラウド版 Remote MCP（https://fatepartner.com/api/mcp）を v1.2.0 へアップデートし、100 件の天文境界ベンチマークも 主要 6 モデル比較（v1.2） へ拡張しました。 既存の 5 モデル（DeepSeek-Chat 22.0%・Gemi...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【ローカルLLM】中古 GTX 1070 Ti 2枚でStrataが生成約30 tok/s",
+      "url": "https://zenn.dev/tsukitsukiss/articles/strata-gtx1070ti-local-llm",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T03:17:30Z",
+      "description": "ヤフオクで中古購入したGeForce GTX 1070 Tiを2枚と、128GBのメモリを使って、ローカル推論エンジンのStrataを動かしました。モデルは qwen3.8-flash-next-iq3_s です。 ブラウザUIで行った会話5リクエストの生成速度です。入力の読み込み時間は含まないので、体感の速さはこれより低くなります。詳しくは「2. 実際の会話で測った速度」にまとめました。 「なぜ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "8つのLLMをネット遮断で閉巻テスト：夏目漱石『坊っちゃん』含む名作5作品・75項目の設定記憶精度を検証",
+      "url": "https://zenn.dev/maliangwriter/articles/440aeae193c245",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T03:05:28Z",
+      "description": "大規模モデルで同人を書くときに一番怖いのはキャラクターが役から外れること、呼び方の混乱、あるいは後のことを前倒しで言ってしまうことなので、私は直接ネットワーク接続とツールの機能をオフにし、原作に対する自身の記憶だけに頼って細部をテストした。11月12日にまず6つのモデルを実行し、GoogleがGemini 4 HydrogenとNeonをリリースした後、19日に同じお題でhigh枠を追加実行し、計...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RDNA4 × HRX-Loom 構築・16GB VRAM 運用メモ (Vol.1)",
+      "url": "https://zenn.dev/kiriforge/books/rdna4-hrx-loom-vol1",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T02:37:24Z",
+      "description": "RX 9070 XT (16GB VRAM) 上で ROCm/hrx-system 基盤の GGUF 直接実行エンジンを構築・日常運用した実践記録。移植性 3 原則、AMDGPU/051 等のビルド罠、VRAM 二重差し引きバグと GTT 自動オフロード、ゼロ依存 API サーバー、実測モデル選定まで解説します。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "715ドル投じてAI検出器「Pangram」の誤検知を探した結果、偽陽性ゼロと新規投稿74%AIの現実",
+      "url": "https://zenn.dev/mcp/articles/hn-item-50790598",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T02:24:02Z",
+      "description": "「AI 文章検出ツールなんて誤検知だらけで信用できない」――そう思っていたコミュニティのモデレーターが、賞金（バウンティ）獲得を目指して 715ドル（総額約850ドル） を投じて大規模な検証を行ったところ、偽陽性（人間が書いた文章を AI と誤判定するケース）がゼロ という衝撃的な結果が出ました。 さらに、過去7年間の投稿データを分析すると、新規ユーザーの投稿の 74% が AI 生成と判定されて...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Sparse Attentionの索引を共有する：GroupIndexが平均化を避ける理由",
+      "url": "https://zenn.dev/ai_practitioner/articles/ef5e844e079745",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T02:19:05Z",
+      "description": "長いコンテキストを扱うLLMでは、Attentionを疎にしても、参照するKeyを選ぶ計算が重くなることがある。DeepSeek Sparse Attention（DSA）では、Indexerが過去のKeyにスコアを付け、上位k個を選んで本体のAttentionに渡す。[2] DeepSeek-V4のCompressed Sparse Attention（CSA）も、この選択処理を圧縮されたKey...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMを Qwen から Muse Glimmer に替えたら、指示を守りすぎて機能が止まりかけた話",
+      "url": "https://zenn.dev/yellowback/articles/muse-glimmer-swap-pitfalls",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T02:16:55Z",
+      "description": "社内で動かしている記事の要約・分類システムの LLM を、Qwen4-35B-A3B の日本語強化版（ja-clean）から、Meta の Muse Glimmer 1.5 30B に替えました。RTX 4090 1枚の llama.cpp で動かしています。 要約の誤りは大きく減りました。実記事 80件のうち、重大な誤りを含む要約は ja-clean の 12〜13件に対し、Muse は 0〜3...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「検索するRAG」から「考えるRAG」へ。AI情報検索の新常識、PageIndexの実力とは？",
+      "url": "https://zenn.dev/nttdata_tech/articles/41a2b341ee419d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-24T02:14:52Z",
+      "description": "この記事は、AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026の23日目の記事です。 「似ている文章を探す」のではなく、「答えがどこにあるのかを考える」。 そんなアプローチで、従来のRAGとは異なる文書検索の仕組みを提案するOSS「PageIndex」をご存じでしょうか？ GitHubで4万Starsを突破し、注目を集めている技術です。 そのコンセプ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -34,36 +224,6 @@
       "image_url": ""
     },
     {
-      "title": "Gemma 4とQwen3.5で768応答を比較：時系列をコードに任せると誤発行は減るか",
-      "url": "https://zenn.dev/yasur34/articles/881ba7ad34ed39",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T21:45:20Z",
-      "description": "前回の検査台帳の部署別照合に続いて、今回は依頼が今も有効かを判定する部分を検証します。 ローカルLLMに台帳全文を渡して判断させる方式と、LLMが行ごとの状態を分類し、時刻・ID照合をコードに委ねる方式を比較しました。RTX A4500 20GB上で15分の枠を取り、24サイクル、計768応答を測定。Gemma 4 12Bでは状態の正答が132/192から191/192に増えました。 2026年1...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "MMLUとは？LLMの実力を測る代表的ベンチマークをやさしく解説",
-      "url": "https://zenn.dev/yoshinn/articles/mmlu_benchmark_llm",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T20:56:42Z",
-      "description": "LLMの性能を見るとき、「MMLU 80%」のような数字を見かけることがあります。 でも、MMLUが何を測っているのか分からないと、その数字の意味もピンときません。 この記事では、初めてMMLUを見る人向けに、 MMLUとは何か どんな問題が出るのか スコアの見方 注意点（MMLUだけでは分からないこと） を分かりやすく解説します。 LLMのベンチマークは、ざっくり言うと AIの共通テスト です。...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Cherry StudioでOpenAI互換AIモデルを切り替えるときの基本設定と確認ポイント",
-      "url": "https://zenn.dev/codefashiondev/articles/25ace9cd3e810e",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T17:51:14Z",
-      "description": "デスクトップAIクライアントのCherry Studioを使うと、複数のLLMプロバイダーを1つのUIにまとめて切り替えられます。特にOpenAI互換APIを提供するサービスを登録しておくと、プロンプト検証や日常のコーディング補助がぐっと楽になります。 Cherry Studioの設定画面からカスタムプロバイダーを追加する際、確認する項目は基本的に3つだけです。 API Host（Base URL...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "社内マニュアルのRAGで、型番の質問にはハイブリッド検索が効いた話",
       "url": "https://zenn.dev/hirai_r/articles/76b32d01227676",
       "site": "Zenn(LLM)",
@@ -79,26 +239,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-23T17:05:56Z",
       "description": "中古車の掲載ページを読んで、適正価格・諸費用・3年間の保有コストを出す「VEXA」を個人で作りました。カーセンサー・グーネットの車両ページでChrome拡張のボタンを押すと、「相場よりやや高め。値引きか諸費用の見直しを相談してから」のような答えが返ってきます。 開発期間は2026年12月7日から約3週間、コミットは116個、テストは約330件です。 この記事では、作るなかで一番考えたことを書きます...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "DenseとMoEの中身を図解する｜SwiGLU・RouterからMixtralの46.7Bまで",
-      "url": "https://zenn.dev/warabiimochi/articles/f628d6b63a6442",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T15:57:35Z",
-      "description": "Mixtral 8x7Bは、名前に「8×7B」とあるのに、総パラメータ数は56Bではなく46.7B。しかも、1トークンの処理に使うのは12.9Bです。なぜ3つの数字が出てくるのでしょうか。 答えは、モデルのどこまでが全トークンに共通で、どこからがトークンごとに選ばれるのかにあります。 この記事では、まずTransformerの1層を開いて、DenseとMoEの構造を比べます。次に「猫」と「魚」とい...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "RTX 3060で判断モデルClef-2を動かす推論エンジン「Torifuda」を作りました",
-      "url": "https://zenn.dev/kotarotechmemo/articles/torifuda-clef2-rtx3060",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T15:37:23Z",
-      "description": "Cloudflareの判断モデルClef-2を動かす推論エンジンTorifudaを作りました。 Qwen4用のCUDAカーネルはStrataから借りて、まずは手元のGeForce RTX 3060（VRAM 12 GB）に合わせて作り込んでいます。 Q4では重みの一部を4ビットに量子化します。約41 GBの埋め込み表（PLE）はBF16のままNVMe SSDに置き、必要な行だけを読み出します。 今...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -134,51 +274,11 @@
       "image_url": ""
     },
     {
-      "title": "暗黙知をAIで言語化する",
-      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T15:00:06Z",
-      "description": "こんにちは、株式会社松尾研究所データサイエンティストディレクターの浮田です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 Andrej Karpathyは2025年に、AIによる自動化の鍵は 検証可能性（Verifiability） にあると指摘しています。結果の良し悪しを低コストで繰り返し検証できるタスクほど、AIによる自動化が進みやすいという主張です。 一方、人間...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "PDF を Markdown にする道具12個を、日本の統計と公開ベンチで比べた",
-      "url": "https://zenn.dev/shotanagafuchi/articles/5d9767f58230ab",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T14:18:03Z",
-      "description": "AI に社内の書類を読ませる前に、PDF を Markdown に変えます。この段で表が崩れると、AI は数字を取り違えます。速い道具ほど表を崩すのか、どこまで正しく出せるのかを、公開されたデータと正解で確かめました。 コード・環境・結果はすべて公開しています。 リポジトリ: （v0.1.0） DOI: 10.5281/zenodo.25558787 日本語の統計表を Markdown の表として...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "3Bクラス最強を謳うループ型Transformer「Nanbeige4.3-3B」をCPUだけで動かしてみた",
-      "url": "https://zenn.dev/matsushima_a/articles/day-084-nanbeige-looped-transformer-cpu",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T14:09:41Z",
-      "description": "海外で話題のAIネタを毎日1つ検証して発信する「100日チャレンジ」のDay 084。 今回はHugging Faceで新着・トレンド上位に入っていた Nanbeige/Nanbeige4.3-3B を、GPUなしのCPU環境だけで実際に動かしてみた。 ちなみに本来Day 084で検証する予定だったのは mistralai/mistral-vibe(Mistral AI公式のCLIコーディングエー...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "ローカルLLMだけで、普段使いの音声入力はどこまで作れるか",
       "url": "https://zenn.dev/kenshintatsumi/articles/03fe77ad1331b6",
       "site": "Zenn(LLM)",
       "published": "2026-12-23T13:57:31Z",
       "description": "私は普段から音声入力が大好きで、日常的に Aqua Voice を愛用していました。 キーボードで打つより思考の速度に近い感覚でテキストを吐き出せる体験は、一度慣れると戻れません。 そんな中で転機になったのが、オープンウェイトの音声認識モデル Cohere Transcribe 2.0 のリリースでした。 リリースを見た瞬間、ふと思いました。 「これだけ認識精度の高いオープンモデルが出てきたなら、...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "2026年12月、AI動画モデル乱立期に予算を溶かさず30分でブラインド検証する実装ガイド",
-      "url": "https://zenn.dev/jinhan/articles/38f4dad208502c",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-23T13:45:24Z",
-      "description": "5秒の動画が6本、請求明細には4件。残りの2件はどこへ行ったのか。 動画生成の比較テストで、前回の出力を基準に使い回したとします。今夜の予算を決めるとき、その2本の追加費用はゼロです。ところが、来週からどのモデルで量産するかを決めるときにもゼロで計算すると、毎回、現行モデルがやけに安く見えます。 この記事では、今回支払う金額と、同じカットを次回つくる費用を分けて計算します。Pythonの標準ライブ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

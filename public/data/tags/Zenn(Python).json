@@ -1,8 +1,88 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-24T02:57:38.295129",
-  "total_articles": 8912,
+  "last_updated": "2026-12-24T10:01:53.702152",
+  "total_articles": 8923,
   "articles": [
+    {
+      "title": "Designing a Screening Bot with Only the Python Standard Library",
+      "url": "https://zenn.dev/stdlib_gate/books/0aad9cd2f9ce7b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T01:13:10Z",
+      "description": "Full title: Designing and Testing a Screening Bot with Only the Python Standard Library — Fail-Closed Gates, Reject Logs, and Follow-up Checks\n\nBuild a bot, using nothing but the Python standard libra...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "モデル更新で壊さないための最小構成。構造化出力チェックとフォールバックを切り出した設計メモ",
+      "url": "https://zenn.dev/snowlan/articles/552a447501038a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T01:11:56Z",
+      "description": "昨日から今日にかけて、ZennにClaude Opus 5.6やSonnet 5.6の検証記事がいくつも上がっていた。単価は5.5から据え置きらしいけれど、切り替え前に構造化出力や思考コストを確認しておいた方がいいという記事や、80回ほど比較して正答率は同じだったという記事を読んで、わりと納得してしまった。 インフラの運用を14年ほどやっていると、ミドルウェアでもOSでも「新しいからとりあえず上げ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "知識ゼロの状態から競馬予想AIをMuseと一緒に作ってみた 後編",
+      "url": "https://zenn.dev/y24be/articles/horse-racing-ai-with-muse-part2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T00:46:57Z",
+      "description": "この記事は、前編「知識ゼロの状態から競馬予想AIをMuseと一緒に作ってみた 前編」の後編です。前編では、目指す姿、必要なもの、システム構成までの設計を書きました。 後編では、実際に環境を構築してデータを取り込み、特徴量とモデルを何度も分析・改善していった過程と、実地テストで分かった運用上の問題、その対策までを書きます。 先に書いておくと、過去データでの検証では期待値の条件で回収率が100%を超え...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonのcsv.readerで改行を含むCSVの件数とエラー行を確認する",
+      "url": "https://zenn.dev/nyanlab/articles/436bd1a6e6a28c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-23T23:41:38Z",
+      "description": "CSVをテキストとして数えると5行あるのに、取り込み結果が3件。これは必ずしもデータ欠落ではありません。引用符付きのセルに改行が含まれていると、1レコードが複数行にまたがるためです。 この記事ではPythonの標準ライブラリだけで、データ件数と列数が異なる箇所を確認します。検証環境はWSLのPython 3.10.12とWindowsのPython 3.13.5です。 以下のコードで実際のCRLF...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Macから届いたZIPの「ガ→カ゛」濁点ズレと文字化けが解凍し直しても直らない理由と一括修復Python",
+      "url": "https://zenn.dev/smkc/articles/mac-windows-zip-nfd-mojibake-python",
+      "site": "Zenn(Python)",
+      "published": "2026-12-23T23:01:28Z",
+      "description": "取引先のMac環境から届いた入稿素材ZIPをWindowsで展開したら、ファイル名が 繧ｵ繝ｳ繝励Ν に化けた。慌てて7-Zipで展開し直すと文字化けは消えたのに、今度はエクスプローラーの検索窓に ガイドライン と打っても、目の前にある ガイドライン.pdf が1件もヒットしない――。 デザインデータやEC商品画像の受け渡し現場で頻繁に起きるこのトラブルは、解凍ソフトを変えるだけでは半分しか直...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "高ノイズなパチスロ公開履歴に対する「条件付き直交ベイズ推定 × 階層直交GBDT」の設計と90日OOS検証",
+      "url": "https://zenn.dev/slotquant_jp/articles/025969f7c6dd56",
+      "site": "Zenn(Python)",
+      "published": "2026-12-23T23:00:06Z",
+      "description": "パチスロホールの公開出玉履歴（日次・台別の総回転数・BB/RB回数・差枚）から翌営業日の設定配分を推定するタスクは、一見すると単なるテーブルデータの時系列回帰に見えます。しかし本格的なモデリングを設計すると、実世界のデータサイエンスにおける厄介な課題がほぼすべて凝縮されていることが分かります。 極端に低いS/N比（信号対雑音比）：現行AT機では1日（8,000G）の出玉標準偏差 が数千枚に達し、設...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Gemma 4とQwen3.5で768応答を比較：時系列をコードに任せると誤発行は減るか",
+      "url": "https://zenn.dev/yasur34/articles/881ba7ad34ed39",
+      "site": "Zenn(Python)",
+      "published": "2026-12-23T21:45:20Z",
+      "description": "前回の検査台帳の部署別照合に続いて、今回は依頼が今も有効かを判定する部分を検証します。 ローカルLLMに台帳全文を渡して判断させる方式と、LLMが行ごとの状態を分類し、時刻・ID照合をコードに委ねる方式を比較しました。RTX A4500 20GB上で15分の枠を取り、24サイクル、計768応答を測定。Gemma 4 12Bでは状態の正答が132/192から191/192に増えました。 2026年1...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "TouchDesigner から別マシンの GPU に WebSocket で画像を投げるときの罠",
+      "url": "https://zenn.dev/ryok/articles/td-websocket-remote-gpu-pitfalls",
+      "site": "Zenn(Python)",
+      "published": "2026-12-23T21:02:25Z",
+      "description": "この記事は TouchDesigner Advent Calendar 2026 の 24 日目の記事です。 TouchDesigner の映像を別のマシンの GPU で処理して戻したいことがある。私の場合は Mac の TouchDesigner で作った映像を、Linux の GPU マシンで動かしている StreamDiffusion（画像を毎フレーム描き替える拡散モデル）に送り、描き替えた...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "日没後どれくらいで暗くなる？6都市・2026年の薄明時間を計算で確かめる",
       "url": "https://zenn.dev/samlewis/articles/4e179521939df8",
@@ -39,6 +119,36 @@
       "site": "Zenn(Python)",
       "published": "2026-12-23T14:19:23Z",
       "description": "裏で動くローカルCLIエージェント、定期バッチ、学習スクリプトなどを回していると、「いま正常に動いているのか、途中で止まっているのか」を確認するために毎回ターミナルやログファイルを開き直すのが地味に面倒です。 そこで、裏で動く任意のローカル処理の生存・進捗を、画面の片隅に常駐する極小バー（270×44px程度）で静かに観察できる軽量ウィジェットを作ることにしました。最終的なゴールは、特定のフレーム...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PDF を Markdown にする道具12個を、日本の統計と公開ベンチで比べた",
+      "url": "https://zenn.dev/shotanagafuchi/articles/5d9767f58230ab",
+      "site": "Zenn(Python)",
+      "published": "2026-12-23T14:18:03Z",
+      "description": "AI に社内の書類を読ませる前に、PDF を Markdown に変えます。この段で表が崩れると、AI は数字を取り違えます。速い道具ほど表を崩すのか、どこまで正しく出せるのかを、公開されたデータと正解で確かめました。 コード・環境・結果はすべて公開しています。 リポジトリ: （v0.1.0） DOI: 10.5281/zenodo.25558787 日本語の統計表を Markdown の表として...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "3Bクラス最強を謳うループ型Transformer「Nanbeige4.3-3B」をCPUだけで動かしてみた",
+      "url": "https://zenn.dev/matsushima_a/articles/day-084-nanbeige-looped-transformer-cpu",
+      "site": "Zenn(Python)",
+      "published": "2026-12-23T14:09:41Z",
+      "description": "海外で話題のAIネタを毎日1つ検証して発信する「100日チャレンジ」のDay 084。 今回はHugging Faceで新着・トレンド上位に入っていた Nanbeige/Nanbeige4.3-3B を、GPUなしのCPU環境だけで実際に動かしてみた。 ちなみに本来Day 084で検証する予定だったのは mistralai/mistral-vibe(Mistral AI公式のCLIコーディングエー...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2026年12月、AI動画モデル乱立期に予算を溶かさず30分でブラインド検証する実装ガイド",
+      "url": "https://zenn.dev/jinhan/articles/38f4dad208502c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-23T13:45:24Z",
+      "description": "5秒の動画が6本、請求明細には4件。残りの2件はどこへ行ったのか。 動画生成の比較テストで、前回の出力を基準に使い回したとします。今夜の予算を決めるとき、その2本の追加費用はゼロです。ところが、来週からどのモデルで量産するかを決めるときにもゼロで計算すると、毎回、現行モデルがやけに安く見えます。 この記事では、今回支払う金額と、同じカットを次回つくる費用を分けて計算します。Pythonの標準ライブ...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""

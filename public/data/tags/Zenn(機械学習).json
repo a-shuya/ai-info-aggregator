@@ -1,8 +1,38 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2026-12-24T02:57:38.295129",
-  "total_articles": 2583,
+  "last_updated": "2026-12-24T10:01:53.702152",
+  "total_articles": 2585,
   "articles": [
+    {
+      "title": "高分散ゲームのML評価設計：麻雀AIで踏んだ小標本バイアス・多重比較・ルール後付けの3つの地雷",
+      "url": "https://zenn.dev/hajikenine/articles/126f358c3f0448",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-23T18:12:38Z",
+      "description": "麻雀 AI の個人開発で、次の 3 つを経験しました。 学習済みモデルに人間の戦術ルールを足したら、1 つも改善しなかった 小さなテストで見つけた改善が、データを増やすとほぼ 0 になった 改善案を 21 個検証して、合格が 0 件だった どれも麻雀に限らず、結果のばらつきが大きい対象で機械学習モデルを評価するときに起こる問題です。この記事では、実測値を使って、何を間違えやすいのか、どう設計すれば...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DenseとMoEの中身を図解する｜SwiGLU・RouterからMixtralの46.7Bまで",
+      "url": "https://zenn.dev/warabiimochi/articles/f628d6b63a6442",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-23T15:57:35Z",
+      "description": "Mixtral 8x7Bは、名前に「8×7B」とあるのに、総パラメータ数は56Bではなく46.7B。しかも、1トークンの処理に使うのは12.9Bです。なぜ3つの数字が出てくるのでしょうか。 答えは、モデルのどこまでが全トークンに共通で、どこからがトークンごとに選ばれるのかにあります。 この記事では、まずTransformerの1層を開いて、DenseとMoEの構造を比べます。次に「猫」と「魚」とい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 3060で判断モデルClef-2を動かす推論エンジン「Torifuda」を作りました",
+      "url": "https://zenn.dev/kotarotechmemo/articles/torifuda-clef2-rtx3060",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-23T15:37:23Z",
+      "description": "Cloudflareの判断モデルClef-2を動かす推論エンジンTorifudaを作りました。 Qwen4用のCUDAカーネルはStrataから借りて、まずは手元のGeForce RTX 3060（VRAM 12 GB）に合わせて作り込んでいます。 Q4では重みの一部を4ビットに量子化します。約41 GBの埋め込み表（PLE）はBF16のままNVMe SSDに置き、必要な行だけを読み出します。 今...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Googleのmecari入門 ― 読みとピッチアクセントを推定する",
       "url": "https://zenn.dev/tuna_takenoko/articles/google-mecari-reading",
@@ -169,16 +199,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-22T02:30:45Z",
       "description": "High-speed line-scan vision models catch low-density foreign objects, hammer-mill screen wear, and excess fines on spice conveyors before blends reach pouches or bulk totes. Optical and short-wave inf...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "高校生が3億パラメーターのLLMをゼロから作り、Qwen・GemmaのQLoRAと比較する研究計画",
-      "url": "https://zenn.dev/zuho653/articles/b2bc033121d952",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-21T21:03:39Z",
-      "description": "既存のLLMをLoRAで微調整をすることにより少ない計算資源で、ある特定の分野に特化した小型モデルを作ることができます。 では、モデル自体を最初から、ゼロから学習させる「スクラッチ学習」にはまだ意味があるのでしょうか？ この記事では、「自作ローカルモデルと既存モデルの比較」シリーズの第一回として、その問いを確かめるために、これから半年かけて行う比較実験の計画をまとめます。 最終的には、手元で雑談で...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
