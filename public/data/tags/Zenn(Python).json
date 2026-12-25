@@ -1,8 +1,208 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-25T09:27:02.139321",
-  "total_articles": 8952,
+  "last_updated": "2026-12-25T16:47:01.686242",
+  "total_articles": 8972,
   "articles": [
+    {
+      "title": "米国株の無期限先物を24時間取引するといくらかかるか。Pythonで約定コストを検算する",
+      "url": "https://zenn.dev/vesper_mm/articles/ecbf74f14cf58b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T16:02:23Z",
+      "description": "QFEXの米国株価指数先物で、同じ手数料区分に入るUS500とUS100を比べてみる。2026年12月25日時点で、Vesper経由の直近7日間の約定データを集計すると、売買代金100万ドルあたりの価格面のコストはUS500が約22ドル、US100が約49ドルだった。差額は27ドル。取引所に払う手数料は、まだどちらにも入っていない。 この差を調べるために、まず公開APIから銘柄ごとの値を取り出す。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Coding Agentの並列ツール呼び出しと差分規律：httpx実測で見えたDeepSeek・Kimi・GLM-5.4の設計差",
+      "url": "https://zenn.dev/boluoji/articles/0a79c8ac76c71f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T15:52:19Z",
+      "description": "自律型Coding Agentの実装では、モデルの単発コーディング能力以上に「ツール呼び出しの並列度」「1ターンあたりのレイテンシ」「編集時の差分規律」がパイプライン全体の完了時間と保守性を左右します。 encode/httpx（v0.29.0）に対して、ホワイトリスト制約下のローカルハーネスと外部隠しテストを組み合わせ、DeepSeek V4.1 Flash・Kimi K3.1 Pro・GLM-...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "目的関数の重みと上手く付き合いたい",
+      "url": "https://zenn.dev/sfujiwara/articles/objective-coef",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T14:40:58Z",
+      "description": "この記事は数理最適化アドベントカレンダー 2026 の 12/25 の記事です。 以下は親の顔より見た一般的な数理最適化問題です。 とりあえず適当に、工場の生産計画でなるべくコストを抑えて製品を作る最適化問題ということにしておきましょう。 は生産にかかるコストで、 は需要を満たすことや設備の上限といった制約みたいな感じです。 おや、何やら要件が増えたようです。 どうやらコストを抑えるだけでなく、製...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GPT-6.3 Astra をサンプラーにして、HipHop のビートを作る",
+      "url": "https://zenn.dev/satto_workspace/articles/efc1841b184850",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T14:38:17Z",
+      "description": "satto 技術責任者の田口（@yuki_taguchi）です。satto アドベントカレンダー 2026 の最終日を担当します。 GPT-6.3 Astra がリリースされてから、僕のタイムラインには動画やゲームを作ったという投稿が連日流れてきます。一方で、音楽制作の話は探しにいかないとあまり見かけません。Astra が API に登場した のが 12 月 11 日、ChatGPT と Code...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ベクトルDBを使わないRAG。PageIndexの「目次をたどる」検索を触ってみた",
+      "url": "https://zenn.dev/lonebula/articles/pageindex-toc-reasoning-rag",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T13:13:12Z",
+      "description": "※PR：この記事にはAmazonアフィリエイトリンクが含まれます。 長いPDFに質問したいとき、私たちはつい「とりあえずベクトルDBに入れて、似ている文章を引っ張ってくる」やり方を選びがちです。私もそうです。チャンクに切って、埋め込んで、似ているものを上位から渡す。手軽で、だいたいの場面ではちゃんと動きます。 でも、長い報告書やマニュアルを相手にすると、少しずつ引っかかりが出てきます。似ている文章...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Houdini: 最近増えた、ちょっと便利なVEX関数",
+      "url": "https://zenn.dev/kickbase/articles/87afdea25d0ab9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T13:11:38Z",
+      "description": "いやー忙しいですね。12月25日に11日の枠を埋めるという、なかなか味わい深いスケジュールですが、せっかくなので短い記事でお茶を濁します。 本記事はHoudini Apprentice Advent Calendar 2026 11日の記事です。 Houdiniのアップデートというと、大きな新機能やUI刷新に目が行きがちですが、VEXの関数もバージョンごとに少しずつ増えています。 今回は Houd...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Muse AI 招待の48時間を Python で計算する。時差があるときのテスト",
+      "url": "https://zenn.dev/museaiinvite/articles/baf9987cf4eed2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T13:00:44Z",
+      "description": "Muse AI 招待の条件にある「登録から48時間」を計算するなら、登録日時をいったん UTC に変換してから48時間を足すと、表示する地域が変わっても同じ期限を扱えます。 招待カードの英語表記は「within 48 hours of joining」です。ここでは手元のリマインダーを作る想定で、登録時刻と通知を見る場所が違うケースを試します。記事の作成に生成AIを使い、コードは架空の日時で検証し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 4070 Laptop (8GB) で 253 ページの英語文書を 100% ローカル翻訳して完走するまでにやった全最適化",
+      "url": "https://zenn.dev/repogami/articles/b89aee5221c8a2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T12:51:05Z",
+      "description": "VRAM 8GB のノート PC（RTX 4070 Laptop GPU）でも、ローカル LLM だけで 253 ページ（14,235 行）の英語文書を完走し、4,136 語を 54.75 秒で翻訳できます。 クラウド API を使わず、データを 1 バイトも外部へ送らずに長文翻訳を実用レベルまで引き上げるために行った設定と、実測データをまとめます。 最初は「ローカル LLM をそのまま呼ぶだけ」...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ブックマーク自動仕分けの作り方──振り分けルールは整理済みブックマークから学習させる",
+      "url": "https://zenn.dev/equalmuse/articles/bookmark-auto-organizer-launchd",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T12:41:22Z",
+      "description": "ブラウザのブックマークは、使い続けるほど増えていきます。あとで読もうと保存したページが未整理のまま積み上がり、フォルダへ分ける作業は後回しになりがちです。かといって、仕分けのルールを自分で書く方法は手間がかかります。ドメインごとに振り分け先を列挙していくと、ルールを保守する作業そのものが増えていきます。 この記事では、振り分けルールを書かずに済ませる方法を共有します。すでにフォルダへ整理できている...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Unreal EditorをAIに操作させても、マウスを奪わせない。命令ファイルを置くだけの仕組みをPythonで作る",
+      "url": "https://zenn.dev/nishi0001/articles/unreal-editor-python-file-inbox",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T12:22:17Z",
+      "description": "「勝手にマウスを奪われて、戻される」。AIコーディングエージェントに Unreal Editor を操作させながら、私が Chrome で別の作業をしていたときのことです。 測ってみると、AIが命令を1回実行しただけで、カーソルが約2,000ピクセル飛び、Unreal Editor がいちばん手前に出ていました。AIは画面のコンソール入力欄をクリックして、そこに Python の命令を打ち込んでい...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに競馬を3,142レース予想させたら、「1番人気の複勝を買うだけ」に負けた",
+      "url": "https://zenn.dev/zentou_log/articles/e0b08048094037",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T12:19:44Z",
+      "description": "日本で開催される競馬を、中央も地方も毎日ぜんぶAIに予想させて、外れも含めてサイトで公開しています。10月26日から12月25日までの61日間で3,142レース。回収率は69.7%でした。 1点100円で買っていたとすると、644,700円使って払い戻しは449,090円。約20万円の負けです。買い方を見直したあとの一番よかった期間（11月11日〜12月11日）でも、回収率は85.7%でした。この...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「国内旅行は減った」をどう設計して確かめたか：消費額を回数と単価に、回数を目的と宿泊・日帰りに分ける",
+      "url": "https://zenn.dev/takayuki0127/articles/c1efeb57fbdac1",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T11:56:00Z",
+      "description": "「国内旅行の消費額が過去最高」というニュースと、「人口が減って旅行する人も減っている」という見方は、同時に聞こえてきます。観光庁の旅行・観光消費動向調査（主要指標の推移表、2010〜2025年）で、どちらがどこまで当たるかを確かめました。 この記事では、分析をどう設計し、どう確かめたかを書きます。実装（表の読み方やコード）は Qiita に、結果の読み方は note に書いています。 結論を先に書...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "同じ「内税・切り捨て」で2つのアプリが1円ずれた — 切り捨てたのが税か税抜か",
+      "url": "https://zenn.dev/shinsei99/articles/two-apps-floored-different-halves",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T11:47:21Z",
+      "description": "不動産管理の会社で、退去後の原状回復費を精算するアプリと、家賃や水道代を請求するアプリを別々に作っています。 今回、精算書から請求アプリへ「単発の請求」の下書きを送る道をつなぎました。 送る側は精算書の差引請求額を期待値として添え、受け側は届いた明細から自分で合計を計算し直します。 両者が違えば受け取りを取り消して断る、という守りも入れました。 その守りが、内税の案件で毎回のように引っかかりました...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話",
+      "url": "https://zenn.dev/o0l/articles/741c50440ac198",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T11:40:05Z",
+      "description": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。 未経験の過去を容易に捏造する（「昨日食べたラーメン美味しかったよね？」に迎合して話を合わせる） 質問と無関係な記憶を別話題へ混入させる（「関係ない記憶...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PLATEAU（新宿区2025）× Blender 5.3 × MCP で都市データを読み込み、都庁だけサファイア変身させた全手順",
+      "url": "https://zenn.dev/t_shamoji/articles/55b58bb3495e5f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T11:06:14Z",
+      "description": "国土交通省のオープンデータ Project PLATEAU（新宿区 2025年度版） を Blender 5.3 へ Python で一括インポートし、AI（Antigravity × MCP for Blender） と対話しながら以下の2ステップを実現した構成と設計ポイントをまとめます。 昼間の新宿・都庁周辺を フォトリアル化（青被り補正・窓ガラス反射・アスファルト／御影石タイル舗装・樹木配置...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "python -I で隣のモジュールが見えない。入口をまとめて検査する",
+      "url": "https://zenn.dev/miyakona/articles/python-isolated-sibling-import",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T09:35:06Z",
+      "description": "毎朝、AIエージェントが取得済みのデータをPythonで読み、前回分との比較を出していました。ある朝、同じ仮想環境で集計はできたのに、前回と今回のファイルを渡した比較コマンドはエラーになりました。コマンドとエラーに出てくるファイル名やパッケージ名は、後の再現例にそろえています。 metrics は比較スクリプトの隣に置いた自作パッケージです。エージェントが同じPythonと同じファイルで -I だ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "EDINET XBRL × LLMで日本株選定パイプラインを作って厳格検証で潰すまで — 実装の罠5選とカナリア検査100%的中の記録",
+      "url": "https://zenn.dev/daisley/articles/7ac5bae892107d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T09:17:33Z",
+      "description": "本記事は、EDINETの法定開示XBRL・日本語埋め込みモデル（cl-nagoya/ruri-v3-310m）・確率出力特化LLM（gemini-decision-2）を組み合わせて日本株選定パイプラインを構築し、ルックアヘッド・バイアスと生存バイアスを排した厳格検証の末に「現時点ではTOPIX/オルカンに勝てない」と結論づけて撤退した技術ポストモーテムです。 投資助言を目的とした記事ではありませ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "\"マウスホイールの異音修理をOSSだけで検証_暗騒音まで録って見えた「直った事実」と「残った謎」",
+      "url": "https://zenn.dev/dumb_dodge/articles/fe78032cc4bb82",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T09:12:05Z",
+      "description": "中古で買ったマウス、使い始めて数日後 少しずつ異変が… マウスホイールを前後に動かす際に”キュルキュル”と音が出るように。 新品買ってたら返品もできますが、悔しいので何とか直したい！ 直すのにお金を出すのも悔しく、ありものでお金はかけず 賄いたいなぁ～。 せっかくなんで、修理記録を残してみようと思い立ちました。 そもそも、どの箇所で・なぜ異音が出てるのか それは直せる部位なのか、それとも構造的な寿...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2026年脆弱性報告の大幅増をデータで分析する",
+      "url": "https://zenn.dev/tamura246/articles/4f65e31479907f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T09:05:42Z",
+      "description": "「最近やたらと脆弱性のニュースを見るな」——2026年、そう感じた方は多いはずです。実際、各種OSSのセキュリティ修正リリースは慌ただしく、CVE番号はいつの間にか6桁になっていました。本当にそうなのか、印象論ではなく データで 確かめてみます。 長年、実運用で広く使われている Apache Tomcat を題材に、公式のセキュリティ情報ページ（security-6.html 〜 security...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code に決まりを守らせるため、メモをやめてフックで止めることにした",
+      "url": "https://zenn.dev/matasuke_t/articles/66111d81ad58b7",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T08:52:10Z",
+      "description": "個人開発のほとんどの作業を Claude Code に任せています。任せる範囲が広がるほど困ったのが、決めたことを守らないことでした。 質問しただけなのに、コードを直して公開まで進める コードを読まずに「対応しています」と答える 読んでいないファイルを「読みました」と報告する CLAUDE.md やメモに書いても、しばらくするとまた起きます。そこで、守ってほしいことをフック（hooks）で機械的に...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Claude Code の危ない操作の止め方の雛形と確かめ方（設定・フック・Git での戻し方）",
       "url": "https://zenn.dev/minoryorg/books/claude-code-safe-delegation",
