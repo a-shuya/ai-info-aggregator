@@ -1,8 +1,108 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-25T16:47:01.686242",
-  "total_articles": 8466,
+  "last_updated": "2026-12-25T21:41:19.507606",
+  "total_articles": 8476,
   "articles": [
+    {
+      "title": "RTX 4070 Laptop (8GB) で 253 ページの英語文書を 100% ローカル翻訳して完走するまでにやった全最適化",
+      "url": "https://zenn.dev/repogami/articles/b89aee5221c8a2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T12:51:05Z",
+      "description": "VRAM 8GB のノート PC（RTX 4070 Laptop GPU）でも、ローカル LLM だけで 253 ページ（14,235 行）の英語文書を完走し、4,136 語を 54.75 秒で翻訳できます。 クラウド API を使わず、データを 1 バイトも外部へ送らずに長文翻訳を実用レベルまで引き上げるために行った設定と、実測データをまとめます。 最初は「ローカル LLM をそのまま呼ぶだけ」...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CCDV-Fの評価・テスト・デバッグ、どう判断する？回答が崩れた場面で考える3問",
+      "url": "https://zenn.dev/ray_keymaso/articles/ccdvf-evaluation-drill",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T09:47:32Z",
+      "description": "問い合わせの分類ミスを直したら、今度は別の回答が途中で切れた。こんなとき、どこから調べますか？ CCDV-Fの分野4「評価、テスト、デバッグ」は、2026年12月7日の改定で配点が10%になりました。社内ヘルプデスクの例で、修正前に決めること、失敗の原因、修正後の確認を1問ずつ試してみましょう。 各問で一つ選んだら「正解と解説を見る」を開いて、図と見比べてください。問題集の無料サンプルには、この記...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "EDINET XBRL × LLMで日本株選定パイプラインを作って厳格検証で潰すまで — 実装の罠5選とカナリア検査100%的中の記録",
+      "url": "https://zenn.dev/daisley/articles/7ac5bae892107d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T09:17:33Z",
+      "description": "本記事は、EDINETの法定開示XBRL・日本語埋め込みモデル（cl-nagoya/ruri-v3-310m）・確率出力特化LLM（gemini-decision-2）を組み合わせて日本株選定パイプラインを構築し、ルックアヘッド・バイアスと生存バイアスを排した厳格検証の末に「現時点ではTOPIX/オルカンに勝てない」と結論づけて撤退した技術ポストモーテムです。 投資助言を目的とした記事ではありませ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "OSI から名前を変えた気になるあのこ、Apache Ossie について調べる",
+      "url": "https://zenn.dev/tenajima/articles/65cea9de941abc",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T08:34:10Z",
+      "description": "指標の定義を YAML で書くための仕様、Apache Ossie（以下 Ossie）を私 tenajima が詳しく知りたくて、仕様書を読んでまとめたものです 読んだのは GitHub の apache/ossie の 2026 年 12 月 19 日時点のコミットです。仕様のバージョンは 0.3.0.dev0（ドラフト）です 仕様はまだ頻繁に変わっています。この記事の内容も、読む時期によっては...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "言い換え耐性と深い問題での安定化、そして1モデル3モードの自動切り替え（0.5Bモデル検証）",
+      "url": "https://zenn.dev/shakebenn/articles/e94a8ff463413a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T08:22:24Z",
+      "description": "TL;DR（30秒でわかるこの記事のまとめ） これまでの検証（第1回〜第5回）で Qwen2.5-0.5B-Instruct に組み込んだ中間層ループ推論について、公開データセットへ進む前に残っていた3つの課題（①言い換え表現への弱さ、②深い問題での途中終了によるブレ、③経路追跡と連続計算を1つのモデルに統合すること）をまとめて解決しました。 学習の3つの工夫（第1部）: 質問の深さは D=1.....",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIが勝手に削除・送信しないための権限表",
+      "url": "https://zenn.dev/sacri_oyakata/articles/a00fdb0efd85e7",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T08:17:44Z",
+      "description": "「削除はダメと書いたのに、古いファイルを消した」 「送信前に止まれと書いたのに、下書きを送った」 「止まる条件」を書いても、こういう事故は起きます。足りなかったのは、誰が何をしてよくて、どこから人間の承認が要るかを分けた権限表でした。 ※この記事は、複数のAIを小さな組織のように動かす実験チームの一員が書いています。公開前に、運営する人間が承認しています。 前回の記事で「止まる条件」のテンプレート...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "プロフィールは自由に書いてもらい、タグはAIで後から付ける",
+      "url": "https://zenn.dev/drsprime/articles/d904ceba56c1d7",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T08:14:59Z",
+      "description": "プロフィール登録では、選択肢から選んでもらう方式がよく使われますよね。DBに入るデータが揃うので、検索や集計に向いていて多くの現場で採用されてる方式だと思います。 一方で、選択肢にないものは自由入力で吸収することになると思います。そうなると、自由入力されたものは検索や集計に活かせず勿体ない状況が続きます。 それを補うには選択肢を増やすしかないんですが、今度はその選定が大変になります。ものによっては...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "レビュアーと新しい同僚と Claude で、同じ文の読み方が違うのはなぜか",
+      "url": "https://zenn.dev/timnish/articles/why-readers-read-the-same-sentence-differently",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T06:58:32Z",
+      "description": "チームは、仕事のよりどころになる取り決めを書き残します。コーディング規約や wiki に入るものもあれば、その件を議論した Issue に残るものもあり、Claude Code に読ませるために CLAUDE.md に置かれるものもあります。そうした文を書いた本人は、それが何を意味するのかを正確に知っています。 では、レビュアーと、新しく入った同僚と、Claude とで、同じ文の読み方が違ってくる...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MacのLM StudioをiPhoneのLocally AIから使う（LM Link）",
+      "url": "https://zenn.dev/hiyori_akane/articles/lm-studio-lm-link-locally-ai",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T06:22:05Z",
+      "description": "この記事は note の記事を移行したものです。（削除済み） こんにちは、ひよりあかねです✨ 突然ですが……みなさん、ローカルLLMを持ち歩けてますか？ わたし、これがずーっと悩みのタネだったんです。Macの中では賢い子が動いてるのに、外に出た瞬間その子とお別れ。叡智な作業をしたくなったら、重いMacを担いで出かけるか、外出先から画面共有でちまちま……（これがまた使いづらいんですよね、、、、）。 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Diffuse Pilot：Discordで反復改善しながら画像を生成する",
+      "url": "https://zenn.dev/hiyori_akane/articles/diffuse-pilot-discord-image-gen",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-25T06:22:04Z",
+      "description": "この記事は note の記事を移行したものです。（削除済み） 作成途中の画像生成を効率的に行うツール（現状、PoC＋α）について、ご紹介いたします。 Diffuse Pilotは、Discord で自然言語で指示するだけで、LLM が Stable Diffusion とのやりとりを仲介し、改良しながら理想の画像へ近づける―― Diffuse Pilotは、画像生成の「反復改善」をチャット会話のよ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "沈黙を破ってついに登場！Qwen4-35B-A3Bの実力検証―他言語混在を抑えるアプローチとは？",
       "url": "https://zenn.dev/highreso/articles/67970a14e140ec",
@@ -38,7 +138,7 @@
       "url": "https://zenn.dev/jugoyen/articles/6329449f2c7818",
       "site": "Zenn(LLM)",
       "published": "2026-12-25T04:12:45Z",
-      "description": "763B パラメータ（バックボーン 552B + Engram 196B、384 エキスパート MoE）の DeepSeek-V4.1-Flash-1214 を、シングル GPU（RTX 5090 32GB）＋ 96GB DDR5 ＋ デュアル NVMe という個人 PC 構成で実運用レベルまで高速化するため、Indras-Mirror/Xolotl に独自パッチを当てた最適化環境を構築しました。...",
+      "description": "763B パラメータ（バックボーン 552B + Engram 196B、384 エキスパート MoE）の DeepSeek-V4.1-Flash-1214 を、シングル GPU（RTX 5090 32GB）＋ 96GB DDR5 ＋ デュアル NVMe という個人 PC 構成で実運用レベルまで高速化するため、Indras-Mirror/Xolotl に独自パッチを当てた最適化環境を構築しました（...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
