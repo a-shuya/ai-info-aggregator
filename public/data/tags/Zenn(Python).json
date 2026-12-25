@@ -1,8 +1,118 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-24T22:03:10.500326",
-  "total_articles": 8941,
+  "last_updated": "2026-12-25T02:30:38.134606",
+  "total_articles": 8952,
   "articles": [
+    {
+      "title": "Claude Code の危ない操作の止め方の雛形と確かめ方（設定・フック・Git での戻し方）",
+      "url": "https://zenn.dev/minoryorg/books/claude-code-safe-delegation",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T00:28:24Z",
+      "description": "Claude Code に毎日の作業を任せ始め、確認の画面を全部許可するのは怖いと感じている人のための本です。作業フォルダやホームの削除・戻せない Git・データベースを消す命令・鍵の読み取り・作業フォルダの外の書き換えを止める設定とフックを、Python を書かずに置き、効いているかを自分の PC で確かめる手順をまとめました。手に入るのは、settings.json の段階0〜3の雛形、フック...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude CodeにWordの手順の番号を相互参照に直させると、別の手順を指すことがあるのはなぜか",
+      "url": "https://zenn.dev/hochikisu/articles/897a94d495004b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T00:26:08Z",
+      "description": "Wordの手順書で、本文に書いた「手順3」のような番号を相互参照に置き換えさせると、見た目は変わらないのに、別の手順を指すことがある。 経費精算の手順書に文字で打ってある手順の番号を、Claude Codeに相互参照（文書の中のほかの箇所の番号を、Wordに出させる機能）に直してもらうことになったとしよう。 手順書には「申請の手順」「精算の手順」「差し戻されたときの手順」があり、どれも「手順1」か...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "デシジョンテーブルを16行から5行にまとめると、何を見逃すのか数えてみた",
+      "url": "https://zenn.dev/suda_worklab/articles/9051fd8519c519",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T00:21:20Z",
+      "description": "条件が4つあると、組み合わせは16通りです。デシジョンテーブルでは、結果に関係しない条件を「－」にして行をまとめ、テストを減らします。 では、まとめた分だけ、何を見逃すのでしょうか。小さな例にバグを27個仕込んで数えました。 同じ5行でも、「－」の所に実際にどの値を入れるかで、12個から22個まで変わりました。 対象読者：条件の組み合わせを、デシジョンテーブルで整理している方 この記事でわかること...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントのHTTP 402決済で「期限切れ≠未決済」を防ぐPython標準SQLite WAL実装",
+      "url": "https://zenn.dev/nyxsynth/articles/bf6f82a8292eab",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T00:18:14Z",
+      "description": "自律型AIエージェントに予算上限（Spend Cap）を設定するとき、単純に上限超えを弾くだけなら難しくありません。本当に難しいのは、エージェントがHTTP 402の支払い証明に署名した直後、レシートを受け取る前にタイムアウトやプロセスクラッシュが起きたときの処理です。 nyxsynth-mcp（外部依存ゼロのPython 3.11+ SDKおよびMCPサーバー）を公開してから、開発者コミュニティ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIで膨らんだコードを7割削った話（常駐ウィジェット開発記 #3）【Python / GTK 4】",
+      "url": "https://zenn.dev/kanso/articles/20261225-widget-reslim-247-lines-03",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T23:00:05Z",
+      "description": "第1回では status.json 1枚を画面の隅で監視する極小ウィジェット（local-agent-observer）を作り、GSK_RENDERER=cairo でメモリを 205 MiB → 71 MiB へ抑えました。第2回では Wayland での配置方針を検証し、XWayland へ逃げず Wayland ネイティブ維持と決めました。 ところが、開発の途中で AI に小改修を重ねていっ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "税理士事務所のマネーフォワード クラウド確定申告：顧問先ごとのプロフィールとMCPでの確認手順",
+      "url": "https://zenn.dev/claudedelville/articles/5564f281607e30",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T22:42:58Z",
+      "description": "マネーフォワード クラウドパートナーで顧問先がサービス別承認を行うと、担当者には「会計・確定申告」の管理者権限が付きます。管理コンソールには全権管理者として自動で追加されます。使い方ガイドに書かれているこの仕様は、事務所の側から見ると「担当者のブラウザ一つで、何十件もの顧問先を管理者として操作できる」という意味になります。 2027年の確定申告の受付は2月16日の火曜日に始まり、3月15日の月曜日...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "箱根のコースを、ほかの場所に置いてみた ― 47都道府県と海外で標高プロフィールを比べる",
+      "url": "https://zenn.dev/shibatamago_dev/articles/hakone-fabric-course-transplant",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T22:12:49Z",
+      "description": "「自分の地方でも箱根駅伝をやってたらなぁ」と思うこと、ありませんか。近くでやっていないから、選手がどれくらい大変なコースを走っているのか、正直よく分からないのです。そこで、地元版箱根駅伝をやるならこのコース、というのを探してみました。 箱根のコースは、平地が長く続いて、最後に標高887mまで登ります。この「平地→山」の形をほかの場所に置いて、標高のプロフィールがどれくらい似るか測りました。Fabr...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIが「去年のルール」で誤答しない設計：時間軸を持つ自律型 GraphRAG「Ariadne」のアーキテクチャ",
+      "url": "https://zenn.dev/ariadne_rag/articles/335cd4e75bc11c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T20:23:41Z",
+      "description": "業務規程や社内ドキュメントを対象に RAG を構築・運用していると、必ずぶつかる壁があります。それは 「ルールが改訂されたのに、AI が古い情報や新旧混在した答えを返してしまう」 という問題です。 一般的なベクトル検索ベースの RAG では、ドキュメントを更新した際に次のようなジレンマが起きます。 旧ドキュメントを残す場合：新旧のチャンクが意味的に近いため、検索時に古いルールが混入してハルシネーシ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Enigmaの暗号をPrologに解かせてみた",
+      "url": "https://zenn.dev/sat0mich1/articles/e62bfaa3f95791",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T18:43:48Z",
+      "description": "何となく疲れていたので、今日は近所のスーパーで2割引きの惣菜でも買って食べようと思っていた私は、いつもの惣菜コーナーがチキンで埋め尽くされていることに気づいた。どうやら今日はクリスマスイブだったらしい。 目当ての惣菜は見つからず、家に帰って麻婆豆腐を作っていると、友人から急に連絡が来た。クリスマスイブということで、会社でアルゴリズムの問題をみんなで解くイベントがあったそうだ。グラフ探索の問題を、同...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "12言語の静的サイトのSEOを、ビルド後にPythonだけでチェックする",
+      "url": "https://zenn.dev/saymean/articles/dde8cb0b1c4531",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T18:11:13Z",
+      "description": "個人開発で Say Mean という12言語対応のWebアプリを作っています。ページは静的HTMLとして生成しています。 言語が増えると、titleの長さやhreflangを目で確認するのは無理があります。そこで、ビルド後のHTMLを読んで問題があれば終了コード1を返すスクリプトを書きました。使うのは標準ライブラリだけです。 日本語の30文字と英語の30文字では、検索結果での見た目の長さが違います...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "osFoundryのset_statusで並列Claude Codeの衝突はどこまで防げるのか",
+      "url": "https://zenn.dev/bbt/articles/9cce79ecddb766",
+      "site": "Zenn(Python)",
+      "published": "2026-12-24T17:46:39Z",
+      "description": "外部エージェントが自分の作業状況をosFoundryに申告するツールについて、公開されている情報はこれで全部である。https://api.osfoundry.io/api/v1/external-mcp の tools/list は、トークンなしでもこう返す。 nullを許す文字列が3つ。ロックも有効期限も「確保済み」フラグもない。目的は説明文に書いてあるとおり、ぶつかる前に「ask you」し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "スクリプトから claude -p を呼んだら、次の行のコマンドを「依頼文の続き」として読まれた：stdin を3通り試した",
       "url": "https://zenn.dev/sekaitools/articles/e921609b1db29c",
