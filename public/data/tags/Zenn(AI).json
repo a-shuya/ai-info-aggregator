@@ -1,24 +1,204 @@
 {
   "site": "Zenn(AI)",
-  "last_updated": "2026-12-26T08:22:43.084987",
-  "total_articles": 17594,
+  "last_updated": "2026-12-26T15:08:39.973956",
+  "total_articles": 17608,
   "articles": [
     {
-      "title": "AIエージェント開発の教科書 — AI Agent Engineering",
-      "url": "https://zenn.dev/chameleon/books/ai-agent-engineering",
+      "title": "Claude / Cursor から PDF・Word・Excel を扱う：OmniDoc MCP & REST API 実装ガイド",
+      "url": "https://zenn.dev/omnidoc/articles/7a420448e93406",
       "site": "Zenn(AI)",
-      "published": "2026-12-26T00:44:15Z",
-      "description": "基礎原理からアーキテクチャ設計・技術選定・実装・本番運用まで。図解と評価駆動開発を重視し、最新技術を比較する。",
+      "published": "2026-12-26T12:20:26Z",
+      "description": "PDF 論文・仕様書・スキャン契約書を翻訳したり、Markdown / JSON に構造化抽出したりする作業を AI エージェントに任せると、元のレイアウトや表・数式が崩れる問題がよく起きます。 本記事では、レイアウト保持型の AI 文書翻訳・構造化抽出・オフライン対応デスクトップオフィススイートを提供する OmniDoc と、ローカル MCP サーバー（omnidoc-mcp）・REST API...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
     },
     {
-      "title": "AIの効果は、入れる前に測らないと分からない｜海外AI記事ウォッチ #4",
-      "url": "https://zenn.dev/dairab001/articles/ai-watch-2026-w52",
+      "title": "国産の LLM-jp-4.2 8B は 36GB の Mac で使えるか：20.8 tok/s、メモリ 10GB、3 回ずつ測った結果",
+      "url": "https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c",
       "site": "Zenn(AI)",
-      "published": "2026-12-26T00:43:53Z",
-      "description": "今週（2026 年 12 月 19 日〜12 月 26 日）に読んだ海外記事から 5 本を選びました。投資対効果の測り方、AI による採点の検証、学習の実行を止める条件、ABAP を書かせる実験、社内の分析エージェントの改善と、題材は離れています。どれも、AI の良し悪しを何と比べて決めるのか、その比べる相手を先に用意できているかを問う内容でした。 このシリーズは、海外の AI 関連記事を週 1 ...",
+      "published": "2026-12-26T12:06:43Z",
+      "description": "国立情報学研究所（NII）の LLM-jp-4.2 8B を、メモリ 36GB の M3 Pro の Mac で動かしました。答える前に考える thinking 版です。日本語・ツール呼び出し・コードの問いを、同じ設定で 3 回ずつ解かせました。 動くか：36GB の Mac で動きました。生成は 20.8 tok/s、サーバーの最大メモリ（max RSS）は 10.0GB です 使えるもの：字数...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Opus 5.6に規則を足すな、事情を渡せ。史上最もcensoredで、いちばん話が通じるモデルの使い方",
+      "url": "https://zenn.dev/kongyokongyo/articles/18916fa5acde6a",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T12:01:52Z",
+      "description": "リファクタリングだけ頼んだのに、バグ修正が混ざって返ってくる。ついでに書いた一言が、いつの間にか鉄の掟になっている。Opus 5.6 を使っていて、こういう目に遭ったことはないだろうか。 ところが同じモデルが、教科書的な作法から外れた相談にはあっさり乗ってくる。先日、5.5 ならまず断られていた類の相談を持ち込んだら、5.6 は先にコードを見にいき、状況を確かめたうえで賛成してきた。 規則には異様...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Devin Desktop（旧Windsurf）入門｜CascadeからDevin Localへの移行と基本を公式ドキュメントで整理",
+      "url": "https://zenn.dev/ai_lab_0358/articles/devin-desktop-intro",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T11:43:03Z",
+      "description": "3行まとめ Windsurfは2026年6月2日にDevin Desktopへ改名されました。同じIDEで、計画・料金・設定はそのまま引き継がれます エージェントの中心はCascadeではなくDevin Localです。Cascadeはレガシー扱いで、JetBrainsプラグイン向けの記録として残っています Devin LocalのモードはCode／Smart／Ask／Plan／Bypass Pe...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI エージェントに任せる操作と人が承認する操作の境界をどう決めるか",
+      "url": "https://zenn.dev/aidocs/articles/82bdc032a99ccf",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T11:01:19Z",
+      "description": "2026年12月、AI エージェントに関する発表が続きました。OpenAI はパソコンの画面を見て操作する「Skydive」を発表し、NEC は約200体の「AI社員」を統治する運用拠点を新設しました。Anthropic は社内で動くエージェントの実データを公開しています。 便利になる一方で、共通して出てくる論点は「どの操作を AI に任せ、どこで人に確認を求めるか」です。この記事では、公開されて...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "900km先から、工場の機械を動かせるか",
+      "url": "https://zenn.dev/dwdm/articles/28-iown-factory-900km",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T10:59:47Z",
+      "description": "最終更新日: 2026年12月26日 ルミの3行まとめ NTT と東芝は、900km 離れた条件でも、工場の機械を20ミリ秒以内に制御できたと発表しました その時間の半分近くは、光がファイバの中を進む時間です。ここは減らせません AI の学習や、災害のときの復旧でも、IOWN の APN を使う実験が進んでいます ルミ💅「先輩、IOWN って『すごく速い』とは聞くんですけど、結局、何に使うんですか...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2026年後半のPhysical AIをざっくり振り返る",
+      "url": "https://zenn.dev/headwaters/articles/26520265dd194f",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T10:59:06Z",
+      "description": "39秒が、6分53秒になった。 2026年12月16日、Physical Intelligenceが新しいロボット基盤モデルπ1を発表しました。同社の指標では、1つのモデルが続けられる作業の長さが、前のモデルπ0.7の39秒から約6分53秒まで延びています。 同じ12月には、Amazonが「自社のロボット基盤モデルが、本番の約500台で動いている」と発表しました。Figureは、400台のヒューマ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIの利用量は測っても、PRに載せるかは別の判断",
+      "url": "https://zenn.dev/yusuke_shiki/articles/metrics-publication-opt-in",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T10:45:52Z",
+      "description": "年末に開発ツールの運用を見直すなら、計測できる情報の種類だけでなく、その情報がどこへ行くのかも確かめておきたいところです。 AI コーディングに使ったトークン数や推定コストを PR に残せば、あとからダッシュボードで集計できます。便利な仕組みですが、計測できることと、PR を読める人にその数字を見せてよいことは別です。 12月24日にマージされた個人 OSS の spec-lane #97 では、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "デジタル庁「AI駆動開発実践ガイドブック」を読んで、実際の業務に当てはめた",
+      "url": "https://zenn.dev/shoyomayabot/articles/ds930-ai-driven-dev-guide",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T10:08:44Z",
+      "description": "2026年12月17日に、デジタル庁が「AI駆動開発実践ガイドブック（DS-930）」を公表しました。政府の情報システムを、AIコーディングエージェントを使って開発するときの考え方と実践例をまとめた文書です。PDFで96ページあります。 政府向けの文書ですが、読んでみると民間の受託開発でもそのまま使える内容が多くありました。特に後半は、AIの出力の精度を上げるための具体的なやり方が詰まっています。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに423ページの比較サイトを作らせて、レビューで見つけた事故と、止め方",
+      "url": "https://zenn.dev/ai_banzuke/articles/fef39fe46920e4",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T09:50:59Z",
+      "description": "AIツール120件・291プランを比べるサイトを、AIエージェントに作らせて運用しています。ページ数は最大で423ページまで増えました。コードは動きます。デプロイも通ります。表示も崩れません。 それでも事故は起きました。しかも全部、「エラーが出る」型ではなく、「正常に表示されているのに中身が間違っている」型でした。 この記事は、実際に起きた事故5件と、レビューで効いた止め方・効かなかった止め方の記...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントに仕事を任せると手戻りが増える理由と「指示書の型」",
+      "url": "https://zenn.dev/manga_kanri_lab/articles/f3fca194de3ad4",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T09:50:45Z",
+      "description": "指示が曖昧で、AIが勝手に範囲を広げる 例：「サイトを改善して」とだけ頼むと、頼んでいないページまで書き換え、頼んでいない判断（価格変更、公開設定）まで進めてしまう。 前回の文脈が引き継がれず、同じ判断を何度もやり直す 例：先週決めた表記ルールを、別セッションのAIが知らずに別の表記で登録し、後から全件修正になる。 「できました」を検証せずに次へ進み、誤りが積み上がる 例：100件処理したと報告さ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMの返答を要素IDで構造化する",
+      "url": "https://zenn.dev/sohohold/articles/llm-response-element-ids",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T09:47:19Z",
+      "description": "LLMの長い返答に対して「2つ目のコードブロックの3行目」「さっきの案の後半」と言葉で場所を指定するのは面倒ですし、LLMが別の箇所と取り違えることもよくあります。 もうひとつ厄介なのが、ログや検索で確認した事実とモデルの推測が同じトーンで混ざることです。特に日本語は述語が文末に来るため、断定なのか推量なのかが最後まで読まないと分かりません。たとえば「原因は外部APIを呼ぶ http.Client...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MCP不要でWeb版AIからObsidian LLM Wikiを更新する：Myers Diff・CAS衝突検知・分割ZIP解析の実装",
+      "url": "https://zenn.dev/jackiejlzw/articles/057d653e726e89",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T09:37:36Z",
+      "description": "今年に入ってから、Andrej Karpathy氏が提唱した「LLM Wiki（会話や資料を静的なMarkdown知識ベースへ継続的にコンパイルしていく手法）」をObsidianで組む記事をZennやQiitaでもよく見かけるようになりました。 ただ、公開されている実装の大半は「Claude Code + ローカルCLI」や「MCPサーバー常駐」を前提にしています。普段ブラウザ版のChatGPT・...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2026年、AIを使ってどんなバリューを出せたのか。自分の頼み方も振り返ってみた",
+      "url": "https://zenn.dev/timetree/articles/ad24bed9a6f055",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T09:36:36Z",
+      "description": "こんにちは。TimeTreeの伊藤です。 この記事は TimeTree Advent Calendar 2026 の25日目の記事です🎄 昨年のAdvent Calendarでは、データ処理におけるGeminiとClaudeの使い分けについて書きました。 今年は仕事でも個人開発でも、Cursor、Claude Code、Codex、Antigravityと色々なツールを使ってきました。振り返ってみ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI の見張りに抜け道ができていた話。原因はたった2文字の「OR」だった",
+      "url": "https://zenn.dev/aiworkcanvas/articles/stop-rules-before-allow-rules",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T09:25:27Z",
+      "description": "私の Claude Code には、コマンドを打つ直前に危ない物を止める、小さな見張りが付いています。私はコードが読めないので、作ったのも直したのも Claude Code です。 その見張りに、抜け道がありました。「OR」が「for」の中の「or」に当たって、危ない命令でも通る状態になっていたんです。 先に結論を書いてしまいます。止めるルールは、通すルールより先に見る。 見張りを自分で作っている...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ExcalidrawでAIと協働して手触り感のある図を描こう",
+      "url": "https://zenn.dev/northward/articles/hand-drawn-diagrams-with-excalidraw",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T09:00:05Z",
+      "description": "ブログなどでちょっとした図を描きたいとき、Mermaidがよく使われます。Mermaidは記法が簡単で便利なツールですが、どうしても堅い見た目になってしまいます。 そこでExcalidrawとcoleam00/excalidraw-diagram-skillを使うことで、以下のような手触り感のある図を簡単に作ることができます。 プロジェクトの進み方のイメージ図 3層クライアントサーバシステム構成の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "QAのAIエージェントエンジニアリングの理想と現実 ～制約ごとのプラクティスについて～",
+      "url": "https://zenn.dev/barus_qa/articles/8a10b397cb1789",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T09:00:05Z",
+      "description": "この記事は「Agile and DevOps Transformation Stories in Wingarc1st Advent Calendar 2026」の20日目(の予定だった)の記事です。 コンチュワ、ウイングアーク１ｓｔ株式会社、ソフトウェアプロセス＆品質改善部（SPQI部）のbarus(バルス)です。 今回は試験的にZennから投稿しています。 皆さんは今年1年どんな年だったでしょ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Enterprise AI Agent Adoption in 2026: Funding, Architecture & ROI",
+      "url": "https://zenn.dev/gnfunding/articles/79b4b4867017e3",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T08:53:30Z",
+      "description": "Software engineering and operations teams spent 2024 and 2025 experimenting with chat interfaces wrapped around large language models. In 2026, enterprise budgets have moved to multi-step AI agents th...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Sonnet 5.6のhighは、Opus 5.6が40回見逃したバグを5回とも見つけた：仕込んだ8個のバグで再計測",
+      "url": "https://zenn.dev/matt_cheegyuu/articles/721aac1d31b0d0",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T08:47:34Z",
+      "description": "この記事はAIアシスタントの手を借りて書いています。コードと数字はリポジトリの内容で、1つずつ照合しました。 12月21日にClaude Opus 5.6とSonnet 5.6が出ました。Sonnet 5.6はclaude.aiの無料プランの標準モデルです。先日、Opus 5.6と5.5を「8個のバグを仕込んだPythonファイル」で比べました（Qiitaの記事）。今回は同じファイル・同じプロンプ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "site": "Zenn(AI)",
+      "published": "2026-12-26T08:42:17Z",
+      "description": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -84,41 +264,11 @@
       "image_url": ""
     },
     {
-      "title": "Claude Code の rm を止めるフックが、git commit まで止めていませんか",
-      "url": "https://zenn.dev/uzunaru/articles/claude-code-rm-hook-git-commit",
-      "site": "Zenn(AI)",
-      "published": "2026-12-25T22:59:48Z",
-      "description": "結論：見るのは「rm という文字があるか」ではなく、「実行するコマンドの先頭が rm か」です。 この記事で分かることは、3つです。 文字の一致で止めると、何が起きるか 54行の、動くフック 入れた後に、必ずやる確認 ファイルだけ欲しい人は、GitHub に置いてあります（無料、MIT ライセンス）： 対象は、Claude Code を使っていて、AI にファイルを消されるのが心配な人です。Pyt...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "第十二弾　Bee Admin 開発記録 （完結編）",
       "url": "https://zenn.dev/narasuzume/articles/738648389c01f2",
       "site": "Zenn(AI)",
       "published": "2026-12-25T22:59:39Z",
       "description": "AIを作るのではなく、AIを使う組織を作る AIの進化によって、個人の制作能力は飛躍的に向上しました。 しかし、個人の能力が向上することと、組織全体の活動能力が向上することは別の問題です。 AIに長けた一人の作業者に仕事が集中するのであれば、組織としての課題は解決されていません。 Bee Adminの開発目的は、個人が得たAIの恩恵を、組織全体の活動能力の向上につなげることにあります。 三階層のP...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "確定事実（補助輪）を剥がしたら何が割れたか ── 主要10モデル・1,380コール対照で見えた「牌理断層」とV字崩壊",
-      "url": "https://zenn.dev/sinonomelab202/articles/0db6bbb490f9b4",
-      "site": "Zenn(AI)",
-      "published": "2026-12-25T22:45:11Z",
-      "description": "※麻雀のルールを知らなくても読める構成です。 本稿は、第6弾で設計した「4ブロック評価基準」を OpenAI・Anthropic・Google・Mistral の主要10モデルへ実際に投入し、「計算エンジンの確定事実（補助輪）を渡した条件（alpha）」と「生盤面だけで考えさせた条件（beta）」を計1,380コールで完全対照した実測レポートです。 第6弾では、単一の勝率や正解率を捨てて「正気の床...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Google Cloud公式Antigravity 3層メモリ記事に震えた：個人開発で辿り着いた「壊れないAI協働設計」が同じだった話",
-      "url": "https://zenn.dev/nexdoor_works/articles/antigravity-3tier-memory-nexdoor-field-report",
-      "site": "Zenn(AI)",
-      "published": "2026-12-25T21:59:12Z",
-      "description": "2026年12月24日、Google Cloud Japan Advent Calendar 2026（24日目）に公開された記事を読み、思わず画面の前で手が止まりました。 AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計 「セッションをまたぐと暗黙知が消える」「ルールを1ファイルに追記し続けるとコンテキスト劣化（...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -189,16 +339,6 @@
       "site": "Zenn(AI)",
       "published": "2026-12-25T16:36:15Z",
       "description": "『攻殻機動隊』のタチコマが好きで、自分の端末の中でタチコマがわちゃわちゃしていて、話しかけると応えてくれたり、困ったときに手を貸してくれたりしたらいいな、と以前から思っていました。 そこで、まずはiPhoneとiPadのSafariで、好きなキャラクターを動かせるアプリを作りました。名前はAIボコ（AI Boko）です。Webページの上を歩き回り、掴んだり投げたりして遊べます。性格や話し方を設定す...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第2回 ― AIに渡せる情報は、日本の法律が物差し",
-      "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02",
-      "site": "Zenn(AI)",
-      "published": "2026-12-25T16:25:08Z",
-      "description": "不具合を急いで直したいとき、設計書やデータを、そのまま AI に貼り付けていないでしょうか。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)から、AI に渡してよい情報の決め方を読みます。全6回で読む動画シリーズの、第2回をまとめたものです。 デジタル庁の公式の記事ではありません。個人が資料を読んで、まとめたものです。法律の説明は資料の内容の...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

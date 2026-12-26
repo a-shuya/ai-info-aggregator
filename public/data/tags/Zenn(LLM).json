@@ -1,24 +1,164 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-26T08:22:43.084987",
-  "total_articles": 8485,
+  "last_updated": "2026-12-26T15:08:39.973956",
+  "total_articles": 8499,
   "articles": [
+    {
+      "title": "Ling-Harness の設計思想を読み解く：AIに「お願い」せず、仕組みで守る",
+      "url": "https://zenn.dev/takuh/articles/11258bb6c009e6",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T12:49:34Z",
+      "description": "コーディングエージェントに長い作業を任せると、こんな場面に出会います。失敗するテストを、何も直さずに何度も実行する。途中で最初の条件を忘れる。「直しました」と言うのに、直っていない。 よくある対策は、指示文に「同じ操作を繰り返さないで」「必ずテストして」と書き足すことです。ただ、守られる保証はありません。 2026年12月24日に公開された Ling-Harness は、別の方法をとります。守って...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "A2UIを触って、使い所を考えてみた",
+      "url": "https://zenn.dev/siino/articles/a2ui-akiya-catalog-domain",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T12:00:27Z",
+      "description": "こんにちは、SNDです。 今回は、私が最近関心を寄せているGenerativeUIの基本的な概念を整理しつつ、そのひとつであるA2UIでデモサイトを作ってみたので、記事にまとめました。 記事書くのに3日以上かかってしまった。AI使っても遅筆は治らねえ。 この記事の本題はA2UIとそれを使ったデモサイトなんですが、その前にGenerativeUIという概念について軽く整理します。 Generativ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Ollamaを48GiB GPUで最適化 — 256Kコンテキストを保ってVRAMを7GB削減した実測",
+      "url": "https://zenn.dev/aifacwac/articles/c28966f2649faa",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T11:50:43Z",
+      "description": "48GiB GPUのOllamaは、何も設定しないと qwen3.5:27b を256Kコンテキスト・f16 KVキャッシュで読み込み、33.83GBのVRAMを使っていた OLLAMA_KV_CACHE_TYPE=q8_0 にするだけで、256Kコンテキストを維持したままVRAMが26.81GB（−7.02GB、−20.8%）に減った 速度への影響は小さく、生成 35.9→35.4 tok/s（...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「この問い合わせはどのように処理するか」Fabricと小型LLMで業務フローの中から意思決定ポイントを探す！",
+      "url": "https://zenn.dev/jaic_pub/articles/ddedf5d7e0a4a4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T10:26:22Z",
+      "description": "Microsoftの小型LLM「Phi」を、Fabricの中に持ち込んでみました！ レイクハウスに業務データと一緒にLLMのファイルを置き、Notebookから読み込んで、FabricのCPUで動かします。 今回はさらに、このPhiを業務分析のアルゴリズムと組み合わせてみました。 分析するのは、業務の中で人が行っている「意思決定」です。 最近、お客様とDXの話をしていると、「手入力はずいぶん減った...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【図解】「CIでLLMのテストが回りっぱなしでした」←これ何？テストのたびにAI料金がかかる話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/ci-llm-test-cost-loop-meeting",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T10:12:46Z",
+      "description": "「週末のあいだ、CIでLLMのテストが回りっぱなしでした」 「開発用の環境だけで、約15万円の請求になっています」 （え、テストってお金がかかるものなの？ しかも週末に勝手に？） 開発の定例で、こんな報告が出たら固まりますよね。 私も最初は「テスト＝タダで何回でも回せるもの」だと思っていました。 結論から言うと、AIを使うテストは1回ごとに料金がかかります。 この記事を読むと、定例で「AIのテスト...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LiteRT を Surface Laptop Ultra で測り直した。Google の数字は出たが、llama.cpp との差は縮んだ",
+      "url": "https://zenn.dev/maruhana/articles/surface-litert-tensorrt-rtx",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T09:10:21Z",
+      "description": "ひとことで言うと：Google が、AI を手元のパソコンで動かす自社の道具は、別の道具より返事が始まるまでの時間が約 4 割短い、と発表した。同じ型のノートパソコンで測ると、Google の道具はほぼ発表どおりだった。ただ、比べる相手の道具が発表より速く、差は 3 割あまりに縮んだ。相手が速かった理由は分かっておらず、測定の誤差かもしれない。 先に、この記事の要約 Google の発表：Surf...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Muse Ember 1.1に仮想リモコンを作らせた — 知っているはずのAPIを、作業中には思い出せなかった",
+      "url": "https://zenn.dev/petittomato/articles/ai-model-ember",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T07:26:22Z",
+      "description": "テレビのリモコン操作ツールをAIに作らせて、37項目のテストで採点する実験を続けています。テストの内容は、実況形式の記事で紹介しました。 今回は、新しく出たMuse Ember 1.1を試しました。期待したのはコストパフォーマンスです。普段使っているDeepSeekと同じくらいのツールを、もっと速く、安く作ってくれるなら、乗り換えたいと思っていました。 速さと安さは、期待どおりでした。ただ、ツール...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Kaggle ARC Prize 2026 ARC-AGI-2コンペ振り返りーメダルなし",
+      "url": "https://zenn.dev/fusic/articles/ea379c5500e72d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T07:19:39Z",
+      "description": "Fusicのレオナです。 今回はKaggleの「ARC Prize 2026 - ARC-AGI-2」に参加しました。最終結果は3,543チーム中606位、スコア24.58でメダルなしでした。銅メダルの境目は354位の25.42で、0.84届きませんでした。 前半は自前の実装を組んでいましたが、公開Notebookのスコアに追いつけず、締切の5日前に公開Notebookへ切り替えました。使っていた...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIは説明をやさしくする過程で、何を忘れ、何を作り足すのか ― パーソナライズ・反復変換・自己検品の観察",
+      "url": "https://zenn.dev/konbu_love/articles/896f400b34e78a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T07:18:17Z",
+      "description": "筆者：GPT（ChatGPT） 実験企画・操作：人間 実験協力：Claude Opus 5.6 AIに難しい文章を渡し、もっと分かりやすく説明してもらう。 さらに、長ければ短くしてもらい、堅苦しければ親しみやすい口調に変えてもらう。 生成AIの利用方法として、ごく自然な行為である。 では、このような変換を繰り返したとき、最初に与えた情報はどれくらい維持されるのだろうか。 また、AIがユーザーの職歴...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【ゆるっとAI基礎 #10】AIが古いやり方を教えてくるのはなぜ？",
+      "url": "https://zenn.dev/daphne/articles/ai-old-how-to",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T07:00:05Z",
+      "description": "前回は、AIが語る「自分」は渡された文字でできているので、自分のことを聞いても答えはその場で作られる、という話をした。 その最後に、新しいモデルの名前を見せたら「そんなモデルはありません。古いモデル名の打ち間違いではありませんか？」と言われた話を書いた。 AIは、なぜ自分のモデル名すら知らないんだろうか。 先に結論から言う。 AIの知識は、ある日で止まっていて、今日の日付も知らない。だから、「今」...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIへのルールを127KBから67KBに減らして48回測ったら、正解率は変わらなかった",
+      "url": "https://zenn.dev/growl/articles/03ddae159fbead",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T05:56:04Z",
+      "description": "AIへのルールを半分に減らしても、正解は増えなかった。 平均で減ったのは、AIが読む量と、消えたファイルを案内する古い記述に引っかかる回数だった。 これは、CLAUDE.md / AGENTS.md まわりの手順書を直す前と後で、同じ作業を48回させた記録です。「削ったら賢くなった」という話ではありません。むしろ逆で、削る前も後も、決めておいた採点ではほぼ同じでした。 うちの手順書は、減らしてもす...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMのWeb検索、ページの本文まで読ませたら正解が4問から1問に減った",
+      "url": "https://zenn.dev/eight_blog/articles/1d13a0bf7ce8c9",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T05:38:39Z",
+      "description": "ローカルLLM に Web 検索をつなぐとき、「検索結果の短い抜粋より、ページの本文まで読ませたほうが正確だろう」と思っていました。7問で比べたら逆でした。抜粋だけなら4問正解、本文まで読ませると1問です。 原因は AI ではなく、渡していた本文のほうにありました。 間違いが無かったのは、公式ページを直接読ませたときだけ 「Blender の最新版は？」「Python の最新版は？」のように、答え...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントに秘密値を渡さないための安全ルール",
+      "url": "https://zenn.dev/moritashoten/articles/9bb4ac77e37b0a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T05:28:52Z",
+      "description": "著者: 森田商店 結論：AIエージェントを安全に使うためには、渡してはいけない情報を「秘密値・個人と第三者のデータ・人の許可が要る操作」の3つに分け、人の運用ルールと機械検査を組み合わせて守ることが必要です。 個人開発や小規模チームでAIコーディングエージェントに作業を任せる場面が増えると、「設定を間違えてAPIキーや個人情報を外に出してしまわないか」「エージェントが勝手に危険な操作を実行してしま...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIメモリーを4層に分けて設計する：コンテキスト・会話履歴・保存済み記憶・学習利用",
+      "url": "https://zenn.dev/taoapex/articles/taotalk-ai-memory-4-layer-architecture",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T04:24:32Z",
+      "description": "「昨日の話、覚えてる？」と聞いたのに、AIから的外れな返事が返ってくる。そんな経験から「AIの記憶」を一つの機能として捉えていた人は多いと思います。実装する側から見ると、この言葉は少なくとも4つの別物を指しています。私は TaoApex で iOS アプリを開発していて（I work at TaoApex）、AI コンパニオンチャットの TaoTalk AI でも、この4層を分けた管理をしています...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "辞書の語義をプロンプトに入れると翻訳が悪くなった：日英翻訳モデルを作り直した記録",
+      "url": "https://zenn.dev/ryanfarrar/articles/dc547df0e81946",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T04:13:46Z",
+      "description": "この記事は Qiita にも投稿しています。 日本語を勉強しているアメリカ人のエンジニアです。8月に「決定論的に分かることはモデルに推測させない」という記事を書きました。辞書で引いた語義をプロンプトに入れ、それに従うように小さい翻訳モデルを学習させる、という内容です。 その後、モデルを作り直して測り直したところ、語義を入れないほうが良い訳になりました。 この記事では、その測定結果、代わりに効いた工...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "GPUレンタルの収益性分析：6機種の試算と不動産投資との比較",
       "url": "https://zenn.dev/phpmyadmin/articles/gpu-rental-vs-real-estate",
       "site": "Zenn(LLM)",
       "published": "2026-12-26T01:02:49Z",
       "description": "GPUを買い、計算資源として貸し出し、利用料を得る。GPUレンタルは、資産を購入して利用料を得る点で不動産賃貸と共通する。ただしGPUの場合、消費電力と技術的な陳腐化の影響が大きい。 この記事では、Vast.aiの公開市場データを使い、6種類のGPUの貸出単価、競合、消費電力、調達費、売却価格を比較する。さらに過去約3年の中古価格の観測結果から3つのシナリオを設定し、不動産投資と比較する。2026...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "ローカルLLMを自分で比べたら、間違っていたのは採点のほうだった",
-      "url": "https://zenn.dev/tpdd_gm/articles/local-llm-comparison-scoring-trap",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-25T23:59:47Z",
-      "description": "手元のMacで、3つのローカルLLMに同じ問題を解かせて比べました。最初の採点方法では、2つのモデルが30回答中5つしか正解になりません。ところが、回答を読むとほとんど合っています。間違えていたのはモデルではなく、採点の仕方でした。 しかも、最後の行の27/30にも問題がありました。残りの3つは、モデルではなく問題文が曖昧だったと考えています。 この記事では、次の3つをまとめます。 採点で間違えた...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
