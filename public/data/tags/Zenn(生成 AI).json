@@ -1,14 +1,64 @@
 {
   "site": "Zenn(生成 AI)",
-  "last_updated": "2026-12-26T19:25:44.111862",
-  "total_articles": 6001,
+  "last_updated": "2026-12-26T22:57:40.512934",
+  "total_articles": 6004,
   "articles": [
     {
-      "title": "AI エージェントに任せる操作と人が承認する操作の境界をどう決めるか",
-      "url": "https://zenn.dev/aidocs/articles/82bdc032a99ccf",
+      "title": "AI返信下書きの根拠を追跡する、FAQ出典レジストリの設計",
+      "url": "https://zenn.dev/miraigent/articles/ai-reply-source-registry",
       "site": "Zenn(生成 AI)",
-      "published": "2026-12-26T11:01:19Z",
-      "description": "2026年12月、AI エージェントに関する発表が続きました。OpenAI はパソコンの画面を見て操作する「Skydive」を発表し、NEC は約200体の「AI社員」を統治する運用拠点を新設しました。Anthropic は社内で動くエージェントの実データを公開しています。 便利になる一方で、共通して出てくる論点は「どの操作を AI に任せ、どこで人に確認を求めるか」です。この記事では、公開されて...",
+      "published": "2026-12-26T20:33:29Z",
+      "description": "AIに問い合わせ返信の下書きを作らせても、「この案内は、どのFAQのどの版を根拠にしたのか」が分からなければ、人間は毎回すべてを調べ直すことになります。FAQが更新された後も古い回答を使い続ける危険があります。 この記事では、問い合わせ対応にAI返信下書きを導入する小規模チーム向けに、承認済みの出典だけをAIへ渡し、下書きと出典IDを一緒に残す最小構成を紹介します。完成形は、担当者が回答文だけでな...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "WordPressをやめて、AIを替えても使い続けられるブログを作った",
+      "url": "https://zenn.dev/arumi_works/articles/arumi-blog-skill",
+      "site": "Zenn(生成 AI)",
+      "published": "2026-12-26T18:45:30Z",
+      "description": "WordPressのためだけに、サーバー代を払い続ける必要はあるのか。そう考えたのがきっかけで、WordPressを使わない静的ブログの仕組み「arumi-blog」を作りました。 私はコードが書けません。コードは生成AIに書いてもらいました。AIに読ませて使う Agent Skills の形で、MITライセンスで公開しています。 このスキルで作ったブログは、スキルを消しても動きます。 Claud...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIどうしのレビューで不具合はどこまで減るか：ブラウザゲーム7条件の比較で17件→2件",
+      "url": "https://zenn.dev/localai_lab/articles/ai-review-chain-browser-game",
+      "site": "Zenn(生成 AI)",
+      "published": "2026-12-26T17:47:48Z",
+      "description": "AIが書いたコードをAIにレビューさせると、完成度はどこまで上がるのか。 出発点は、Claudeに1回作らせたブラウザゲーム。レビュー役のAIが指摘し、作り手のClaudeが直す1回ぶんを「1段」と数え、レビューなし1版、1段4版、2段2版の7条件を比べました。 ものさしは、100点満点の評価表と、確認した不具合17件の一覧（台帳）。 この記事は、ブログの本編を短くまとめた要約版です。本編へのリン...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "なぜ、AIは出木杉くんを救う一方で、のび太を救わないのか？",
+      "url": "https://zenn.dev/pdfractal/articles/8501036bfd81fb",
+      "site": "Zenn(生成 AI)",
+      "published": "2026-12-26T16:52:18Z",
+      "description": "『ドラえもん』の世界では、最もドラえもんを必要としているのはのび太です。勉強も運動も得意ではないのび太を、ひみつ道具が助けてくれます。ところが、現実に登場したAIは、自分で課題を決めて取り組む場面において、むしろ出木杉くんのような人間に大きな恩恵を与えます。この現象は、単に頭のいい人ほどAIを使いこなせるという説明だけでは不十分です。もっと根本的な違いは、両者が何を実現したいのか、そして、その実現...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "一般的なPCで使うローカルLLMはどれがいい？ 11モデルを比べたら、やっぱGemma 4かな",
+      "url": "https://zenn.dev/onecarat_tech/articles/cfe716871dedd6",
+      "site": "Zenn(生成 AI)",
+      "published": "2026-12-26T16:48:10Z",
+      "description": "一般的なPCでローカルLLM(自分のPCで動かすAI)を使うなら、どのモデルがいいのか。 先に答えを書きます。 Gemma 4がおすすめです。 迷ったら、まずは「Gemma 4 E4B」。もっと軽くしたいなら、弟分の「Gemma 4 E2B」です。 私は、自作の「OnecaratEditor Core」のメインのローカルAIにもGemma 4を選んでいます。とはいえ、「私が使っているから」では、お...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Langfuse に記録が届かない：廃止された受け口から OpenTelemetry に移した記録",
+      "url": "https://zenn.dev/takahkok0812/articles/3e6d3e5efc6042",
+      "site": "Zenn(生成 AI)",
+      "published": "2026-12-26T14:18:48Z",
+      "description": "社内マニュアルに根拠つきで答えるAIチャット（RAG）に、質問ごとの記録を付けました。どの区切りが何点で取れて、AIが何を答えたかを後から追うためで、記録先は Langfuse のクラウド版です。 ところが、本番で質問しても、Langfuse に記録が1件も出てきません。調べると、送り先の /api/public/ingestion が410を返していました。この受け口での trace の受け付け...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -19,26 +69,6 @@
       "site": "Zenn(生成 AI)",
       "published": "2026-12-26T10:51:07Z",
       "description": "2026年12月24日、「Anthropicが85万キロの本を購入」という話題が中国のWeiboで検索1位になりました。安全を掲げるAI企業が、なぜ本を大量購入し、背表紙を切り落としてスキャンし、原本を破棄するのか。これはパフォーマンスではなく、データ・法律・コストが駆動する工業的なオペレーションです。 韓国出版文化協会の調査（2026年12月23日公表）では121社中28社（23.1%）が大量注...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "デジタル庁「AI駆動開発実践ガイドブック」を読んで、実際の業務に当てはめた",
-      "url": "https://zenn.dev/shoyomayabot/articles/ds930-ai-driven-dev-guide",
-      "site": "Zenn(生成 AI)",
-      "published": "2026-12-26T10:08:44Z",
-      "description": "2026年12月17日に、デジタル庁が「AI駆動開発実践ガイドブック（DS-930）」を公表しました。政府の情報システムを、AIコーディングエージェントを使って開発するときの考え方と実践例をまとめた文書です。PDFで96ページあります。 政府向けの文書ですが、読んでみると民間の受託開発でもそのまま使える内容が多くありました。特に後半は、AIの出力の精度を上げるための具体的なやり方が詰まっています。...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIに423ページの比較サイトを作らせて、レビューで見つけた事故と、止め方",
-      "url": "https://zenn.dev/ai_banzuke/articles/fef39fe46920e4",
-      "site": "Zenn(生成 AI)",
-      "published": "2026-12-26T09:50:59Z",
-      "description": "AIツール120件・291プランを比べるサイトを、AIエージェントに作らせて運用しています。ページ数は最大で423ページまで増えました。コードは動きます。デプロイも通ります。表示も崩れません。 それでも事故は起きました。しかも全部、「エラーが出る」型ではなく、「正常に表示されているのに中身が間違っている」型でした。 この記事は、実際に起きた事故5件と、レビューで効いた止め方・効かなかった止め方の記...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
