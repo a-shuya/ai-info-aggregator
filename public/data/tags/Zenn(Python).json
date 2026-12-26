@@ -1,8 +1,188 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-26T01:51:50.688425",
-  "total_articles": 8967,
+  "last_updated": "2026-12-26T08:22:43.084987",
+  "total_articles": 8985,
   "articles": [
+    {
+      "title": "Python の検査スクリプトが、git の worktree の中では PHP を1本も数えていなかった",
+      "url": "https://zenn.dev/container_cms/articles/check-script-worktree-zero-files",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T05:00:14Z",
+      "description": "コミットの前に流している自作の検査スクリプトが、git の worktree の中では対象の PHP を0本にしたまま、何のエラーも出さずに終わる作りでした。 表示されるのは「基準より減りました」で、基準の数を下げるコマンドまで案内されます。 原因は、除外フォルダの判定を絶対パスで行っていたことでした。 ルートからの相対パスに変えて直しています。 自社の PHP CMS では、書き方の約束から外れ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIの危ない操作を過去2万件で検証",
+      "url": "https://zenn.dev/hitori_pm/articles/06328e542593d8",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T04:21:54Z",
+      "description": "Claude Codeにファイルを上書きさせて、原本と写しが両方とも0バイトになったことがあります。CLAUDE.md に書いていた操作ルールを短くするにあたって、同じ失敗をどう防ぐか考えました。 そこで使ったのが PreToolUse フックです。Claude Codeがツールを実行する前に呼ばれ、条件に当たる操作を止められます。導入する前に、過去のコマンド20,540件に判定を当てました。以前...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Amazon の入金確認を Claude Code に任せる｜支払い明細・取引CSV・決済レポートの突き合わせ方",
+      "url": "https://zenn.dev/hmy_datalab/articles/claude-code-amazon-payout-check",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T04:09:38Z",
+      "description": "Amazon で売っていると、だいたい2週間ごとに入金があります。その入金額が、手元の売上の数字と合っているかを確かめる作業は、毎回同じ手順なのに意外と時間がかかります。 この記事では、次の3つを書きます。 入金の確認で使う3つの資料と、それぞれに何が載っているか 数字がずれやすい所と、突き合わせの式 この作業を Claude Code に任せるときの渡し方 数字の例はすべて架空です。画面や列の名...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Soccermaticsで学ぶサッカーデータ分析 第11回｜試合結果を予測し、実際の結果と比べてみた",
+      "url": "https://zenn.dev/winuim/articles/soccermatics-11-prediction",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T03:00:05Z",
+      "description": "前回はドイツ対日本で実際に打ったシュートの xG を使って、何度も得点を抽選しました。そこで気になったのが、まだシュートが1本も打たれていない試合なら、平均得点をどう決めたらいいのかということです。 今回は2022年男子ワールドカップの第2節が終わったところで時計を止めて、日本対スペインを含む第3節の16試合を予測してみました。 Soccermatics の予測の章では、同じ強さを仮定してシーズン...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "建築設備設計の定型作業を、AIとPythonにどこまで任せられるか",
+      "url": "https://zenn.dev/hitomi_mep/articles/mep-design-ai-python-summary",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T02:58:26Z",
+      "description": "建築設備の設計をしています。空調と衛生の設計、省エネ計算、機器選定、積算までを担当しています。これまで、図面を読む・数量を出す・自動化する、という流れで記事を書いてきました。この記事では、そのまとめとして、どの作業をAIやPythonに任せられそうか、いまの私の考えを書きます。 これから出す記事もあります。 書きながら気づいたのは、作業を3つに分けると考えやすいということです。 毎回同じ答えが要る...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Windows×WSL2で動かすNVIDIA NOCA Lite実践ガイド（WorkSpaces・VDI 6倍速GUI自動化）",
+      "url": "https://zenn.dev/cerezohack/books/4a0ff7909d3890",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T02:44:51Z",
+      "description": "LLM APIキー不要のNVIDIA NOCA Lite（v0.0.1）をWindows 11＋WSL2＋Docker Desktopで動かす5大地雷回避から、UI Automation非対応のAmazon WorkSpaces/VDIを安全に認証除外記録し、POST /actionsバッチで約6倍速リプレイする設計・コードまで一冊に凝縮（冒頭2章無料）。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Bilingual Hreflang and Canonical Link Verification (2026-12-26 #569):",
+      "url": "https://zenn.dev/drtaivietnam/articles/0f29dd05cca07b",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T02:43:04Z",
+      "description": "Engineering log #569 on Dec 26, 2026 explains how we test static JSON-LD in Python. We use the bilingual medical site at drtaivietnam.com as a real production example. Each page compiles to clean stat...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "HTTP 402課金するAIエージェントの負荷テストで踏んだSQLiteマルチスレッドの罠とWAL対策",
+      "url": "https://zenn.dev/nyxsynth/articles/7fff5dfcad2687",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T02:39:26Z",
+      "description": "Pythonの標準 sqlite3 でAIエージェント向けのウォレットや課金状態管理を書くと、シングルスレッドのユニットテストはすべて綺麗に通ります。WALモードも有効にして、BEGIN IMMEDIATE も書いているので一見すると問題なさそうに見えます。 ところが、そのSDKを実際のマルチスレッドHTTPサーバ（ThreadingHTTPServer や FastAPI / Flask のスレ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "整数の平方根で `math.sqrt()` と `math.isqrt()` が食い違う理由",
+      "url": "https://zenn.dev/jinno_ai/articles/python-isqrt-integer-boundary",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T02:05:38Z",
+      "description": "整数 n が平方数より1小さいとき、平方根の床は平方数の根より1小さい値になります。ところが、math.floor(math.sqrt(n)) では、その平方数の根が返ることがあります。 CPython 3.13.14 では次の出力になります。 n は k² より1小さい整数です。正確な平方根は k より少し小さいので、整数としての平方根の床は k - 1 です。 n は float に変換した値...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "処理済みリストを300件で切ったら、同じ通知が何度も来た。並べ替えを直した翌日に、また来た",
+      "url": "https://zenn.dev/kentaro_tak/articles/processed-list-trim-duplicate-notifications",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T02:05:33Z",
+      "description": "自分用の見張りツールが失敗したとき、その原因をAI（claude -p）に判定させて、Slackに投稿する定期処理を動かしている。10分ごとに起きて、まだ判定していない失敗だけを処理する（ほかに何を自動化しているかは個人ブログにまとめている）。 「まだ判定していない」を見分けるために、判定した件をJSONに記録している。ファイルが太り続けないように、300件を超えたら古いものから落とす。よくある作...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI集計、総計が合っていても内訳が逆だった——CSVから独立して検算する方法",
+      "url": "https://zenn.dev/riselab_digital/articles/0280a5e6b628f8",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T01:35:24Z",
+      "description": "AIにCSVを集計してもらった後、総計だけを確認して終わると、内訳の取り違えを見逃すことがあります。 総計は一致していますが、2つの部門の値は逆です。これは架空の例であり、特定のAI製品の評価ではありません。 生成元のAIと独立に保持したCSVを正本とし、部門ごとの件数と数量合計を照合します。元CSVそのものの正しさ、部門や単位の定義は別途確認する前提です。 次を source.csv としてUT...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "手数料負けSELLを止めるまで — exit_reasonを唯一の判断根拠にした設計と段階導入",
+      "url": "https://zenn.dev/ponfreelance/articles/cryptbot-zenn-2026-12-01-sell-exit-reaso-b18557eb",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T01:30:25Z",
+      "description": "AutoTrader (FastAPI × React Native Expo 製) の自動売買botで、戦略シグナルによる SELL が手数料負けで確定してしまう問題を、exit_reason を唯一の判断根拠にして解決した設計の話を整理する。制約は「BOT は毎分回る」「個人運用でレビュー体制を厚くできない」「既存の安全装置 (日次損失・ドローダウン・連敗・緊急停止) を壊したくない」の3つ。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "1から学習した日本語LLM edama-petit を RTX 4090 で動かして分かった、向く仕事と向かない仕事",
+      "url": "https://zenn.dev/yellowback/articles/edama-petit-llamacpp-rtx4090",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T01:15:26Z",
+      "description": "2026年12月21日、Third Intelligence が edama-petit-0.1 を公開しました。日本語と英語を中心に、1から学習した LLM です。ライセンスは Apache 2.0 で、公式の GGUF もあります。 RTX 4090 1枚の llama.cpp で動かし、社内の記事要約・分類システムで使っている Muse Glimmer 1.5 30B（4bit）と比べました...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DemucsでCPUから声を抽出する方法、30秒音声の処理時間とポーリング設計",
+      "url": "https://zenn.dev/orca_forge/articles/demucs-cpu-extract-voice-from-bgm",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T01:00:44Z",
+      "description": "📝 この記事は forge.workstyle.tech に掲載した記事の転載です。 画面の部品にポーリングを置くと、別のツールへ切り替えたときに部品が外れ、ジョブの状態確認も止まります。分離処理がサーバーで完了していても、画面には結果が反映されないことがあります。監視をページ側に置けば、ツールを切り替えても状態確認を続けられます。 htdemucsはPython APIから呼び出し、入力を正規化...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "同じ商品が40件も「新着」に: 在庫監視ボットで踏んだ落とし穴5つ",
+      "url": "https://zenn.dev/orbittimes/articles/same-item-40-new-alerts",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T00:46:53Z",
+      "description": "Apple の整備済製品の入荷を知りたくて、Raspberry Pi 4 で一覧ページを5分おきに確認し、新しい商品が出たら Discord に通知する小さなボットを作りました。 仕組みは「前回の一覧と今回の一覧を比べて、増えたものだけ通知する」だけです。ところが動かしてみると、テストで1件消しただけなのに40件、69件と通知が届きました。この記事では、そのときに踏んだ落とし穴と直し方を5つまとめ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "年末年始に「紙とExcelの転記」をやめたい会社へ：作業を約75%減らした案件から考える、来年最初の一手",
+      "url": "https://zenn.dev/takumiengineer/articles/excel-manual-entry-first-step-2027",
+      "site": "Zenn(Python)",
+      "published": "2026-12-26T00:00:06Z",
+      "description": "複数のExcelからの転記・集計は、小さく絞って始めると、大きく減らせる場合があります。私が担当した案件では、定型のデータ処理作業時間を約75%削減できました。この記事は、年明けに「紙とExcelの転記」を見直したい会社の経営者や担当部署の方に向けて、進め方と開発者への伝え方をまとめたものです。 私が担当した小売・サービス企業の案件では、複数のExcelから手作業で転記・集計をしていました。作業に...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "箱根駅伝をFabricで3つの角度から見る ― 行きやすさ・見える時間・コース移植のまとめ",
+      "url": "https://zenn.dev/shibatamago_dev/articles/hakone-fabric-summary",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T23:05:46Z",
+      "description": "正月はこたつで箱根駅伝。これが一番安くて、一番楽で、寒くもない。でも、近くでやってたら生で見たい。できるだけ安くて、楽に、見たい。 そこから始めて、Fabricで3つのページを作りました。この記事はそのまとめと、レポートの使い方です。 出発駅を選ぶと、電車＋徒歩の合計時間・運賃・標高差・先頭が通る時刻で観戦スポットを探せます。運賃の上限や時間帯でも絞れます。 東京からだと最短は大手町付近で7.9分...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "手で回す Colab は 4 週間止まった。Colab API で NAS から自動実行にした",
+      "url": "https://zenn.dev/hiroyamayu/articles/colab-api-nas-automation",
+      "site": "Zenn(Python)",
+      "published": "2026-12-25T23:00:05Z",
+      "description": "家族の写真と動画に日本語の説明を付ける処理を、Google Colab の GPU で回していました。過去の分は一度に終わったのですが、これから増える分は「好きなときに Colab を開いて回す」運用にしていました。 これが 4 週間止まりました。 そこで、Google が出した Colab の API（2026 年 12 月にベータとして公開されたもの）を使い、NAS から Colab の GP...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "米国株の無期限先物を24時間取引するといくらかかるか。Pythonで約定コストを検算する",
       "url": "https://zenn.dev/vesper_mm/articles/ecbf74f14cf58b",

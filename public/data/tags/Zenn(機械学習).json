@@ -1,8 +1,38 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2026-12-26T01:51:50.688425",
-  "total_articles": 2600,
+  "last_updated": "2026-12-26T08:22:43.084987",
+  "total_articles": 2603,
   "articles": [
+    {
+      "title": "本番AIの守り方：デモとシステムの違い",
+      "url": "https://zenn.dev/aiinfralab/articles/39340053590364",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-26T03:27:53Z",
+      "description": "AIのデモは、うまくいく場面を見せるためのものです。入力は整い、ネットワークは安定し、操作する人も手順を知っています。けれど本番では、想定外の入力、ノードの不調、権限の取り違え、誰が何を変更したのか分からない状態が同時に起こります。 だから本番AIで問われるのは、モデルの賢さだけではありません。異常に気づけるか、影響を止められるか、前の状態へ戻せるか、そして後から説明できるか。この四つがそろって、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "同じモデル・同じデータでRecall@5が0.91から0.15に落ちた — 構造化データRAGで仮説を2回捨てた評価設計",
+      "url": "https://zenn.dev/tatsuya7899/articles/69_structured-rag-eval-design",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-26T01:27:47Z",
+      "description": "同じ1,424件の構造化レコード、同じ埋め込みモデル、同じ索引構成のまま、評価用の質問セットだけを差し替えたら、Recall@5は0.9127から0.1488に落ちました。Recall@10も0.9671から0.2636です。 対象は、自由記述のメモに区分・金額・日付などの属性が付いた個人管理のデータです。具体の中身や事業領域は伏せて、設計の割り切り、外れた仮説の実験記録、評価器そのものが壊れたと...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【アドベントカレンダー24日目】1歩で画像を作るDrifting Modelを拡散モデルと並べて、形のでき方の違いを見てみた",
+      "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-drifting-model",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-26T00:14:24Z",
+      "description": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ24日目で、合計72本になる予定です。24日目と言いつつ、25日目の昼に書いています。今日は、25日の分もやるので、6本ブログを書くことになっています。体調不良許すまじではあります。ただ、今日で、25日分完走できると考えると、感慨深いです。zennの記事は、投稿制限に引っかかっているので、24日分が明日に出て、2...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "DeBERTa 抜きで原版並みの音質。73 MiB 単一 ONNX 日本語 TTS「KotoLite v1.0」",
       "url": "https://zenn.dev/guangchen233/articles/7aa086316afc46",
@@ -29,6 +59,16 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-25T06:05:16Z",
       "description": "ドラッグストアチェーンの来期Web広告予算（週あたり最大300万円の追加枠）をどの店舗にいくら配るか、という意思決定ケース（ad-budget-v1）をPythonで分析する連載の第2回です。 前回の第1回では、データの概観（EDA）を確認したうえで2つの素朴な線形回帰モデルを試し、サイトの提出フォームで裏側のモデルと照合しました。 単回帰（weekly_sales ~ ad_spend）：傾きが...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 4070でQwen3.5-4Bの指示追従を42%→62.7%に伸ばした全記録",
+      "url": "https://zenn.dev/youshin/articles/syki-lite-v8-muon-release",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-24T22:25:00Z",
+      "description": "ローカル LLM に「箇条書きで」「指定した語を使わずに」「100 文字以内で」と頼んでも、意外と守ってくれない。そのような状況を打破すべく、国産 31B モデルを活用して Qwen3.5-4B へ蒸留し、日本語の指示追従を鍛え直しました。 結果は、M-IFEval-Ja（日本語仕様準拠の検証器・161 プロンプト）で前版 v7 から 42.24% → 62.73%（+20.50pt、改善 35 ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -189,16 +229,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-23T15:37:23Z",
       "description": "Cloudflareの判断モデルClef-2を動かす推論エンジンTorifudaを作りました。 Qwen4用のCUDAカーネルはStrataから借りて、まずは手元のGeForce RTX 3060（VRAM 12 GB）に合わせて作り込んでいます。 Q4では重みの一部を4ビットに量子化します。約41 GBの埋め込み表（PLE）はBF16のままNVMe SSDに置き、必要な行だけを読み出します。 今...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Googleのmecari入門 ― 読みとピッチアクセントを推定する",
-      "url": "https://zenn.dev/tuna_takenoko/articles/google-mecari-reading",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-23T12:51:23Z",
-      "description": "2026年12月、Googleから日本語の読み推定ライブラリ mecari が公開されました。 mecariは、日本語の文から「読み」を推定します。 たとえば「今日はいい天気です。」は「きょうはいいてんきです」になります。 読みだけでなく、声の高さが下がる位置も推定できます。 これをピッチアクセントと呼びます。 「橋」と「箸」はどちらも「はし」ですが、声の高さの下がり方は違います。 mecariは...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
