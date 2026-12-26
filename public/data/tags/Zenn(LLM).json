@@ -1,14 +1,24 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-26T15:08:39.973956",
-  "total_articles": 8499,
+  "last_updated": "2026-12-26T19:25:44.111862",
+  "total_articles": 8500,
   "articles": [
     {
-      "title": "Ling-Harness の設計思想を読み解く：AIに「お願い」せず、仕組みで守る",
-      "url": "https://zenn.dev/takuh/articles/11258bb6c009e6",
+      "title": "国産の LLM-jp-4.2 8B は 36GB の Mac で使えるか：20.8 tok/s、メモリ 10GB、3 回ずつ測った結果",
+      "url": "https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c",
       "site": "Zenn(LLM)",
-      "published": "2026-12-26T12:49:34Z",
-      "description": "コーディングエージェントに長い作業を任せると、こんな場面に出会います。失敗するテストを、何も直さずに何度も実行する。途中で最初の条件を忘れる。「直しました」と言うのに、直っていない。 よくある対策は、指示文に「同じ操作を繰り返さないで」「必ずテストして」と書き足すことです。ただ、守られる保証はありません。 2026年12月24日に公開された Ling-Harness は、別の方法をとります。守って...",
+      "published": "2026-12-26T12:06:43Z",
+      "description": "国立情報学研究所（NII）の LLM-jp-4.2 8B を、メモリ 36GB の M3 Pro の Mac で動かしました。答える前に考える thinking 版です。日本語・ツール呼び出し・コードの問いを、同じ設定で 3 回ずつ解かせました。 動くか：36GB の Mac で動きました。生成は 20.8 tok/s、サーバーの最大メモリ（max RSS）は 10.0GB です 使えるもの：字数...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Opus 5.6に規則を足すな、事情を渡せ。史上最もcensoredで、いちばん話が通じるモデルの使い方",
+      "url": "https://zenn.dev/kongyokongyo/articles/18916fa5acde6a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T12:01:52Z",
+      "description": "リファクタリングだけ頼んだのに、バグ修正が混ざって返ってくる。ついでに書いた一言が、いつの間にか鉄の掟になっている。Opus 5.6 を使っていて、こういう目に遭ったことはないだろうか。 ところが同じモデルが、教科書的な作法から外れた相談にはあっさり乗ってくる。先日、5.5 ならまず断られていた類の相談を持ち込んだら、5.6 は先にコードを見にいき、状況を確かめたうえで賛成してきた。 規則には異様...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -54,6 +64,16 @@
       "image_url": ""
     },
     {
+      "title": "LLMの返答を要素IDで構造化する",
+      "url": "https://zenn.dev/sohohold/articles/llm-response-element-ids",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T09:47:19Z",
+      "description": "LLMの長い返答に対して「2つ目のコードブロックの3行目」「さっきの案の後半」と言葉で場所を指定するのは面倒ですし、LLMが別の箇所と取り違えることもよくあります。 もうひとつ厄介なのが、ログや検索で確認した事実とモデルの推測が同じトーンで混ざることです。特に日本語は述語が文末に来るため、断定なのか推量なのかが最後まで読まないと分かりません。たとえば「原因は外部APIを呼ぶ http.Client...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
       "title": "LiteRT を Surface Laptop Ultra で測り直した。Google の数字は出たが、llama.cpp との差は縮んだ",
       "url": "https://zenn.dev/maruhana/articles/surface-litert-tensorrt-rtx",
       "site": "Zenn(LLM)",
@@ -64,21 +84,21 @@
       "image_url": ""
     },
     {
-      "title": "Muse Ember 1.1に仮想リモコンを作らせた — 知っているはずのAPIを、作業中には思い出せなかった",
-      "url": "https://zenn.dev/petittomato/articles/ai-model-ember",
+      "title": "Sonnet 5.6のhighは、Opus 5.6が40回見逃したバグを5回とも見つけた：仕込んだ8個のバグで再計測",
+      "url": "https://zenn.dev/matt_cheegyuu/articles/721aac1d31b0d0",
       "site": "Zenn(LLM)",
-      "published": "2026-12-26T07:26:22Z",
-      "description": "テレビのリモコン操作ツールをAIに作らせて、37項目のテストで採点する実験を続けています。テストの内容は、実況形式の記事で紹介しました。 今回は、新しく出たMuse Ember 1.1を試しました。期待したのはコストパフォーマンスです。普段使っているDeepSeekと同じくらいのツールを、もっと速く、安く作ってくれるなら、乗り換えたいと思っていました。 速さと安さは、期待どおりでした。ただ、ツール...",
+      "published": "2026-12-26T08:47:34Z",
+      "description": "この記事はAIアシスタントの手を借りて書いています。コードと数字はリポジトリの内容で、1つずつ照合しました。 12月21日にClaude Opus 5.6とSonnet 5.6が出ました。Sonnet 5.6はclaude.aiの無料プランの標準モデルです。先日、Opus 5.6と5.5を「8個のバグを仕込んだPythonファイル」で比べました（Qiitaの記事）。今回は同じファイル・同じプロンプ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
     },
     {
-      "title": "Kaggle ARC Prize 2026 ARC-AGI-2コンペ振り返りーメダルなし",
-      "url": "https://zenn.dev/fusic/articles/ea379c5500e72d",
+      "title": "Muse Ember 1.1に仮想リモコンを作らせた — 知っているはずのAPIを、作業中には思い出せなかった",
+      "url": "https://zenn.dev/petittomato/articles/ai-model-ember",
       "site": "Zenn(LLM)",
-      "published": "2026-12-26T07:19:39Z",
-      "description": "Fusicのレオナです。 今回はKaggleの「ARC Prize 2026 - ARC-AGI-2」に参加しました。最終結果は3,543チーム中606位、スコア24.58でメダルなしでした。銅メダルの境目は354位の25.42で、0.84届きませんでした。 前半は自前の実装を組んでいましたが、公開Notebookのスコアに追いつけず、締切の5日前に公開Notebookへ切り替えました。使っていた...",
+      "published": "2026-12-26T07:26:22Z",
+      "description": "テレビのリモコン操作ツールをAIに作らせて、37項目のテストで採点する実験を続けています。テストの内容は、実況形式の記事で紹介しました。 今回は、新しく出たMuse Ember 1.1を試しました。期待したのはコストパフォーマンスです。普段使っているDeepSeekと同じくらいのツールを、もっと速く、安く作ってくれるなら、乗り換えたいと思っていました。 速さと安さは、期待どおりでした。ただ、ツール...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -139,16 +159,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-26T04:24:32Z",
       "description": "「昨日の話、覚えてる？」と聞いたのに、AIから的外れな返事が返ってくる。そんな経験から「AIの記憶」を一つの機能として捉えていた人は多いと思います。実装する側から見ると、この言葉は少なくとも4つの別物を指しています。私は TaoApex で iOS アプリを開発していて（I work at TaoApex）、AI コンパニオンチャットの TaoTalk AI でも、この4層を分けた管理をしています...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "辞書の語義をプロンプトに入れると翻訳が悪くなった：日英翻訳モデルを作り直した記録",
-      "url": "https://zenn.dev/ryanfarrar/articles/dc547df0e81946",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-26T04:13:46Z",
-      "description": "この記事は Qiita にも投稿しています。 日本語を勉強しているアメリカ人のエンジニアです。8月に「決定論的に分かることはモデルに推測させない」という記事を書きました。辞書で引いた語義をプロンプトに入れ、それに従うように小さい翻訳モデルを学習させる、という内容です。 その後、モデルを作り直して測り直したところ、語義を入れないほうが良い訳になりました。 この記事では、その測定結果、代わりに効いた工...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
