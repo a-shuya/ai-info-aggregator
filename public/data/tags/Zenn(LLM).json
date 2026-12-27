@@ -1,14 +1,114 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-26T22:57:40.512934",
-  "total_articles": 8497,
+  "last_updated": "2026-12-27T02:25:09.156976",
+  "total_articles": 8508,
   "articles": [
+    {
+      "title": "会話を分けると精度が落ちる？5応答の小実験で内容とJSON形式を分けた",
+      "url": "https://zenn.dev/kanta13jp1/articles/lost-conversation-json-pilot",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T21:21:16Z",
+      "description": "条件を一括で渡す場合、会話中に足す場合、新しい会話にまとめ直す場合を、練習用に作った注文データ（合成データ）で試しました。最終的に選ばれた注文は3条件とも同じでした。しかし「JSON（機械が読み取りやすいデータ形式）としてそのまま読める」という事前基準では、3条件中2条件が失敗しました。原因は、回答を囲む Markdown（文章の書式記号）の コードフェンス（プログラムやデータ部分を囲む3つのバッ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Gemini Live APIやGPT-Liveの日本語は、文字起こしと声が違うことがある",
+      "url": "https://zenn.dev/koromo_io/articles/realtime-voice-api-japanese-phone-benchmark",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T20:44:32Z",
+      "description": "音声対話の API を電話の受付に使えるか、日本語の番号や日時の聞き取りで確かめました。Gemini Live API、GPT-Live、OpenAI の Realtime API、Meta の Muse Realtime Voice に同じ日本語の電話台本を流し、240回分の返答を比べました。 返答の文字起こしで採点すると、はっきりした音声で120回中119回、電話の音質をまねた音声で120回中...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIどうしのレビューで不具合はどこまで減るか：ブラウザゲーム7条件の比較で17件→2件",
+      "url": "https://zenn.dev/localai_lab/articles/ai-review-chain-browser-game",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T17:47:48Z",
+      "description": "AIが書いたコードをAIにレビューさせると、完成度はどこまで上がるのか。 出発点は、Claudeに1回作らせたブラウザゲーム。レビュー役のAIが指摘し、作り手のClaudeが直す1回ぶんを「1段」と数え、レビューなし1版、1段4版、2段2版の7条件を比べました。 ものさしは、100点満点の評価表と、確認した不具合17件の一覧（台帳）。 この記事は、ブログの本編を短くまとめた要約版です。本編へのリン...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM は token ID をどうやってベクトルにするのか",
+      "url": "https://zenn.dev/dt6m6t9/articles/llm-token-embedding",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T16:55:59Z",
+      "description": "この記事では、LLM が整数の token ID を、計算に使うベクトル（小数の並び）に置き換える処理を説明します。 LLM に入力した文字列は、tokenizer で token ID という整数の並びになります。文字列が token ID になるまでは、別の記事で説明しています。 例には GPT-2（OpenAI が 2019 年に公開した LLM）を使います。モデルは transformer...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "一般的なPCで使うローカルLLMはどれがいい？ 11モデルを比べたら、やっぱGemma 4かな",
+      "url": "https://zenn.dev/onecarat_tech/articles/cfe716871dedd6",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T16:48:10Z",
+      "description": "一般的なPCでローカルLLM(自分のPCで動かすAI)を使うなら、どのモデルがいいのか。 先に答えを書きます。 Gemma 4がおすすめです。 迷ったら、まずは「Gemma 4 E4B」。もっと軽くしたいなら、弟分の「Gemma 4 E2B」です。 私は、自作の「OnecaratEditor Core」のメインのローカルAIにもGemma 4を選んでいます。とはいえ、「私が使っているから」では、お...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "OpenCode / Cline で DeepSeek V4.1 Flash の Prompt Caching を活かす設定とコスト検証",
+      "url": "https://zenn.dev/bujuantools/articles/a26510d729788b",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T15:54:53Z",
+      "description": "OpenCode や Cline / Roo Code のような自律型コーディングエージェントを日常開発で使うと、モデル単価そのものよりも「毎ターン再送されるコンテキストをどれだけキャッシュに乗せられるか」が月額コストを大きく左右します。 この記事では、DeepSeek V4.1 Flash（deepseek-v4.1-flash-1214） を OpenCode / Cline で運用する際に押...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM に入力した文字列がトークンになるまで",
+      "url": "https://zenn.dev/dt6m6t9/articles/llm-tokenizer-string-to-token",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T14:43:25Z",
+      "description": "この記事では、LLM に入力した文字列が、どんな規則で区切られて整数になるのかを説明します。LLM は、文章をまず整数の並びに置き換えてから処理します。 例には GPT-2 を使います。GPT-2 は、OpenAI が 2019 年に公開した LLM です。語彙の数や区切りの規則はモデルごとに違うので、この記事の数字と規則は GPT-2 のものです。 文字列を区切った 1 つ 1 つを「トークン」...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Muse Glimmer 1.5（1M ctx）を夜間自律 Watchdog に組み込み、障害診断を自動化した構成",
+      "url": "https://zenn.dev/ps012025/articles/muse-glimmer-1-5-1m-watchdog-debugger",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T14:28:53Z",
+      "description": "大量ページを生成・更新するパイプラインを夜間無人で回していると、単純な終了コード異常だけでなく 「スクレイプ自体は成功しているが、正規表現ズレで通過率が 0% に落ちた」「ビルドエラーがログの奥に埋もれた」 といった静かな不具合が起きます。 これを毎回クラウド LLM に投げるのではなく、Python（0 GB）→ qwen3.5:9b（7.6 GB）→ Muse Glimmer 1.5（19 G...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Ling-Harness の設計思想を読み解く：AIに「お願い」せず、仕組みで守る",
       "url": "https://zenn.dev/takuh/articles/11258bb6c009e6",
       "site": "Zenn(LLM)",
       "published": "2026-12-26T12:49:34Z",
       "description": "コーディングエージェントに長い作業を任せると、こんな場面に出会います。失敗するテストを、何も直さずに何度も実行する。途中で最初の条件を忘れる。「直しました」と言うのに、直っていない。 よくある対策は、指示文に「同じ操作を繰り返さないで」「必ずテストして」と書き足すことです。ただ、守られる保証はありません。 2026年12月24日に公開された Ling-Harness は、別の方法をとります。守って...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "国産の LLM-jp-4.2 8B は 36GB の Mac で使えるか：20.8 tok/s、メモリ 10GB、3 回ずつ測った結果",
+      "url": "https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T12:06:43Z",
+      "description": "国立情報学研究所（NII）の LLM-jp-4.2 8B を、メモリ 36GB の M3 Pro の Mac で動かしました。答える前に考える thinking 版です。日本語・ツール呼び出し・コードの問いを、同じ設定で 3 回ずつ解かせました。 動くか：36GB の Mac で動きました。生成は 20.8 tok/s、サーバーの最大メモリ（max RSS）は 10.0GB です 使えるもの：字数...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Opus 5.6に規則を足すな、事情を渡せ。史上最もcensoredで、いちばん話が通じるモデルの使い方",
+      "url": "https://zenn.dev/kongyokongyo/articles/18916fa5acde6a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T12:01:52Z",
+      "description": "リファクタリングだけ頼んだのに、バグ修正が混ざって返ってくる。ついでに書いた一言が、いつの間にか鉄の掟になっている。Opus 5.6 を使っていて、こういう目に遭ったことはないだろうか。 ところが同じモデルが、教科書的な作法から外れた相談にはあっさり乗ってくる。先日、5.5 ならまず断られていた類の相談を持ち込んだら、5.6 は先にコードを見にいき、状況を確かめたうえで賛成してきた。 規則には異様...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -49,6 +149,16 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-26T10:12:46Z",
       "description": "「週末のあいだ、CIでLLMのテストが回りっぱなしでした」 「開発用の環境だけで、約15万円の請求になっています」 （え、テストってお金がかかるものなの？ しかも週末に勝手に？） 開発の定例で、こんな報告が出たら固まりますよね。 私も最初は「テスト＝タダで何回でも回せるもの」だと思っていました。 結論から言うと、AIを使うテストは1回ごとに料金がかかります。 この記事を読むと、定例で「AIのテスト...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMの返答を要素IDで構造化する",
+      "url": "https://zenn.dev/sohohold/articles/llm-response-element-ids",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-26T09:47:19Z",
+      "description": "LLMの長い返答に対して「2つ目のコードブロックの3行目」「さっきの案の後半」と言葉で場所を指定するのは面倒ですし、LLMが別の箇所と取り違えることもよくあります。 もうひとつ厄介なのが、ログや検索で確認した事実とモデルの推測が同じトーンで混ざることです。特に日本語は述語が文末に来るため、断定なのか推量なのかが最後まで読まないと分かりません。たとえば「原因は外部APIを呼ぶ http.Client...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
