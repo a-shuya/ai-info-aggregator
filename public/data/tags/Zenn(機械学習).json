@@ -1,8 +1,48 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2026-12-27T02:25:09.156976",
-  "total_articles": 2611,
+  "last_updated": "2026-12-27T09:17:02.362851",
+  "total_articles": 2614,
   "articles": [
+    {
+      "title": "1.58ms・勾配ゼロで 5 宇宙の LoRA を生成した話 —— Weight Diffusion のバグ 3 連発と反ショートカット検証",
+      "url": "https://zenn.dev/hakaba_channel/articles/a995ae8b4b0a70",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-27T03:35:48Z",
+      "description": "ニューラルネットに新しいタスクを解かせるとき、普通はデータとラベルを用意し、勾配降下法を何千ステップも回します。 では逆に、「世界が持つ局所的な近傍グラフ構造（トポロジー）」だけを条件に渡し、勾配計算ゼロ・1 回のフォワードパス（1.58 ms）で、その世界を解くニューラルネットの重み（LoRA）を直接生成できるか？ 個人研究 Project Ghost（v0.6.0・MIT・368 pytest...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "翼まわりの流れをGNNで予測するなら、ネットワークはどんな形になるのか ― 実装前に調べてみた",
+      "url": "https://zenn.dev/otas20261115/articles/gnn-network-structure-airfrans",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-27T03:04:48Z",
+      "description": "前回の記事「NNの入力層は固定なのに、節点数の違うCFD結果をどう学習するのか」では、GNN が「1 つの節点の計算ルール」を学習するので、節点数の違うメッシュも扱えることを調べてまとめました。今回は実装に入る前の段階として、例題を 1 つ決め、その例題を解くためのネットワークが具体的にどんな形になるのかを調べてまとめます。入力と出力の数、3 つの NN の層と幅、重みの数まで書き出してみて、思っ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMの壁を越える技術書4選",
+      "url": "https://zenn.dev/komatsu_ops/articles/20261227_book_ref",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-27T00:02:34Z",
+      "description": "はじめに 自分はRAGアプリのデモで気持ちよく回答を返してくれるLLMを見て、そのまま実ユーザーのログをつなぐことにした。初日はうまくいった。翌週、検索結果の質が落ち、プロンプトの小さな変更で回答が揺れ、評価指標のないまま直感だけで直して空回りした。モデルの性能以前に、評価、データ、取得、監視という土台が足りなかったと痛感した。 その経験から、自分が読み直したいのはトレンド解説ではなく、壊れたAI...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Dimensional Maths & Aster Archive / 次元数学とAster公開研究ノート",
+      "url": "https://zenn.dev/irisworlds/articles/f4780cae4c7623",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-26T18:11:22Z",
+      "description": "This note describes how the public research archive at is structured. Versioned specifications. Each specification is published as a versioned artifact, so changes are traceable across revisions. Dete...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Kaggle ARC Prize 2026 ARC-AGI-3コンペ振り返りーメダルなし",
       "url": "https://zenn.dev/fusic/articles/df8ad3f3660c03",
@@ -158,7 +198,7 @@
       "url": "https://zenn.dev/youshin/articles/syki-lite-v8-muon-release",
       "site": "Zenn(機械学習)",
       "published": "2026-12-24T22:25:00Z",
-      "description": "ローカル LLM に「箇条書きで」「指定した語を使わずに」「100 文字以内で」と頼んでも、意外と守ってくれない。そのような状況を打破すべく、国産 31B モデルを活用して Qwen3.5-4B へ蒸留し、日本語の指示追従を鍛え直しました。 結果は、M-IFEval-Ja（日本語仕様準拠の検証器・161 プロンプト）で前版 v7 から 42.24% → 62.73%（+20.50pt、改善 35 ...",
+      "description": "syki はローカルLLM内蔵のMarkdownスクラッチパッド（Windows / macOS）。 この記事は、syki に組み込む日本語ローカルモデルの開発記録です。モデルはこちら → ローカル LLM に「箇条書きで」「指定した語を使わずに」「100 文字以内で」と頼んでも、意外と守ってくれない。そのような状況を打破すべく、国産 31B モデルを活用して Qwen3.5-4B へ蒸留し、日本...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -179,16 +219,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-24T14:26:35Z",
       "description": "AKANEアーキテクチャという、p-bit（確率的ビット）で推論・計画を行うAIの構想（全体はまだ実装していません）を研究しています。この記事は前の記事「p-bit型ネットワークが自分で計算を止める」の続きです。 前の記事では、途中で変わる迷路をエージェントが進むあいだ、ネットワーク自身の時間平均から出したリグレットの代理量が安定したら計算を止める停止規則（ELed）を作り、事前に決めた確認の実験...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "純NumPy+PyTorchでゼロから作る「0勾配 Weight Diffusion（Rectified Flow）」と3つの困りごと",
-      "url": "https://zenn.dev/hakaba_channel/articles/7fa5404471fc6b",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-24T11:38:07Z",
-      "description": "「ニューラルネットワークの重みそのもの」を拡散モデルで直接生成する（Weight Diffusion） 個人研究プロジェクト Project Ghostで、未知のタスク条件（グラフ構造 GhostGraph）だけを入力に、推論時の勾配ステップ＝0（@torch.no_grad()）・CPUのみ・約150ms で 6,595 パラメータの MLP重みを純ガウスノイズから一発生成する Conditio...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

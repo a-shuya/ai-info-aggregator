@@ -1,8 +1,188 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-27T02:25:09.156976",
-  "total_articles": 9005,
+  "last_updated": "2026-12-27T09:17:02.362851",
+  "total_articles": 9023,
   "articles": [
+    {
+      "title": "UE5 で 60fps 書き出しをしたら、カットの直前だけボケた話",
+      "url": "https://zenn.dev/amamegurine/articles/ead02c11a7bae2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T09:07:25Z",
+      "description": "UE5 で「ビビデバ」の MMD を作りました。maimai で遊んでいた曲です。 髪とスカートの物理は自作のライブラリ、UE の中の作業はほとんど Python です。作っているあいだに何度か手が止まったので、同じところで止まった人のために残しておきます。UE は 5.8 です。ほかのバージョンでは試していません。 シーケンスは 30fps ですが、動画は 60fps にしたかったので、Movi...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「最中」はもなか？さいちゅう？ 漢字の読み分けはLLMより Open JTalk + tsqyomi が正確だった",
+      "url": "https://zenn.dev/yellowback/articles/kanji-reading-openjtalk-tsqyomi",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T09:03:34Z",
+      "description": "「和菓子屋で 最中 を買った」はモナカ、「食事の 最中 に電話が鳴った」はサイチュウです。こうした語の読みは、辞書を引くだけでは決まりません。 そこで、辞書の候補からローカル LLM（Muse Glimmer 1.5 30B、4bit）に選ばせてみました。ところが、辞書だけの場合より不正確 になりました。うまくいったのは、辞書と BERT 型の小さなモデルの組み合わせです。 tsqyomi のモデ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "動画OCRの見逃し対策｜画面を96分割して一瞬の変化を拾う",
+      "url": "https://zenn.dev/torcheees/articles/video-ocr-tile-diff-and-scene-cache",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T08:39:56Z",
+      "description": "業務アプリのデモ動画を自動撮影・合成し、出荷前に秘匿情報や禁止語が映り込んでいないか検査する仕組みを社内で運用しています。20分規模の動画（35,718ユニークコマ）を全コマ Apple Vision OCR にかけると45〜50分かかり、41場面のうち1〜2場面を直しただけで全場面の撮り直しと逐次合成が走る構成でした。 このボトルネックを解くため、当社では次の3つを組み込みました。 ffmpeg...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MCPのツールは単純な関数、手順はスキル。Skills over MCPの役割分担と最小実装",
+      "url": "https://zenn.dev/masayan1126/articles/skills-over-mcp-tool-skill-roles",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T08:29:46Z",
+      "description": "MCPサーバーを入れたものの、「で、どのツールをどの順番で使えばええんや？」と手が止まったことはないやろか。 この「使い方」を、サーバーがツールと一緒に届けられるようになった。それがSkills over MCPや。スキルは、AIエージェントに仕事の進め方を教える手順書で、SKILL.md というファイルを中心にしたフォルダーのことやで。 ワイの考えは単純や。MCPのツールは単純な関数のままにして...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI エージェントを並べて動かすと止まる、ファイルの書き換え 4 つの場面（Windows）",
+      "url": "https://zenn.dev/ai_banto_note/articles/f0cf06b29cbb18",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T08:01:08Z",
+      "description": "一つで動かすと通る台本が、エージェントを二つ、三つと増やすと、時々止まります。 違うのは、同じファイルを、別の誰かが同じ瞬間に開いている事です。Windows は、開かれているファイルの扱いが Linux や Mac より厳しく、ここで差が出ます。 一台の Windows で AI エージェントを十以上並べて動かし、実際に踏んだ物から 4 つを書きます。いつも起きるとは限らないので、原因に気づきに...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "40 分の 4K ミックスを 1 日で作り直す。描画を 2 倍速くし、星空を本物にして、サビで道を加速させた",
+      "url": "https://zenn.dev/snknsk/articles/night-road-4k-mix-rebuild",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T07:40:23Z",
+      "description": "AI で作った曲を 10 曲つないだ 40 分のミックスに、コードで描いた夜道の映像を付けています。道路が奥へ流れ、夜空の星がゆっくり回り、終盤で夜が明けます。手前には、キックとスネアに合わせて動くドラムのタイムラインと、歌に合わせて色が変わるカラオケ字幕が重なります。 2026-12-17 に一度書き出したこの映像を、2026-12-20 に 1 日かけて作り直しました。Claude Code ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Microsoft Fabric で愛知県の100年気象データを分析し、ゲリラ豪雨による「内水氾濫リスクポテンシャル」を可視化してみた",
+      "url": "https://zenn.dev/dumb_dodge/articles/c49bcbf5450d9c",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T07:24:37Z",
+      "description": "近年、局地的な短時間強雨（いわゆるゲリラ豪雨）による道路冠水や都市部の内水氾濫が身近な脅威となっています。 「実際に過去100年のデータで見ると、どれくらい強い雨が増えているのか？」 「雨の頻度が高い場所と、実際に内水氾濫が起きやすい場所は同じなのか？今後どこを最優先で対策すべきか？」 この疑問をデータから検証するため、Microsoft Fabric（試用版） を使い、気象庁のオープンデータの取...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "C2PAとSynthIDの違い：AI動画の来歴検証4層とXMPサイドカー実装",
+      "url": "https://zenn.dev/gospel/articles/c2pa-vs-synthid-ai-video-provenance",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T06:28:31Z",
+      "description": "AI動画が本物かどうかを確かめたいとき、最初に決めるのは「何を読みたいのか」です。C2PA は発行者の署名、SynthID は生成器が埋めた透かし、事後検出は画素の痕跡——証明できることがそれぞれ違います。 C2PA 2.2 は「誰が署名したか」を MP4 の uuid ボックス（0x63326D61-0011-0010-8000-00AA00389B71）に載せる。再エンコードや -c copy...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「この峠は何級？」GPXルートの勾配・峠カテゴリを解析するPythonライブラリ WRGD を作った",
+      "url": "https://zenn.dev/bonchan0171/articles/dbb650e2922eb7",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T05:03:55Z",
+      "description": "自転車で峠を登るとき、「この登りはツール・ド・フランスでいうと何級なんだろう」と気になったことはありませんか。 WRGD（World Road Geometry Database）は、GPX/GeoJSONルートと標高データ（DEM）から、距離・獲得標高・最大勾配・難易度スコア、そして峠（登り区間）の検出とカテゴリ分け（HC / 1級〜4級、推定）までを計算するPythonライブラリです。 ルート...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "製品のサポート終了日を、提供元の公式ページから毎日自動で集める",
+      "url": "https://zenn.dev/it_navi/articles/eol-official-pages",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T04:30:00Z",
+      "description": "OS やミドルウェアのサポート終了日を集めて表示する EOL Manager というサイトを、個人で運営しています。終了日のデータは endoflife.date の API から取得し、一部の製品は提供元の公式ページからも毎日取得しています。 きっかけは、仕事で担当したシステムの製品について、サポート終了日を提供元のページで1つずつ調べた経験です。 公式ページからの取得で難しかったのは、ページを...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "非エンジニアがAIと構築した株価データ基盤 ― 4つのDBに役割を分けた理由",
+      "url": "https://zenn.dev/zakky_lab/articles/7702768fd4de86",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T04:28:25Z",
+      "description": "株価データを毎日取得して保存する。僕が最初に考えていたのは、その程度の仕組みでした。 現在は、4つのデータベース（DB）を使って銘柄情報・株価・品質・運用を管理し、チャート生成や銘柄選定に共通の分析データを提供しています。 今回は、非エンジニアの僕がチャッピー（ChatGPT）と構築した共通データ基盤を題材に、なぜ取得だけでなく、加工・版管理・責任分離まで考えるようになったのかを紹介します。実装手...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Fabricで箱根駅伝レポートを作った手順 ― 試用版開始からWeb公開まで、はまったところ全部",
+      "url": "https://zenn.dev/shibatamago_dev/articles/hakone-fabric-setup",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T04:19:55Z",
+      "description": "箱根駅伝の観戦スポット検索などをFabricで作りました。作ったものの中身はまとめ記事にあります。 この記事は作り方の方です。同じように作れるよう、手順とはまったところを書いておきます。設定画面のキャプチャも付けます。 Fabricの試用版は60日間、F64相当で、クレジットカードは要りません。OneLakeは最大1TBです。 注意点は、試用が終わると公開リンクも切れることです。記事はキャプチャと...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自分の問題を追加できるローカル家庭教師v0.2.0 — 採点設計と、本人が初めて起動して見つけたこと",
+      "url": "https://zenn.dev/shuimeiyou5_eng/articles/7072524e40a4c0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T04:18:24Z",
+      "description": "前回の記事では、AIに採点を任せない家庭教師を作った話を書きました。AIの役割は解説の下書きまでで、正解・不正解の判定は独立した仕組みがやる。判定できないものは無理に決めず、undecided（未判定）として残す、という設計です。 今回はその続きです。自分の問題を追加できるようにしたv0.2.0（2026-12-21公開）の話と、採点まわりの設計、公開後に初めて外部の方に試してもらって直した話、そ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "地球の磁場に捕まる陽子と反陽子のデータ72通り ― 逆へ回る道すじを非線形のまま解く",
+      "url": "https://zenn.dev/kohmaruworks358/articles/mathsci-c2a75d591721e983",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T03:59:02Z",
+      "description": "この記事のデータは、YouTube チャンネル「数理科学ノート」の解析システム（AI）が、自分で計算したものです。 チャンネル： これはシミュレーションのデータです。 実際の粒子を測った値ではありません。標準の値（地球の磁場の係数、陽子の質量、電気素量、光の速さ）を除き、エネルギー・放す所・放す角度・大気の上端の高さは、すべて説明用に決めた値です。 地球の磁場の中で放した陽子と反陽子が、磁力線のま...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "手で動かすと通るのに、AI エージェントに任せると止まる 5 つの場面（Windows）",
+      "url": "https://zenn.dev/ai_banto_note/articles/ad93703fb19aa3",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T03:40:05Z",
+      "description": "自分の手で流すと、数秒で終わる。同じ命令を AI エージェントに任せると、止まる。見比べても、命令は一字も違わない。 違うのは命令ではなく、命令が動く場所です。エージェントが起こしたプログラムは、あなたの画面とは別の条件で動いています。 一台の Windows で、Claude Code などの AI エージェントを十以上、毎日動かしています。その中で実際に踏んだ物から 5 つを書きます。 試した...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "スマホからVPS上のAI CLIと隔離Chromeを安全に操作する「一時停止ゲート付きWeb作業場」をPython標準ライブラリだけで作った",
+      "url": "https://zenn.dev/daichi_1010/articles/4b697760fe2586",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T03:23:05Z",
+      "description": "外出先からクラウド上のPC（VPS）で動くAI CLI（Codex CLI / Claude Code など）に作業を任せたいとき、スマホのSSHアプリで端末を行き来するのは正直かなり大変です。 しかも、ブラウザ操作までAIに任せようとすると**「ログイン・2FA・CAPTCHA・決済画面でAIに画面を見られたくない／誤操作されたくない」**という問題に必ずぶつかります。 そこで、**Python...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Soccermaticsで学ぶサッカーデータ分析 第12回｜ボロノイ図でピッチ上の空間を分析してみた",
+      "url": "https://zenn.dev/winuim/articles/soccermatics-12-voronoi",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T03:00:06Z",
+      "description": "第3回のシュートマップでは、ドイツ対日本で堂安律がどこから同点ゴールを決めたかを見ました。今度はその点の周りが気になります。シュートを打った瞬間、どこまでがほかの誰よりも堂安に近い場所だったのでしょうか。 Soccermatics のボロノイ図の演習を参考に、両チームの選手を一緒にピッチに置いてみました。さらに、同じ場面から相手の位置を1人分だけ外して、境界がどれくらい動くかも試しました。 今回の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "線形最適化の最適解は頂点にある：等式標準形に直し、基底解を全部数えて確かめる",
+      "url": "https://zenn.dev/tmtk/articles/38c3b06ddeed79",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T02:20:01Z",
+      "description": "『分析者のための数理最適化入門』（伊藤元治・原田耕平・松岡勇気、ソシム、2026年）の第6章を、4本に分けて記事にします。第6章のテーマは線形最適化です。この記事は1本目で、線形最適化問題の形と、最適解がどこにあるのかを扱います。 線形最適化は、限られた資源の配分を決める場面でよく使われます。この記事では、2種類のバッチ処理に、CPU時間・メモリ・転送量をどう割り振るかを例題にします。 この記事で...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Pyxelで2〜3歳向けミニゲーム集を52本作った：子ども優先の設計と、1行で追加・廃止できるカタログ",
       "url": "https://zenn.dev/natu079/articles/a7ba9bd309174d",
