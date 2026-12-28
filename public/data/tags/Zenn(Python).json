@@ -1,8 +1,138 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-27T20:54:34.560646",
-  "total_articles": 9023,
+  "last_updated": "2026-12-28T00:46:05.995984",
+  "total_articles": 9036,
   "articles": [
+    {
+      "title": "自作AIエージェント記憶基盤をpipパッケージ化して再利用する設計ガイド",
+      "url": "https://zenn.dev/zapabob/articles/pip-packaging-composite-memory-agent",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T20:53:22Z",
+      "description": "AIエージェントの記憶基盤（Ebbinghaus忘却曲線、Obsidian Wiki連携、Semantic Graphなど）を構築していくと、最初は1つのプロジェクト内で直書きスクリプトとして運用しがちです。 しかし、エージェントが増えたり別プロジェクトで同じ記憶メカニズムを使い回したくなった際、「ファイルをコピー＆ペーストして使い回す」状態はコードの二重管理と崩壊を招きます。 この記事では、自作...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GitHubの見出しIDは、GitHubに描画させて確かめる",
+      "url": "https://zenn.dev/miyakona/articles/github-heading-id-probe",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T19:13:35Z",
+      "description": "Markdownのリンク切れ検査を直していたとき、AIエージェントのレビューで、見出しIDの作り方がGitHubと食い違う例が続けて見つかりました。検査は docs/guide.md#setup のようなリンクを読むと、リンク先のファイルから見出しのIDを自前で計算し、その中に setup があるかを確かめます。IDは、GitHubで見出しの横にあるリンクをコピーしたときに付く # 以降の値です。...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "価格ルール539個全滅から考える、年末FOMC前にLLMの外へ置く決定的ゲート",
+      "url": "https://zenn.dev/forexnewsradar/articles/50e2099d7d597e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T16:02:10Z",
+      "description": "12月25日のQiitaで、興味深い2本の検証記録が同日に公開されました。 1本目は、Claude Codeで株・FXの価格ベースルールを 539個 検証して 通過が0件 だったという記録。もう1本は、100万円の資金でAIトレードエージェントを1か月運用して +6.84% で生き残った日誌です。後者が口座を守れたのは、LLMの相場予想が当たったからではなく、LLMの外側に「絶対に破らない決定的な...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "NumPy/SciPy製・厳密因果の相場レジーム判定「RegimeMesh」を公開",
+      "url": "https://zenn.dev/kias7410/articles/b7a5778ad0bba2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T15:35:05Z",
+      "description": "金融時系列の分析やリスク管理において、「いま市場が平穏（Calm）なのか、レンジなのか、危機（Stress）なのか」を定量的に捉える 相場レジーム判定（Market Regime Identification） は定番のテーマです。 しかし、実際に過去の論文や実装をリアルな市場データで検証してみると、素朴なクラスタリング（KMeans や標準的な Gaussian HMM）は実運用でいくつもの構造...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PDF翻訳で mg/L と µg/L を取り違えないために。Pythonで単位を抽出・照合する",
+      "url": "https://zenn.dev/noratang/articles/dc77371ff05198",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T14:17:09Z",
+      "description": "Nora Tang µg/L と μg/L は、多くのフォントではほとんど同じに見えます。ところが Python で単純比較すると、結果は False になります。 英語の水質調査報告書や仕様書を Doc Translator（https://doc-translator.org/）で日本語へ翻訳したあと、私が最初に確認するのは本文の言い回しではなく表と注記の単位です。µ と μ の文字コード差は...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【耐量子暗号】ML-DSAの検証テストは全件PASS。それでも半数の署名が拒否された理由",
+      "url": "https://zenn.dev/qspprotocol/articles/abd375371dd0a2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T14:00:17Z",
+      "description": "ML-DSAの署名検証を6ケース、OpenSSLとCloudflare CIRCLで試したところ、両実装とも全件PASSでした。 ところが、両実装が受理したのはそれぞれ3件です。残りの3件は、どちらも拒否しました。 この結果をどう読めばよいでしょうか。 まず、同じケースについて、二つの公開ファイルに残っている値を並べてみます。 一見、判定が食い違っています。 鍵になるのは、何を判定した結果なのかで...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GitHub Actionsの失敗56回を、APIで段階ごとに数える。再実行で通した24回は、一覧に出てこなかった",
+      "url": "https://zenn.dev/nishi0001/articles/github-actions-count-failures-with-reruns",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T12:43:13Z",
+      "description": "CIが落ちたら、とりあえず再実行を押す。通ったので先へ進む。これを繰り返していると、いちばん直すべきテストがどれなのか、分からなくなっていきます。 そこで、自分のリポジトリ1つを選び、8月14日から12月22日までの実行625回を数え直しました。失敗で終わっていたのは56回です。ところが、この56回だけを見ていると、何度も落ちていた3つのテストを見逃すところでした。 ここで1つ、予想してみてくださ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「中食が伸びた」をどう設計して確かめたか：割合・値上がり・折れ目の3つに分け、外れた仮説を残す",
+      "url": "https://zenn.dev/takayuki0127/articles/6fa10aee7ec79a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T12:01:51Z",
+      "description": "「食の外部化が進んだ」「中食（なかしょく。総菜・弁当などを買って家で食べること）が伸びた」とよく言われます。総務省「家計調査」で二人以上の世帯の食費（外食を含む）に占める外食＋調理食品の割合を追うと、1963年の10.0%から2025年の31.8%になっていました。 この記事では、この数字をどう設計し、どう確かめたかを書きます。実装（表の読み方やコード）は Qiita に、結果の読み方は note...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "家賃を0にしても請求書は止まらない — 空室を「請求しない」の印で止めてはいけない理由",
+      "url": "https://zenn.dev/shinsei99/articles/vacant-room-water-basic-charge",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T11:52:11Z",
+      "description": "不動産管理の会社で、毎月の検針と請求書を作る社内システムを動かしています。 台帳に区画（部屋）ごとの家賃・共益費の行と、水道・電気のメーターがあり、 月に1回、対象の区画を選んで請求書を作ります。毎朝はレントロール（部屋ごとの賃料表）を読んで、 台帳の家賃や入居状況を合わせる照合が走ります。 ある日、担当から「レントロールを空室に変えたのに、まだ請求に出てくる」と言われました。 退去した Sマンシ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "単体法を手で追ってPythonで書く：辞書とシンプレックス表で、隣の頂点へ移る",
+      "url": "https://zenn.dev/tmtk/articles/ebf4f0f21d1cd6",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T11:41:51Z",
+      "description": "『分析者のための数理最適化入門』（伊藤元治・原田耕平・松岡勇気、ソシム、2026年）の第6章を、4本に分けて記事にしています。第6章のテーマは線形最適化です。この記事は2本目で、線形最適化の代表的な解き方である単体法を扱います。 1本目では、線形最適化の最適解の少なくとも1つは、実行可能領域の頂点にあることを確かめました。ただし、頂点の候補は問題が大きくなると組み合わせで増え、全部は調べられません...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "静的サイトの壊れたアンカーリンク（#id）をPython標準ライブラリだけで検出する",
+      "url": "https://zenn.dev/aifan_jp/articles/e5cfd2bceeb450",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T11:36:14Z",
+      "description": "記事内の目次や「詳しくはこちら」のようなページ内リンクは、見出しの id を変えたときに静かに壊れます。URL自体は存在するので通常のリンク切れチェックでは200が返り、クリックしても目的の位置へ飛ばない、という状態に気づきにくいのが厄介なところです。 この記事では、外部パッケージを入れずにPython標準ライブラリの html.parser だけで、生成済みHTMLの中の「参照されているが存在し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Lean UX to Code：UX と仕様駆動開発（SDD）で UI をロジカルに素早く構築する",
+      "url": "https://zenn.dev/is_rw/articles/3c25181082e029",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T11:10:09Z",
+      "description": "UX 設計から出力したデザインモック。下のリンクからブラウザ上で実際に操作できます。 操作可能なデザインモックを開く。（GitHub Pages） Lean UX キャンバスから、デザインモック作成、フロントエンド＋バックエンドの仕様駆動開発実装、パッケージ化（.exe化）の一連の流れの試行を行ったリポジトリです。 太陽光発電データ（1時間間隔）を題材に利用。 UX ～ 仕様駆動開発による実装まで...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コードで書いた基板が JLCPCB の審査で差し戻された：tscircuit のビアの初期値と、自作の検査を CI で回すまで",
+      "url": "https://zenn.dev/yadevloper/articles/09d6f350703a3f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-27T11:00:07Z",
+      "description": "GBA カセットの読み取り機の基板を tscircuit で TypeScript のコードとして書き、JLCPCB に 3 種類まとめて発注した。設計の話は前の記事に書いた。 発注は通ったと思っていたが、翌々日に JLCPCB の審査から 2 通のメールが届いた。この記事は、その差し戻しの中身と、同じことを二度と起こさないために自作の検査ツールをどう直したかの記録。 指摘は、ビア (表と裏の銅を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "国交省オープンデータ×Python×Cloudflare Pagesで629町丁目の相場とハザードを横断比較できる静的サイトを作った",
       "url": "https://zenn.dev/mao0036/articles/1f207021c793f9",

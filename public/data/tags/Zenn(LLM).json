@@ -1,8 +1,108 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-27T20:54:34.560646",
-  "total_articles": 8524,
+  "last_updated": "2026-12-28T00:46:05.995984",
+  "total_articles": 8534,
   "articles": [
+    {
+      "title": "Measuring Repeated Prefill Work on Self-Hosted GPUs Before Scaling Out",
+      "url": "https://zenn.dev/corbenic/articles/4c5638e5c0a0c7",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T22:58:45Z",
+      "description": "If your self-hosted LLM cluster sits at 85% GPU utilization, it is easy to assume you need more GPUs. In reality, high utilization only tells you the hardware is busy—it does not tell you how much of ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIレビューのモデル比較で、答えが課題に漏れていた：Sonnet・Opus・振り分けの実験記録",
+      "url": "https://zenn.dev/shoyomayabot/articles/ai-code-review-bench-leak",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T22:08:41Z",
+      "description": "AI にプルリクエスト（PR）をレビューさせるとき、「どのモデルを使うか」「安いモデルと高いモデルをどう組み合わせるか」は、費用と手間に直結します。 私は実験用のリポジトリ（agent-lab）で、Claude の Haiku・Sonnet・Opus と、「ふだんは Sonnet、危ないときだけ Opus」という振り分け（auto）を比べました。ところが、まとめた結果を別の AI に点検させたとこ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "日本語WebページをJSONにする2Bモデル「Yomitori-2B」を公開しました",
+      "url": "https://zenn.dev/naveed92/articles/6342b2ddc7aa2c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T21:36:17Z",
+      "description": "日本語のWebページから、JSON Schemaで指定したフィールドを抽出する小型モデル「Yomitori-2B」を公開しました。Qwen3.5-2BをLoRAでファインチューニングしたモデルで、GGUF版は最小1.29 GBです。 モデル：naveed92/yomitori-2b GGUFファイル（llama.cpp用）：naveed92/yomitori-2b-GGUF ベンチマーク：Yomi...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "agy -pが「no output produced」で無出力終了する原因と回避策3つ（Antigravity CLI）",
+      "url": "https://zenn.dev/makase_roku/articles/4fae8669ed5c62",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T18:14:56Z",
+      "description": "Antigravity CLI（agy）を headless モード（-p / --print）でスクリプトや自動処理から呼び出した際、処理がエラー終了したようには見えないのに標準出力が空になる現象に遭遇しました。 原因を追ってみると、headless モードでは権限承認のプロンプトを表示できないためにツール実行が自動拒否されており、さらに厄介なことに終了コードが 0 で返っていました。明示的にコ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SillyTavern ロールプレイの API 代が 2.8 倍になる原因：Prompt Caching とロアブック配置の実測",
+      "url": "https://zenn.dev/foreverse/articles/8eb1a42edc949e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T16:54:36Z",
+      "description": "スマホ版SillyTavernチャットソフトおよび自前キークライアントを制作している時、とてもぎこちないことに出会った：多くの人はDeepSeekあるいはClaudeのキャッシュが安いからこそインターフェースを繋ぎに行ったのに、30ラウンドの請求を走らせた後に却って費用が2.8倍高くなったことに気づいた。最初はモデルの出力が長すぎるのだと思い、そこで同じ1800 tokenのV3カードに12条のワ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude課金版で議事録を作らせた実測：誤りは無料版と同じ1件だった",
+      "url": "https://zenn.dev/komichiseisaku/articles/d501c842f2c005",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T15:24:34Z",
+      "description": "結論から書きます。同じ文字起こしをClaudeの課金版（Pro）に渡して議事録を作らせたところ、議事録化の誤りは1件で、無料版と同数でした。課金しても誤りは減らず、間違う場所が変わっただけです。ただし課金版だけ、文字起こしの表記揺れに自分で注意書きを付ける、という無料版にない動きがありました。 この記事は、AI道具の実験室で公開している実測（実験16）のZenn版です。条件と数字は元記事の記録のま...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "無料ローカルLLMだけで『自然言語→バックテスト』は動くか、OSSトレーディングエージェントVibe-Tradingで試した",
+      "url": "https://zenn.dev/matsushima_a/articles/day-088-vibe-trading-local-llm-backtest",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T14:10:43Z",
+      "description": "本記事は、OSSのAIトレーディングエージェント Vibe-Trading(MIT License)を、有料APIキーを一切使わず、ローカルの無料LLMだけで動かしてみた記録である。 先に結論を書いておく。 自然言語で「RSIが30を下回ったら買って、15%の利益で売って」と頼んだだけでは、無料のローカル小型LLMは実際にバックテストを実行せず、それらしい数値を作文した。 一方で、Vibe-Tra...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Like-Like Method: LLM制御工学としてのPrompt研究",
+      "url": "https://zenn.dev/tamapon/articles/682eb8cbc37d09",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T12:42:20Z",
+      "description": "Conceptual Report v1.0 Like-Like Methodとは、語彙が持つ連想誘導作用（語彙吸引）を積極的に利用しながら、対象の過剰な実体化、個体化、型付け、および探索の早期収束を抑制する言語的技法である。 「そこらへんの」「～みたいな」「～感」「～っぽさ」などの修飾表現を用いることで、参照先の語彙が持つ連想可能性を探索資材として利用しつつ、対象と参照先との関係を未確定のまま保...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "3回呼ぶAIエージェントの月額を検算する　DeepSeek・Qwen・GLMのキャッシュ明細の読み方",
+      "url": "https://zenn.dev/jinhan/articles/796f97623a4110",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T12:35:00Z",
+      "description": "パッチレビューをAIエージェントに1回依頼すると、裏側では「差分を読む → コメントを書く → 差分と突き合わせて検算する」という3回のモデル呼び出しが走ることがあります。 同じトークン実績・同じ単価表を使っているのに、エンジニアAの月額見積もりは 3.24ポイント、エンジニアBの見積もりは 9.72ポイント とちょうど3倍にズレる──実務で最もよく起きるバグです。 原因はシンプルで、スプレッドシ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code に修正を30件任せた仕組み：作業フォルダ・テストの箱・直しを戻す検査",
+      "url": "https://zenn.dev/cruizlab/articles/33bc1d6bd1a236",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T12:30:05Z",
+      "description": "自宅で、Discord から頼むと家の書類やメールを読んで記録する仕組みを動かしている。Python のサービスが10ほどあって、それぞれに pytest と仮想環境（.venv）がある。 この仕組みのバグを30件、Claude Code に任せた。自分が1行も直さずに main に入れたのは23件。どんな結果だったかは Substack に書いた。この記事は、回した仕組みとコードの話。 1件の流...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "川端康成の「タレ」をSakana AIに継ぎ足せるか",
       "url": "https://zenn.dev/onepiece/articles/4d5dd60f835aee",
