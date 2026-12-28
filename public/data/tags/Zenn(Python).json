@@ -1,14 +1,144 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-28T07:30:27.916071",
-  "total_articles": 9050,
+  "last_updated": "2026-12-28T18:06:41.694525",
+  "total_articles": 9063,
   "articles": [
     {
-      "title": "英語映画1,574本・189万セリフの実発話WPMを計測して分かった、TOEICリスニング学習者が映画で挫折する本当の理由",
-      "url": "https://zenn.dev/nonacosa/articles/ecee124d9e3bf2",
+      "title": "PyPIのバージョンとCLIの表示が食い違っていた",
+      "url": "https://zenn.dev/yusuke_shiki/articles/python-package-cli-version",
       "site": "Zenn(Python)",
-      "published": "2026-12-28T04:25:20Z",
-      "description": "TOEICリスニングで800点以上を取れる人でも、洋画を英語字幕なしで再生した最初の1分で置いていかれることがよくあります。 「語彙力が足りないからでは？」と言われがちですが、1,574本の英語映画に含まれる 1,895,576行のタイムスタンプ付き発話セグメント を計測してみると、原因は単語の難しさではありませんでした。本当の壁は 「無音区間を除いた実発話スピード（Active WPM）」 です...",
+      "published": "2026-12-28T11:02:26Z",
+      "description": "ライブラリを更新したはずなのに、--version を実行すると古い番号が出る。こんなとき、まず疑うのは PATH や仮想環境ではないでしょうか。 ただ、パッケージを作る側にも原因があることがあります。個人OSSの evidence-docs では、0.2.0 のバージョン表示にまさにこの問題がありました。今回は年末のリリース周りの振り返りとして、公開されている修正記録を追ってみます。 PyPI ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "10 分ごとに CVE を見張っていたのに、4 件に 1 件を読み飛ばしていた",
+      "url": "https://zenn.dev/patchcompass/articles/af42432e0409a2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T10:27:23Z",
+      "description": "この記事の文章の作成には、生成 AI を使っています。数値と技術的な内容は、実際に動かしているコードと記録をもとに、筆者が確認しています。 ミドルウェアの脆弱性を管理する OSS、PatchCompass を公開しています。先日の v0.1.6 で、新しい CVE を早く知るための機能を入れました。CVE の公開元である CVE List を、10 分ごとに直接読みに行く機能です。 有効にして 2...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "librosaのbeat_trackで128BPMが129.2になる。拍の時刻に直線を当てて直す",
+      "url": "https://zenn.dev/ninomaedev/articles/librosa-beat-track-bpm-fit",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T10:10:48Z",
+      "description": "128BPMで合成した音源をlibrosa.beat.beat_trackに渡すと、返ってくるテンポは129.2。この値で拍を並べると、計算では3分で1.67秒早く終わる。 テンポの値は粗い刻みの上からしか選ばれないんだけど、一緒に返ってくる拍の間隔のほうは全体で見ると合ってる。拍の時刻に直線を当てて傾きからBPMを計算すると、128.00に戻った。足すのはnp.polyfitの行で、動かせる形の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "WhatsAppのスパム対策を状態遷移で設計する｜削除と顧客対応を分ける",
+      "url": "https://zenn.dev/henriili2369/articles/837eec617b78eb",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T09:27:23Z",
+      "description": "AI生成イラスト 顧客とやり取りするWhatsAppグループに広告が連投された。障害の発生時刻を知らせる顧客の投稿が埋もれ、担当者は広告を消す作業に追われた。そんな状況を想定して、管理画面の設計を考えます。 管理画面に「処理済み」という表示が一つしかないと、広告が消えた時点で、障害報告まで対応済みに見えてしまいます。 私たちが提供するWAGroupは、ChromeでWhatsApp Webに接続し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "クラウドでの youtube-transcript-api 失敗対策：Next.js・Python・MCP 実装",
+      "url": "https://zenn.dev/flashdatadev/articles/97739509c7647a",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T09:25:10Z",
+      "description": "ローカルの PC 上では問題なく動いていた youtube-transcript-api が、AWS Lambda・Vercel・Render・Docker コンテナなどのクラウド環境へデプロイした途端に IpBlocked や RequestBlocked で失敗する——YouTube 字幕を使った RAG や AI 要約パイプライン開発で非常によく遭遇する壁です。 そこで公式の YouTube...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CloudFormationの失敗→解決を追う最小CLIを作った",
+      "url": "https://zenn.dev/harmoniccolors/articles/5fe5ca103ad6f0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T09:14:58Z",
+      "description": "CloudFormation（CFn）の構築検証でエラーが出たとき、最初に消耗するのは原因の特定そのものより、次の3つです。 ノイズに埋もれる: 1箇所のミスで Resource creation cancelled などが連鎖的に出力され、最初の真因が見つかりにくい。 英語長文の認知負荷: 慣れないうちは画面いっぱいの英文を見るだけで疲れ、切り分けに使う余力が削られる。 成功体験が揮発する: エ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "gemini-4-live-translate で、Mac の画面にリアルタイム翻訳字幕を重ねるツールを作った",
+      "url": "https://zenn.dev/minedia/articles/96ee435cb648e9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T09:00:06Z",
+      "description": "gemini-4-live-translate を使って、Mac で再生中の英語の音声をリアルタイムに日本語字幕にし、画面の最前面に重ねるツールを Python で作りました。 音は Core Audio の「プロセスタップ」でアプリ単位に取り込みます。BlackHole のような仮想オーディオデバイスは要りません。 字幕ウィンドウは、Tk 9 では背景を透明にできず、全画面の動画の上にも出せませ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Orca と Muse を Python でつなぐ。返信先を固定し、画面のフォーカスを奪わずに送る",
+      "url": "https://zenn.dev/michikusa_log/articles/orca-muse-back-and-forth",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T08:08:02Z",
+      "description": "「終わったら連絡します」と Muse は答えた。ところが、依頼を出した Orca のチャットには、いくら待っても返事が来ない。 二つのチャットの間でメッセージをコピーする手間を省こうと、Python で中継ツールを作った。最初に見落としたのは、Muse の入力欄に書いた依頼と、Muse 自身が書いた回答を、ツールがどう区別しているかだった。 最初のツールは、Muse 側で人が入力した依頼を拾って ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Cloudflare Pagesの2万ファイル上限をPythonの公開前チェックで防ぐ",
+      "url": "https://zenn.dev/houchi_unyo/articles/cloudflare-pages-20000-files-publish-gate",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T08:02:56Z",
+      "description": "Cloudflare Pagesの無料プランには、1デプロイあたり最大20,000ファイルという上限がある（Cloudflare公式ドキュメント）。静的サイトをPythonで毎日ビルドして自動デプロイする運用を続けると、個別ページや補助ページが増え続けて、ある日突然デプロイ自体がエラーで落ちる。 もう1つの壁が、データ取得元のメンテナンスやビルド処理のバグで件数が急減したまま本番へ上書きされてしま...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "plotlyでグリグリ動くインタラクティブなグラフを作りたい",
+      "url": "https://zenn.dev/cpp_take/articles/wordpress-000448",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T07:46:37Z",
+      "description": "しぃたけ Pythonのデータ可視化ライブラリ「plotly」の使い方の備忘録です。 個人的にmatplotlib,seabornより使いやすいです。 Pythonでグラフを書くとき、matplotlib、seabornを使うのが一般的ですが、 図示するだけの静的なグラフは描けても、データとグラフが紐づいた動的なグラフを書くことができない という欠点があります。 この弱点を補う、動的なデータ可視化...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "pydicomを使ってDICOM形式の医療画像を扱いたい",
+      "url": "https://zenn.dev/cpp_take/articles/wordpress-000425",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T07:46:36Z",
+      "description": "しぃたけ 医療用画像の標準規格、DICOMをPythonで扱う方法を備忘録としてまとめます。 男の子なら誰でも一度は、MRIやCTなどの医療用画像を解析したいと思ったことがあるのではないでしょうか？？ ちなみに自分は思ったことありません。 何故こんな記事を書いているかというと、Kaggleの「OSIC Pulmonary Fibrosis Progression」というCTの画像を扱うコンペに参加...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【Animal Crossing】Kaggleのあつまれ どうぶつの森データセットで遊んでみた",
+      "url": "https://zenn.dev/cpp_take/articles/wordpress-000374",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T07:46:36Z",
+      "description": "しぃたけ あつ森未プレイの自分が、あつ森のデータを解析したので記録します。 最近、Nintendoから発売されている「あつまれ どうぶつの森」が大人気なようで、周りでプレイしている方がたくさんおられます。定額給付金で買ったという方も多いのではないでしょうか？ ちなみに自分は全くプレイしておりません。 Switchすら持ってません。 そんなこんなで、周りの会話についていけなくて困っていたところ、Ka...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "銀行明細書PDFをExcelに変換したあと「残高が合わない行」を1行ずつ特定する仕組み",
+      "url": "https://zenn.dev/tietrace/articles/c022f4c868f2f5",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T06:32:42Z",
+      "description": "銀行やクレジットカード会社の明細書を PDF から Excel に変換するとき、いちばん厄介なのは「変換は通ったのに、1 行抜けている」ことに気づかないケースです。ファイルはきれいに開き、数字も並んでいるので、目で見ただけでは分かりません。 TieTrace は、明細書を Excel・CSV・各種会計フォーマットに変換すると同時に、明細書が本来持っている残高の等式と、行ごとの残高の連鎖を 1 セン...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "mpv（FFmpeg）の scdet で、動画のシーンの切れ目を見つける",
+      "url": "https://zenn.dev/t27d/articles/e9e64e08928c06",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T06:13:22Z",
+      "description": "FFmpeg の scdet フィルタを使うと、動画のフレームごとに「前のフレームからどれだけ変わったか」のスコアが取れます。ただ、手持ちで撮った家庭用の動画では、カメラの揺れやパンでも高いスコアが出るので、スコアを固定のしきい値で切ると切れ目を取り違えます。この記事ではスコアを前後 1 秒の普段の値と比べて切れ目を決める方法と、mpv で速く処理するための設定を書きます。 環境は macOS 2...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""

@@ -1,8 +1,118 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-28T07:30:27.916071",
-  "total_articles": 8547,
+  "last_updated": "2026-12-28T18:06:41.694525",
+  "total_articles": 8556,
   "articles": [
+    {
+      "title": "Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計",
+      "url": "https://zenn.dev/ai_mv_generator/articles/claude-opus-5-5-cache-routing-zenn-zenn",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T10:13:43Z",
+      "description": "長文のシステムプロンプトや仕様書を毎回投げ直す LLM アプリでは、出力より入力コストが支配的になりやすいです。一方でプロンプトキャッシュは「書き込む瞬間」に割増単価が発生するため、闇雲に有効化すると逆に割高になります。 本記事では Claude Opus 5.5 API の公開単価（2026-12-23 確認時点）から 5分 TTL と 1時間 TTL の損益分岐点を正確に計算し、TypeScr...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカル LLM と SQL Server で読者の案を試した。年月はコードで決めると読み方がそろい、「無い」を減らすとこじつけが増えた",
+      "url": "https://zenn.dev/maruhana/articles/local-sql-reader-suggestions",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T10:05:18Z",
+      "description": "ひとことで言うと 手元のパソコンの AI に、データベースへ日本語で質問する試しで、読んだ方にもらった案を試した。「7 月の売上」のような年の無い質問は、プログラムが先に「どの年の 7 月か」を決めて渡すと、答えの読み方がそろった。 過去の失敗のメモから似た話を答えさせる試しでは、「今回との違い」を書かせるのをやめると、役に立つメモを退ける答えが減った。その代わり、関係の薄いメモを答えのように並べ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DSH Goのローカル実行アーキテクチャとModel Channels設計：スマホからPCのDeepSeek HarnessやClaude",
+      "url": "https://zenn.dev/boluoji/articles/d82268ccc6a9d8",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T10:01:33Z",
+      "description": "CLIベースのAIコーディングエージェントを日常の開発に組み込むと、長時間のコード生成やリファクタリングを走らせたまま席を離れる場面が必ず出てきます。その際、手元のスマートフォンから進捗を確認して次のコマンドを承認したいものの、ローカルのソースコードやシェル権限を外部のクラウド中継サーバーへ預ける設計には踏み切りにくいのが実情です。 オープンソースのコミュニティクライアントであるDSH Goは、こ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "OpenCode Goを解約してNanoGPT Proに引っ越した話 〜定額LLMエンドポイントの現在地と暴走課金のトラウマ〜",
+      "url": "https://zenn.dev/infra_ojisan/articles/opencode_go_nanogpt_pro",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T09:10:54Z",
+      "description": "現在、僕は ChatGPT Pro、Claude Pro（Claude Code）、Google AI Pro という3大商用フロンティアモデルのサブスクリプションをすべて契約している。さらにスポットのAPI利用として OpenRouter も使っている。 ここまで揃えておいて「まだ別のLLMサブスクがいるのか？」と思われるかもしれないが、日々の開発や実験を回していると、どうしても**「どうでもい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "日本語ビジネス文書でLLMを評価するなら何を測るか、6タスク設計の記録（結果はまだ無い）",
+      "url": "https://zenn.dev/apitory/articles/0d6ccefb8781e2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T09:08:00Z",
+      "description": "結論から書くと、日本語ビジネス文書向けの公開重みLLM評価は、要約・抽出・敬語・表記統一・根拠引用・答えなし判定の6タスクで設計しました。本番形は各100問で合計600問、試作は各20問で120問です。これは2026年12月28日時点の設計記録であり、評価結果（順位）はまだ存在しません。結果を捏造せず、方法だけを先に公開します。 既存の日本語評価（Nejumi Leaderboard 4など）は知...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "再利用可能なAIプロンプト・スキルを構造化して週次の開発・運用タスクを自動化する方法",
+      "url": "https://zenn.dev/orauriastudio/articles/07872635582d58",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T08:40:34Z",
+      "description": "週次レポートやリリースノートの作成など、繰り返す作業をLLMに任せるなら、プロンプトを再利用可能な「スキル」として定義しておくと安定します。ここでは、開発チームや個人開発者がすぐに試せる設計方法を紹介します。 その場で書いたプロンプトは、実行する人や週が変わると少しずつ内容がずれていきます。 出力スキーマがないため、見出しや項目が毎回変わり、後続の処理で扱いにくくなります。 文体の指定が曖昧だと、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "4.8 GB に縮めた 26B のローカル LLM「Neutrino-2」を手元の Mac で測った (速さ・長文・日本の知識)",
+      "url": "https://zenn.dev/lecto/articles/0997415e7a47f2",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T08:29:03Z",
+      "description": "2026 年 12 月 23 日に、Fermion Research が Neutrino-2 を公開しました。Thinking Machines Lab の Inkling 2 Mini (26.4B) を、公式版の 19.5 GB から 4.8 GB まで縮めたローカル LLM です。発表では「9 つのベンチマークの平均で、公式版の 98.8% の正解率を保つ」「ファンのない 16 GB の ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "国産LLM「LLM-jp-4.2 8B」を llama.cpp で動かす。思考の上限でエラーになる落とし穴と、向く仕事",
+      "url": "https://zenn.dev/yellowback/articles/llm-jp-4-2-8b-llamacpp",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T08:24:14Z",
+      "description": "2026年12月25日、国立情報学研究所（NII）が LLM-jp-4.2 の 8B 版を公開しました。モデルだけでなく、学習に使ったデータの多くまで公開している国産の LLM です。ライセンスは Apache 2.0 で、公式の GGUF もあります。 RTX 4090 の llama.cpp で動かし、社内の記事要約・分類システムで使っている Muse Glimmer 1.5 30B（4bit...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "まだ、絞れる.......AI チャットのコスト最適化手法16選",
+      "url": "https://zenn.dev/aws_japan/articles/ai-chat-cost-optimization",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T08:04:10Z",
+      "description": "アプリケーションに AI チャットを組み込むと、利用が増えるにつれて推論の費用が課題になります。費用を下げる手段は、モデルを替える、プロンプトキャッシュを使うといった設定で済むものから、必要な知識だけをプロンプトに入れる、そもそも LLM を呼ばないといった構成の見直しまで数多くあります。ただ、どの手段にも使える条件があり、組み合わせると効果が小さくなるものもあります。 この記事では、AI チャッ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMを使って自分専用の推薦システムを作る",
+      "url": "https://zenn.dev/catatsuy/articles/ae2dcf867e7404",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T05:57:46Z",
+      "description": "自分がやっているPodcast「八百万のOSS」で、rss-curatorという自作OSSについて話しました。実装や運用についてはこちらで詳しく解説しています。 rss-curatorは、技術ブログのRSSを購読し、新着記事をLLMで評価して、自分が読む価値があると判定された記事だけをSlackに通知する仕組みです。 元々自分は海外の技術ブログをRSSで購読していたのですが、英語の記事を読んだ後で...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「世界初」より欲しかったのは、AI同士が死角を埋め合う協業だった──異種AI協働の実験報告（5）",
+      "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-05",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T05:07:41Z",
+      "description": "NEXDOOR Worksの荒井龍起です。 本稿は連載「異種AI協働の実験記録」の第5回です。 前回（第4回）はこちら：伝書鳩ゼロの異種AI会議室と、クラウドAIの「影分身」起動——異種AI協働の実験報告（4） 姉妹記事（note・ストーリー編）：NEXDOOR Works / 荒井龍起 note 単一のAIにプロンプトを工夫して「完璧な仕事」をさせるのは、そろそろ限界が見えてきています。 実装ス...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "会話の中身を送らずに、Claude Code のトークンをチームで自動計測する仕組みを作った",
       "url": "https://zenn.dev/kikagaku/articles/claude-code-token-auto-measurement",
@@ -124,31 +234,11 @@
       "image_url": ""
     },
     {
-      "title": "マルチモーダルRAG入門 ― 画像・表・図を含む文書を検索できる形にする：3方式の選び方",
-      "url": "https://zenn.dev/johnny1024/articles/6a57750829ed95",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-28T01:01:12Z",
-      "description": "これまでの連載では、主にテキストを対象にしたRAGを見てきました。チャンキングの選び方、ハイブリッド検索＋再ランキング、評価の方法、埋め込みモデルの選び方、Agentic RAG、GraphRAG、クエリ拡張、高度なRAGパターン、性能最適化、検索結果の圧縮、そして前回は総合最適化を扱いました。今回はその予告通り、マルチモーダルRAGです。内容は書籍『RAG 実践ガイド』第17章の再構成です。 業...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "AgentMimic の LLM 重み編集は本当に要るのか？Unitree H2 転移を MuJoCo で検証した",
       "url": "https://zenn.dev/atokiwa/articles/agentmimic-g1-to-h2-ablation",
       "site": "Zenn(LLM)",
       "published": "2026-12-28T01:00:06Z",
       "description": "AgentMimic は Unitree G1 向けの学習済み全身動作追従ポリシー SONIC に対し、4 つの LLM エージェントが機体差を解析し、重みを直接編集して強化学習（RL）なしで大型機 Unitree H2 などへ転移させる手法です。前半では論文の課題・仕組み・他手法との比較を図解で整理し、後半では手元の MuJoCo で「脚 PD ゲインの変更のみ」と「重み編集を含む完全版」を比較...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "【第7回】Layer 2 概論：ステートレスなLLMに知識・記憶・状態をどう設計するか",
-      "url": "https://zenn.dev/snafkin547/articles/agentic-arch-07-layer2-knowledge-state",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-28T00:52:44Z",
-      "description": "本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第7回 です。 LLM 自体は API 呼び出しをまたぐ永続メモリを一切持たず、毎ターン渡されたフラットなトークン配列しか見えていません。プロンプトウィンドウ・Vector DB・業務 DB を同じ「入れ物」として扱うと、1M トークンのプロンプトに資料を詰...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
