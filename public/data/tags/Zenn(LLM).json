@@ -1,34 +1,194 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-28T00:46:05.995984",
-  "total_articles": 8534,
+  "last_updated": "2026-12-28T07:30:27.916071",
+  "total_articles": 8547,
   "articles": [
     {
-      "title": "Measuring Repeated Prefill Work on Self-Hosted GPUs Before Scaling Out",
-      "url": "https://zenn.dev/corbenic/articles/4c5638e5c0a0c7",
+      "title": "会話の中身を送らずに、Claude Code のトークンをチームで自動計測する仕組みを作った",
+      "url": "https://zenn.dev/kikagaku/articles/claude-code-token-auto-measurement",
       "site": "Zenn(LLM)",
-      "published": "2026-12-27T22:58:45Z",
-      "description": "If your self-hosted LLM cluster sits at 85% GPU utilization, it is easy to assume you need more GPUs. In reality, high utilization only tells you the hardware is busy—it does not tell you how much of ...",
+      "published": "2026-12-28T04:00:05Z",
+      "description": "株式会社キカガクでソフトウェアエンジニアをしています、茂木 駿太です。普段は法人向けの e ラーニングサービス AIDX-Navi の開発を担当しています。 前回の記事では、チームの Claude Code のトークン消費を測り、設定のスリム化と会話の区切り方を見直しました（前回の記事はこちら）。ただ、1 回測って対策を入れても、放っておけば数週間で元に戻ります。 そこで今回は、会話の中身を外に出...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
     },
     {
-      "title": "AIレビューのモデル比較で、答えが課題に漏れていた：Sonnet・Opus・振り分けの実験記録",
-      "url": "https://zenn.dev/shoyomayabot/articles/ai-code-review-bench-leak",
+      "title": "書かせるより、名前だけ答えさせる: 1.58ビット言語モデルの記憶スタックをCPU 4コアで測る",
+      "url": "https://zenn.dev/heinrichneb/articles/1ceb7dacbe0a44",
       "site": "Zenn(LLM)",
-      "published": "2026-12-27T22:08:41Z",
-      "description": "AI にプルリクエスト（PR）をレビューさせるとき、「どのモデルを使うか」「安いモデルと高いモデルをどう組み合わせるか」は、費用と手間に直結します。 私は実験用のリポジトリ（agent-lab）で、Claude の Haiku・Sonnet・Opus と、「ふだんは Sonnet、危ないときだけ Opus」という振り分け（auto）を比べました。ところが、まとめた結果を別の AI に点検させたとこ...",
+      "published": "2026-12-28T03:23:31Z",
+      "description": "論文「Naming Beats Writing: An End-to-End Memory Stack with a 1.58-Bit Language Model on Four CPU Cores」（Heinrich Neb、2026年）の日本語要約です。数値は論文と同じもので、保存してある生の回答から再計算して確かめています。角括弧は95%信頼区間、†は記録文書にだけ残る数値です。 精度と時...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
     },
     {
-      "title": "日本語WebページをJSONにする2Bモデル「Yomitori-2B」を公開しました",
-      "url": "https://zenn.dev/naveed92/articles/6342b2ddc7aa2c",
+      "title": "pstackに足した自作Skillを解説する",
+      "url": "https://zenn.dev/genai/articles/pstack-custom-skills-deep-dive",
       "site": "Zenn(LLM)",
-      "published": "2026-12-27T21:36:17Z",
-      "description": "日本語のWebページから、JSON Schemaで指定したフィールドを抽出する小型モデル「Yomitori-2B」を公開しました。Qwen3.5-2BをLoRAでファインチューニングしたモデルで、GGUF版は最小1.29 GBです。 モデル：naveed92/yomitori-2b GGUFファイル（llama.cpp用）：naveed92/yomitori-2b-GGUF ベンチマーク：Yomi...",
+      "published": "2026-12-28T03:00:05Z",
+      "description": "年末は餅と雑煮を食べるのが楽しみなオメガマスターです。 餅は何派ですか？私はもっぱら磯辺焼きでござんす。 さて2026年12月12日に、「pstackに足した自作Skill紹介」というタイトルでLTをしました。pstackというSkill集を土台にして、そこに自分で足したSkillやコマンドを5つのジャンルに分けて紹介する内容です。 ただ、LTでは話せなかった事、話しておけばよかった事があったので...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Gemini Decisionに音声を直接渡して、電話の用件を振り分けられるか",
+      "url": "https://zenn.dev/genax_corp/articles/20261222-gemini-decision-voice-agent",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T03:00:00Z",
+      "description": "こんにちは。 Gen-AX Researchエンジニアの箕輪です。 今回は、音声をそのまま入力できる Gemini Decision を使って、電話の用件を担当の窓口に振り分けられるかを検証した結果について紹介します。 電話の用件の振り分けを Decision Model に任せるとき、音声を直接渡しても、文字起こしを渡した場合と同じくらい正しく振り分けられるかを検証しました。要点は以下の 3 つ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "1日かけてAIと手を動かす「AIアクションデー」を開発部で5回開いた話",
+      "url": "https://zenn.dev/port_inc/articles/dd90fc873d0ba4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T02:56:22Z",
+      "description": "本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年、社内で「AIアクションデー」というイベントを続けてきました。参加者がまる1日（最初の全社の回だけは半日）かけてAIで手を動かし、結果を共有する日です。 4月から8月までは、毎週30分の講義型イベント「AIキャッチアップ会」も開いていました。キャッチアップ会が「聞いて知る場」なら、アクションデーは「手を動かして体...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MiniCPM5-15B-A2.5BをVRAM 6GBで実測：-ncmoe 16で生成42.8 tok/s、12は上限超え",
+      "url": "https://zenn.dev/localai_lab/articles/minicpm5-15b-a2-5b-vram-6gb",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T02:55:29Z",
+      "description": "VRAM 6GBのGPUで、MoE型のモデルはどこまでGPUに載せられるのか。 MiniCPM5-15B-A2.5B（Q4_K_M）をGeForce GTX 1660 Tiで動かし、GPUとCPUの分け方を変えながら測りました。 計測には、llama.cppに付属する llama-bench を使用。測定日は2026年12月24日。 この記事は、ブログの本編を短くまとめた要約版です。本編へのリンク...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントの「完了しました」をCIみたいに受け取る ― 委任指示書と検収チェックリスト",
+      "url": "https://zenn.dev/moco_museai/articles/3783d4914fd788",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T02:45:19Z",
+      "description": "コーディングエージェントやブラウザ操作エージェントに仕事を任せると、生成そのものより、完了報告を受け取ってマージ／公開／送信を承認する場面で手戻りしがちです。 「完了しました」と返ってくる。信じて次に進む。あとで diff や公開画面を開いたら、終わっていない、あるいは頼んでいない箇所まで変わっている。直す作業は「何がどこまで変わったか」の特定から始まるので、自分でやるより長くなることがあります。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Jev 1.16 LTSafeを48件で再測 — 0.9のしきい値はそのまま使えなかった",
+      "url": "https://zenn.dev/jodycraft/articles/jev-1-16-48-remeasure",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T02:35:40Z",
+      "description": "📋 この記事の前提 連載の続編です。前回の判定モデルの勢力図2026年10月版では、設備点検記録48件・同じ3問でJev 1.13とd1系を比べました。今回は、12月16日に出たJev 1.16を、同じ48件・同じ3問で測り直します 製造業のDX担当・生産技術・AI導入を検討している開発者向けです。Jevや判定モデルを初めて知る方は、Jevとd1を設備点検記録48件で実測比較を先に読むと話が早いで...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "KVキャッシュを2KBに圧縮して、そのままAttentionを計算する仕組み",
+      "url": "https://zenn.dev/ai_practitioner/articles/3a8cb21a8ed397",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T02:30:06Z",
+      "description": "長い入力を扱うLLMでは、KVキャッシュの容量を減らしても、デコードが速くなるとは限らない。圧縮したK/Vを毎層で復元すると、その処理が新たなボトルネックになるからだ。 2026年12月24日公開の論文「The 2KB Token」[1] は、層をまたいだ圧縮表現を使い、K/Vを展開せずにAttentionを計算するKVBitsを提案している。 Qwen3-4Bは36層、KV head数8、hea...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Opus 5.6・Sonnet 5.6への移行で壊れる箇所——content[0].text・過去ターン編集・nullable",
+      "url": "https://zenn.dev/sktt_panda/articles/claude-api-opus-5-6-migration-breaking-2026-12",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T01:45:04Z",
+      "description": "Opus 5.6 / Sonnet 5.6 は、5.5 からモデル ID を差し替えるだけでは動かないことがある。公式の「What's new」は、Opus 5.6 で8件、Sonnet 5.6 で9件の破壊的変更を挙げている 多くのコードに効くのは3つ。thinking が常にオンで、レスポンスが thinking ブロックから始まる（content[0].text が壊れる）、過去ターンを書き...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI が書いたブログ記事の「数字」を、公開前に出典で確かめる ― 確かめられない数字は消す",
+      "url": "https://zenn.dev/moneystock/articles/ai-blog-source-check",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T01:39:27Z",
+      "description": "LLM にブログ記事を書かせると、文章はそれらしくなります。困るのは数字です。 1文目は制度の数字なので確かめられます。2文目の「約7割」は、どこの調査なのか、本当にある調査なのか分かりません。読み手は数字を信じやすいので、根拠のない数字がいちばん危ないところです。 そこで、記事を書く仕組みに「公開前の出典確認」を足しました。方針は1つです。 出典で確かめられない数字は、公開する記事に残さない。 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Sakana AI Applied Research Labの4研究を読む：測る、動かす、選ぶ金融AI",
+      "url": "https://zenn.dev/kentaro36/articles/sakana-applied-research-lab",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T01:12:14Z",
+      "description": "Sakana AIのApplied Research Labは、金融・経済という複雑な現実のシステムを、測り、動かし、選ぶための研究を積み重ねています。 2026年11月24日、Sakana AIは、研究成果を大規模で複雑な現実世界のシステムに応用するための新しい研究組織「Applied Research Lab」を発表しました。 最初の研究プログラムは、金融・経済を対象とするComputatio...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "マルチモーダルRAG入門 ― 画像・表・図を含む文書を検索できる形にする：3方式の選び方",
+      "url": "https://zenn.dev/johnny1024/articles/6a57750829ed95",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T01:01:12Z",
+      "description": "これまでの連載では、主にテキストを対象にしたRAGを見てきました。チャンキングの選び方、ハイブリッド検索＋再ランキング、評価の方法、埋め込みモデルの選び方、Agentic RAG、GraphRAG、クエリ拡張、高度なRAGパターン、性能最適化、検索結果の圧縮、そして前回は総合最適化を扱いました。今回はその予告通り、マルチモーダルRAGです。内容は書籍『RAG 実践ガイド』第17章の再構成です。 業...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AgentMimic の LLM 重み編集は本当に要るのか？Unitree H2 転移を MuJoCo で検証した",
+      "url": "https://zenn.dev/atokiwa/articles/agentmimic-g1-to-h2-ablation",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T01:00:06Z",
+      "description": "AgentMimic は Unitree G1 向けの学習済み全身動作追従ポリシー SONIC に対し、4 つの LLM エージェントが機体差を解析し、重みを直接編集して強化学習（RL）なしで大型機 Unitree H2 などへ転移させる手法です。前半では論文の課題・仕組み・他手法との比較を図解で整理し、後半では手元の MuJoCo で「脚 PD ゲインの変更のみ」と「重み編集を含む完全版」を比較...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【第7回】Layer 2 概論：ステートレスなLLMに知識・記憶・状態をどう設計するか",
+      "url": "https://zenn.dev/snafkin547/articles/agentic-arch-07-layer2-knowledge-state",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T00:52:44Z",
+      "description": "本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第7回 です。 LLM 自体は API 呼び出しをまたぐ永続メモリを一切持たず、毎ターン渡されたフラットなトークン配列しか見えていません。プロンプトウィンドウ・Vector DB・業務 DB を同じ「入れ物」として扱うと、1M トークンのプロンプトに資料を詰...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "4B〜14BローカルLLMはどこで壊れるのか ── コネクトフォー × ヨット × 麻雀の「3段の物差し」で測る認知の断層",
+      "url": "https://zenn.dev/sinonomelab202/articles/e89005c02fc479",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T00:35:59Z",
+      "description": "※麻雀・ヨット・コネクトフォーの細かいルールを知らなくても読める構成です。 本稿は、麻雀ベンチマーク（Tier 4）で軒並み足切りラインの下に沈んだ 4B〜14B 級の小型ローカル／オープンモデルを、ヨット（Tier 2）・コネクトフォー（Tier 1A）を加えた「3段の物差し」へ横断投入し、壊れ方の構造と実務上の境界線を解剖した実測レポートです。 第7弾・第8弾では、クラウドの軽量帯（$0.05...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI の採点役に止める権限を持たせた記録24件。不合格10件と送らなかった物を数える",
+      "url": "https://zenn.dev/crossclub_lab/articles/llm-reviewer-stop-authority-24-records",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T00:35:54Z",
+      "description": "LLM に別の LLM の成果物を採点させ、不合格なら先へ進めない決まりを置くと、「どこで差し戻されるのか」「止めた物はその後どうなったか」が気になります。筆者の自動運用に残った採点の記録を、1行ずつ数え直しました。 この記事で分かること 採点24件のうち不合格は10件。10件すべてに、採点表の必須項目の失敗が含まれていた 一度でも不合格になった物は8点。うち6点は後の回で合格し、2点は記録上の最...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIを使うなら知っておきたい、コンテキストの基本",
+      "url": "https://zenn.dev/hyuunyackman/articles/context-basics",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-28T00:00:05Z",
+      "description": "AIと長くやり取りしていると、「最初に伝えた決まりを忘れた」「話が長くなるほど、答えがずれてきた」ということがあります。これは、AIが答えるときに読むコンテキストに、限りがあるためです。 AIに長い仕事を任せるのが当たり前になった今、AIが何を読んで答えているのかを、あらためて見直してみます。今回はClaude Codeを例にしています。 コンテキストは、AIが答えるときに読む情報のすべてです。A...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "すきま時間に AI とキャリアの棚卸し。運転中に Claude の音声と自作の MCP サーバーで想定問答を 8 問作った",
+      "url": "https://zenn.dev/yamamotosaishu/articles/claude-voice-mcp-interview-qa",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-27T23:35:39Z",
+      "description": "先日、車を運転しながら、面接の想定問答を 8 問作りました。使ったのは、Claude のスマホアプリの音声の会話と、私が作って運用している CareerCentral AI の MCP サーバーです。私が声で話した内容を Claude が文章に整えて、そのまま私のサービスの想定問答に保存する、という流れです。保存の時刻で見ると、1 問目を保存してから 8 問目を保存するまでが約 30 分でした。用...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -39,26 +199,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-27T18:14:56Z",
       "description": "Antigravity CLI（agy）を headless モード（-p / --print）でスクリプトや自動処理から呼び出した際、処理がエラー終了したようには見えないのに標準出力が空になる現象に遭遇しました。 原因を追ってみると、headless モードでは権限承認のプロンプトを表示できないためにツール実行が自動拒否されており、さらに厄介なことに終了コードが 0 で返っていました。明示的にコ...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "SillyTavern ロールプレイの API 代が 2.8 倍になる原因：Prompt Caching とロアブック配置の実測",
-      "url": "https://zenn.dev/foreverse/articles/8eb1a42edc949e",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-27T16:54:36Z",
-      "description": "スマホ版SillyTavernチャットソフトおよび自前キークライアントを制作している時、とてもぎこちないことに出会った：多くの人はDeepSeekあるいはClaudeのキャッシュが安いからこそインターフェースを繋ぎに行ったのに、30ラウンドの請求を走らせた後に却って費用が2.8倍高くなったことに気づいた。最初はモデルの出力が長すぎるのだと思い、そこで同じ1800 tokenのV3カードに12条のワ...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Claude課金版で議事録を作らせた実測：誤りは無料版と同じ1件だった",
-      "url": "https://zenn.dev/komichiseisaku/articles/d501c842f2c005",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-27T15:24:34Z",
-      "description": "結論から書きます。同じ文字起こしをClaudeの課金版（Pro）に渡して議事録を作らせたところ、議事録化の誤りは1件で、無料版と同数でした。課金しても誤りは減らず、間違う場所が変わっただけです。ただし課金版だけ、文字起こしの表記揺れに自分で注意書きを付ける、という無料版にない動きがありました。 この記事は、AI道具の実験室で公開している実測（実験16）のZenn版です。条件と数字は元記事の記録のま...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -129,16 +269,6 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-27T09:21:32Z",
       "description": "きりたん「霊夢、占い結果だけで決めんの？投票も見るべきよ。」 霊夢「占い結果だけに頼らず、行動と言葉遣いも見るわよ。」 きりたん「霊夢、行動と発言だけ見てんの？占い結果無視すんの？」 じゃあどうしろっていうんだ。 自宅のサーバーで、12人のAIにチャット人狼をさせてみました。上のやり取りは、初日のログから2人の発言を抜き出したものです。きりたんが最初の一言を放ってから、逆のことを言い出すまで約5秒...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "「最中」はもなか？さいちゅう？ 漢字の読み分けはLLMより Open JTalk + tsqyomi が正確だった",
-      "url": "https://zenn.dev/yellowback/articles/kanji-reading-openjtalk-tsqyomi",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-27T09:03:34Z",
-      "description": "「和菓子屋で 最中 を買った」はモナカ、「食事の 最中 に電話が鳴った」はサイチュウです。こうした語の読みは、辞書を引くだけでは決まりません。 そこで、辞書の候補からローカル LLM（Muse Glimmer 1.5 30B、4bit）に選ばせてみました。ところが、辞書だけの場合より不正確 になりました。うまくいったのは、辞書と BERT 型の小さなモデルの組み合わせです。 tsqyomi のモデ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

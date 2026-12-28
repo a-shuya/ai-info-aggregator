@@ -1,8 +1,48 @@
 {
   "site": "Zenn(NLP)",
-  "last_updated": "2026-12-28T00:46:05.995984",
-  "total_articles": 242,
+  "last_updated": "2026-12-28T07:30:27.916071",
+  "total_articles": 246,
   "articles": [
+    {
+      "title": "自作 IME の変換ミスを追ったら評価リークが見つかった話 — 自作 LM を手放して本家 KenLM trie に乗り換えるまで",
+      "url": "https://zenn.dev/kuwafu1618/articles/9a10dd62709d9a",
+      "site": "Zenn(NLP)",
+      "published": "2026-12-28T02:16:05Z",
+      "description": "自作しているクロスプラットフォーム日本語 IME の mokz は、LLM で文章を生成するタイプではありません。辞書と 4-gram の統計言語モデルで候補を作り（Stage 1）、軽量な識別リランカーで並び替える（Stage 2）という、C++20 製の非 LLM・ローカル完結のパイプラインです。 公開してから少しずつ改善を回していたある日、日常使いの中で 「わけ」と打つと「理由」が 1 位に...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "spaCy で英文の5文型（SVOC）を判定するエンジンを作って、正解率を測った",
+      "url": "https://zenn.dev/horibe/articles/svoc-engine-spacy",
+      "site": "Zenn(NLP)",
+      "published": "2026-12-27T23:40:41Z",
+      "description": "英文を入れると、学校で習う SVOC と第何文型かを返すプログラムを作りたかった。 最終的に CLI と Web API の形にした。 ルールを作るときに使っていない例文で測ると、正解率は 92.9%（42文中39文）。外れた3文には共通点があり、それがこの記事でいちばん書きたいことである。 英文の構造解析そのものは spaCy（en_core_web_sm）に任せる。 spaCy は単語ごとに「...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "日本語WebページをJSONにする2Bモデル「Yomitori-2B」を公開しました",
+      "url": "https://zenn.dev/naveed92/articles/6342b2ddc7aa2c",
+      "site": "Zenn(NLP)",
+      "published": "2026-12-27T21:36:17Z",
+      "description": "日本語のWebページから、JSON Schemaで指定したフィールドを抽出する小型モデル「Yomitori-2B」を公開しました。Qwen3.5-2BをLoRAでファインチューニングしたモデルで、GGUF版は最小1.29 GBです。 モデル：naveed92/yomitori-2b GGUFファイル（llama.cpp用）：naveed92/yomitori-2b-GGUF ベンチマーク：Yomi...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「最中」はもなか？さいちゅう？ 漢字の読み分けはLLMより Open JTalk + tsqyomi が正確だった",
+      "url": "https://zenn.dev/yellowback/articles/kanji-reading-openjtalk-tsqyomi",
+      "site": "Zenn(NLP)",
+      "published": "2026-12-27T09:03:34Z",
+      "description": "「和菓子屋で 最中 を買った」はモナカ、「食事の 最中 に電話が鳴った」はサイチュウです。こうした語の読みは、辞書を引くだけでは決まりません。 そこで、辞書の候補からローカル LLM（Muse Glimmer 1.5 30B、4bit）に選ばせてみました。ところが、辞書だけの場合より不正確 になりました。うまくいったのは、辞書と BERT 型の小さなモデルの組み合わせです。 tsqyomi のモデ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "大規模言語モデルのアーキテクチャと推論：小さなDecoderを実装する",
       "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-09",
