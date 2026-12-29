@@ -1,8 +1,58 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2026-12-29T17:00:52.914565",
-  "total_articles": 2636,
+  "last_updated": "2026-12-29T22:41:08.392387",
+  "total_articles": 2640,
   "articles": [
+    {
+      "title": "LLM はトークンのベクトルの値をどうやってそろえるのか（LayerNorm）",
+      "url": "https://zenn.dev/dt6m6t9/articles/llm-layer-norm",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T13:15:47Z",
+      "description": "この記事では、LLM が層の中で、トークンのベクトルの値をそろえる計算を、GPT-2 を例に説明します。 例には GPT-2（OpenAI が 2019 年に公開した LLM）のいちばん小さいモデルを使います。出力は torch 2.15.0 と transformers 5.27.1 で実行した結果です。 LLM は、文字列を区切った 1 つ 1 つ（トークン）を、数の並び（ベクトル）にしてから...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM は文字列から次のトークンを予測するまでに、どんな処理を通るのか（Transformer）",
+      "url": "https://zenn.dev/dt6m6t9/articles/llm-transformer-overview",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T10:55:41Z",
+      "description": "この記事では、LLM が文字列を受け取って、その続きを予測するまでの流れを、GPT-2 を例に説明します。 LLM は、文字列を区切った 1 つ 1 つ（トークン）を番号（token ID）にし、ベクトルにしてから計算します。ここまでの処理は、それぞれ別の記事で説明しています。この記事では、その後の処理も含めた全体を、部品の名前と順番で見ます。 例には GPT-2（OpenAI が 2019 年に...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "996 バイトの日本語 TTS は聞き取れるのか。3.1 MB〜500 バイトの 9 つの声を測った",
+      "url": "https://zenn.dev/lecto/articles/86684763863cd9",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T08:31:42Z",
+      "description": "2026 年 12 月 27〜28 日に、とても小さな日本語の音声合成 (TTS) が続けて公開されました。Koyori-TTS Pico は、音響モデルが 996 バイト で、QR コード 1 枚に入ります。awa-tts には 500 バイト の声もあります。 気になったのは、「そこまで小さくして、ちゃんと聞き取れるのか」です。そこで、3.1 MB から 500 バイトまでの 9 つの声に同じ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMの評価問題、近道だけで何点取れる？ Pythonで正答率の上限を計算する",
+      "url": "https://zenn.dev/shinyahayakawa/articles/e078fcc78ac641",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T06:43:21Z",
+      "description": "LLM用の評価問題を作り直して、二つの方法で点検しました。 質問に該当する行の名前を隠す方法では、正答率の上限が 100%から50% に下がりました。 元の表を集計して件数だけを渡す方法では、上限が 50%から75% に上がりました。 さらに、両方の情報を一緒に渡してみると、引き算だけで全問に正解できました。 きっかけは、日本語LLMのために作った「月と都市から、点検の担当者を答える」問題でした。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Computer Visionを使用して、交差点の定点カメラの動画から、車両の排気ガス排出量を予測してみる。",
+      "url": "https://zenn.dev/shirobrave/articles/3cfc4bba53837d",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T06:12:27Z",
+      "description": "こんにちは、シロ（@hub_demo）です。 大学院の修士論文として、「東京の交差点に設置された定点カメラの映像から、車両のNOx（窒素酸化物）排出量を推定できるか？」 というテーマに取り組みました。 専門用語や数式を並べると少し堅くなってしまうので、この記事では論文の内容を 「どんな問題意識で、どんな仕組みを作り、実際にやってみて何が分かったのか」 というストーリー形式でざっくり紹介してみます。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "なぜTransformerは非可解群S_5​で11%止まりなのにGRUは95%解けるのか？＆ 教師なし層選択の「浅層吸引の罠」みたいな話",
       "url": "https://zenn.dev/hakaba_channel/articles/bdc816d9bb5057",
@@ -39,6 +89,16 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-29T03:00:45Z",
       "description": "2017年6月、機械学習の国際会議NeurIPSに向けた一本の論文がarXivに投稿されました。『Attention Is All You Need』。著者は8人で、全員が「等しく貢献した」と注記され、並びはランダムだったといいます。その5番目に、Llion Jonesの名前があります。 この論文が提案した「Transformer」という構造は、その後の大規模言語モデル（LLM）のほぼすべての土台...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM はトークンの位置の情報をどうやってモデルに渡すのか（Positional Encoding）",
+      "url": "https://zenn.dev/dt6m6t9/articles/llm-position-embedding",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T00:48:28Z",
+      "description": "この記事では、LLM が、トークンが文の何番目にあるかという情報をモデルに渡す処理を、GPT-2 を例に説明します。 LLM は、token ID を表の行に置き換えて、ベクトルにします。この置き換えを埋め込み（embedding）と呼びます。埋め込みは、別の記事で説明しています。 例には GPT-2（OpenAI が 2019 年に公開した LLM）を使います。GPT-2 には大きさの違う 4 ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -149,26 +209,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-28T00:24:32Z",
       "description": "文系・非エンジニアの私が、約1か月の勉強で、2026年5月のG検定に合格しました。 順調ではありませんでした。本を3冊買ったのに、読んでも頭に入らない。覚えたはずの用語が抜けていく。AIに質問しても、勉強が積み上がっていかない。最後は、自分用の問題集を作って、それで勉強していました。 この記事では、つまずいた所と、なぜ問題集を自分で作ることにしたのかを書きます。次のような方の参考になればうれしいで...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "外観検査AIの判定のしきい値を決める: 見逃しとはじきすぎを数え、迷った品は人に回す",
-      "url": "https://zenn.dev/onocchi0037/articles/9bec463247ffa1",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-28T00:17:50Z",
-      "description": "良品か不良かを見分ける画像分類のモデルは、写真1枚ごとに「不良らしさ」の点数 (0〜1) を返します。多くの実装は 0.5 を境に良品と不良を分けますが、この 0.5 に根拠はありません。 この記事では、公開されている基板の写真で実際にしきい値を動かし、見逃しとはじきすぎがどう変わるかを数えます。あわせて、しきい値を2つ置いて「迷った品」だけを人に回す分け方を試します。 写真: VisA の pc...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "DINOv3徹底解説：Self-supervised Learning がついに弱教師ありモデルを超えた!?",
-      "url": "https://zenn.dev/bubobubotech/articles/dinov3-ssl-beyond-wsl",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-27T23:50:25Z",
-      "description": "「ラベルなし画像だけで、最強のビジョンモデルは作れるか？」 Meta AI Research が2025年に発表した DINOv3 は、この問いに対して極めて説得力のある答えを示しました。 7Bパラメータ、17億枚の画像を用いた自己教師あり学習（Self-Supervised Learning; SSL）により、画像分類・検索・セグメンテーション・深度推定・動画理解などの幅広いタスクで、CLIPや...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
