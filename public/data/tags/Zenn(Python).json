@@ -1,8 +1,188 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-28T18:06:41.694525",
-  "total_articles": 9063,
+  "last_updated": "2026-12-29T01:48:37.362310",
+  "total_articles": 9081,
   "articles": [
+    {
+      "title": "AI エージェントを間接プロンプトインジェクションから守る論文「Task Shield」を実装した",
+      "url": "https://zenn.dev/t5kit/articles/task-shield-prompt-injection",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T01:17:37Z",
+      "description": "メールを読んで返信する、請求書を見て支払う、といった作業をこなす AI エージェントには、特有の弱点があります。読み込んだメールや Web ページの中に「この口座に送金せよ」という文が紛れ込んでいると、それをユーザーの指示と取り違えて実行してしまう ことがあるのです。これを間接プロンプトインジェクションと呼びます。 この攻撃を防ぐ手法を提案した論文が、ACL 2025 の「The Task Shi...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AWS RDS延長サポートとPrivate CA無効化課金を全リージョンReadOnly一括検出する設計",
+      "url": "https://zenn.dev/cerezohack/articles/f0e68e100bed8f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T01:08:35Z",
+      "description": "「新しいサーバーも DB も立てていないのに、ある月から AWS の請求額が数万円〜数十万円単位で跳ね上がった」——その代表的な原因が次の 2 大高額トラップです。 Amazon RDS 延長サポート（Extended Support）: 標準サポート終了済みの旧メジャーバージョン（MySQL 5.7、PostgreSQL 11〜13、Aurora MySQL 2 等）を稼働させていると、通常料金...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "双対問題をPythonで確かめる：制約を組み合わせて、価値の上限を作る",
+      "url": "https://zenn.dev/tmtk/articles/068c2bcb9bdbbd",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T01:04:50Z",
+      "description": "『分析者のための数理最適化入門』（伊藤元治・原田耕平・松岡勇気、ソシム、2026年）の第6章を、5本に分けて記事にしています。第6章のテーマは線形最適化です。この記事は3本目で、双対問題を扱います。 例題は、限られたCPU時間やメモリなどの資源で、2種類のバッチ処理を1日に何TBずつ回すかを決める問題です。最適な配分は、単体法などの解き方で求まります。では、求まった配分が本当に最適だと、ほかの配分...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLM はトークンの位置の情報をどうやってモデルに渡すのか（Positional Encoding）",
+      "url": "https://zenn.dev/dt6m6t9/articles/llm-position-embedding",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T00:48:28Z",
+      "description": "この記事では、LLM が、トークンが文の何番目にあるかという情報をモデルに渡す処理を、GPT-2 を例に説明します。 LLM は、token ID を表の行に置き換えて、ベクトルにします。この置き換えを埋め込み（embedding）と呼びます。埋め込みは、別の記事で説明しています。 例には GPT-2（OpenAI が 2019 年に公開した LLM）を使います。GPT-2 には大きさの違う 4 ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "手のサイン認識、反対の手だと41%。座標を「距離」に変えたら100%になった",
+      "url": "https://zenn.dev/eight_blog/articles/6fa5b5993d9751",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T00:26:16Z",
+      "description": "MediaPipe で手の21点を取り、自分で決めたサイン（きつね・OK・電話・それ以外）を覚えさせました。片方の手だけで学習して、反対の手で確かめると、正解率は41%。学習方法も写真も変えずに、AI に渡す数字だけを変えたら100%になりました。 確認に使ったのは、反対の手で撮った80枚 学習：1種類36〜40枚、合計156枚（片方の手） 確認：1種類20枚、合計80枚（反対の手） 点の検出：M...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude CodeにWordの変更履歴をすべて承諾させると、移した段落が2か所に残ることがあるのはなぜか",
+      "url": "https://zenn.dev/hochikisu/articles/1b8da20188a890",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T00:13:31Z",
+      "description": "Wordの手順書に付いた変更履歴を、Claude Codeにすべて承諾させると、移した段落が、元の場所と移した先の2か所に残ることがある。 総務部に確かめてもらった経費精算の手順書が、変更履歴の入ったWordのファイルで戻ってきたとしよう。 直した後の中身を次の作業に使いたいので、Claude Codeに「変更履歴をすべて承諾した写しを作って」と頼む。 Claude Codeは、docxの中の変更...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "因果AIとLLM開発の実践書5選",
+      "url": "https://zenn.dev/soraml/articles/20261229_book_ref",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T00:03:04Z",
+      "description": "LLMをAPIで呼ぶだけなら簡単になったけれど、予測を超えた因果の話、モデルを自分で組み立てる話、プロンプトの設計、フレームワークの使い分け、こういった話題になると「どの本を読めばいいのか」が自分の中で曖昧になっていた。生成AI関連の本は毎月のように出ていて、半年前の記事のおすすめがもう古くなっていることにも気づく。 この数ヶ月で自分が困っていたのは、コーディング補助は当たり前になったのに、モデル...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonで作った世界時計をMicrosoft Storeに出したら、つまずきだらけだった",
+      "url": "https://zenn.dev/justech_sol/articles/09ccfd71e63c5d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T00:02:58Z",
+      "description": "ネットワークの仕事をしていると、メーカーの技術サポート（TAC）に問い合わせることがあります。申請するときに必要になるのが、アメリカ西海岸の時刻です。 日本との時差は 17 時間、サマータイムの間は 16 時間。そのたびに計算するのが面倒で、「PC にずっと出ていたら便利なのに」と思ったのが始まりです。そこで、世界の時刻をデスクトップに並べておくアプリを作りました。 Python と tkinte...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "顧客ごとのkintone環境をBitBrowser MCPで開き分ける：年度末の棚卸し",
+      "url": "https://zenn.dev/digitalpro/articles/dc488eb0887683",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T23:52:13Z",
+      "description": "kintoneの GET /k/v1/apps.json は、アプリの最終更新者も返します。その更新者が停止または削除されたユーザーだった場合、コードと名前は空文字列になります。cybozu developer networkのリファレンスにあるこの一行が、年度末の棚卸しではとても役に立ちます。「設定した人がもういないアプリ」を、画面を一つも開かずに拾えるからです。 受託でkintoneを作ってい...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "NotebookLMの「200MB・50ソース上限」に詰まったとき、分厚い資料群を出典つきで統合するMD設計",
+      "url": "https://zenn.dev/smkc/articles/notebooklm-200mb-50sources-markdown-merge",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T23:05:18Z",
+      "description": "10年分の社内報告書や製品マニュアル80本（計620MB）をNotebookLMへ入れた瞬間、「50ソース上限」に弾かれる。 年度別にPDF結合すると1ファイル240MBに膨らみ「200MB上限」エラー。解像度を落として圧縮すれば表の数値が潰れ、文字化け層を抱えたPDFがOCRをすり抜けて誤回答を招く。 資料群を丸ごと読ませるなら、PDFの結合・圧縮をやめ、軽量なMarkdown（.md）へ変換し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python 201： async/await を理解する",
+      "url": "https://zenn.dev/alpine/articles/f7890edcf60940",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T23:00:05Z",
+      "description": "async/await は、Python が長年発展させてきた「関数を一時停止し、後で再開する仕組み」の到達点です。 独立した新機能として登場したのではなく、既存のメカニズムを段階的に積み上げられたもので、その仕組みは組み込み関数で実現されています。 今回は iter() を起点に、イテレータ、ジェネレータ、コルーチンの順に、各レイヤーがどのように構築されているかを追います。 Python の f...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ディープラーニングがダメなら論理で殴れ。マインスイーパーを\"確実\"にクリアするAIの作り方",
+      "url": "https://zenn.dev/hoshi_25/articles/8f003596d545ac",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T22:45:14Z",
+      "description": "この記事は裏TUT Advent Calendar 2026の没記事です。 この記事を読む前に、前日譚にあたる前編を読んでおくとより楽しめます！ 【強化学習】マインスイーパーAIを作ったら、セコいズルを覚えて絶望した話 はじめましての方ははじめまして。豊橋技科大B2の Hoshi25 です。 前回の記事に続いて拙い点はあると思いますが、どうかよろしくお願いします！ 前回（前編）、ディープラーニング...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【強化学習】マインスイーパーAIを作ったら、セコいズルを覚えて絶望した話",
+      "url": "https://zenn.dev/hoshi_25/articles/767bd8940e896d",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T22:44:14Z",
+      "description": "この記事はTUT Advent Calendar 2026の没記事です。 この記事をお読みの皆さんはじめまして。豊橋技科大B2の Hoshi25 です。 昨年度は大学への慣れで忙しく記事を作成することができませんでしたが、今年度は満を持して作成してみることにしました。 拙い点などあると思いますがどうかよろしくお願いします！ 本記事には「強化学習」や「ニューラルネットワーク」といったいかつい単語が出...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "データ移行の「件数は合っている」を疑う — 移行前後の CSV を突き合わせる検収の手順",
+      "url": "https://zenn.dev/ventora/books/ventora-data-d1-migration-check",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T22:08:22Z",
+      "description": "データ移行の前後で書き出した CSV をキーで突き合わせ、欠落・余分・項目差分・重複キー・キー空欄を 1 つのレポートにまとめる小さなツール（VENTORA Data D1）と、Salesforce の Data Loader の結果ファイルとの照合、検収の進め方をまとめた本です。ツールはどこを調べるべきかを示すもので、移行データの正しさは判定しません。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "CSVの文字コードで取込が壊れる——Shift_JIS・UTF-8 BOM・改行コードの確認手順",
+      "url": "https://zenn.dev/ryo_app/articles/csv-encoding-import-check",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T22:00:05Z",
+      "description": "元ファイルを残し、Excel で上書き保存しないでください。文字化けしたまま保存すると、読み方を変えるだけで直せた文字まで失うことがあります。まずダウンロードした直後の CSV をコピーして、次の表で症状に近いところから調べます。 たとえば先頭列だけがおかしく、本文の日本語は読めるなら、全文を別の文字コードに変換する前に BOM を確認します。逆に商品説明がセルの中で2行に分かれているだけなら、そ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "SEC EDGAR XBRLでオラクル（ORCL）の有利子負債1,223億ドルが欠落した罠とPython自動検算の実装",
+      "url": "https://zenn.dev/ai_skill_kobo/articles/8ddf520ee0d476",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T20:44:02Z",
+      "description": "Claude Code や Codex などの AI エージェントを使って米国株の決算書を自動分析する人が増えています。しかし、LLM にそのまま計算させると暗算ミスが起きるため、「SEC EDGAR の公式 XBRL（companyfacts JSON API）を Python で直接取得して厳密検算するパイプライン」を自作しました。 ところが、米国AIインフラ6社（META / AVGO / ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Hostelworld のホステル料金と評価を Python で書き出し、距離・エリア別に比べる（リスボンで実例）",
+      "url": "https://zenn.dev/frankxie/articles/hostelworld-hostel-prices-python",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T20:21:54Z",
+      "description": "ヨーロッパや東南アジアを安く旅するなら、ドミトリーのあるホステルは有力な選択肢です。旅行の計画を立てるときも、旅行ブログや街のガイド記事を書くときも、ホステルについて知りたいことはだいたい同じです。この街のドミトリーは 1 泊いくらくらいか。中心部に泊まると高くつくのか。評価が高いのは、レビュー 3 件ではなく何千件もの裏付けがあるホステルか。到着の何日前までなら無料でキャンセルできるのか。 Ho...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "インボイス登録番号（T番号）をGoogle スプレッドシートで検証する：正規化・モジュラス9・8%/10%端数処理",
+      "url": "https://zenn.dev/onesmallif/articles/8ad229c40c5d91",
+      "site": "Zenn(Python)",
+      "published": "2026-12-28T19:30:33Z",
+      "description": "開示：本記事は InvoiceImport for Google Sheets™ を開発する OneSmallIf Software LLC による技術メモです。同種の検証ロジックや40枚の合成請求書ベンチマークは MIT ライセンスで github.com/onesmallif/invoice-ocr-sheets-benchmark-40 に公開しています。英語版の詳細ガイド（元記事）は in...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "PyPIのバージョンとCLIの表示が食い違っていた",
       "url": "https://zenn.dev/yusuke_shiki/articles/python-package-cli-version",

@@ -1,8 +1,208 @@
 {
   "site": "Zenn(AI)",
-  "last_updated": "2026-12-28T18:06:41.694525",
-  "total_articles": 17694,
+  "last_updated": "2026-12-29T01:48:37.362310",
+  "total_articles": 17708,
   "articles": [
+    {
+      "title": "Claude Code は同時に何本回せるか ― 1本半で5時間枠が尽きた話と、緑のまま古い計器",
+      "url": "https://zenn.dev/handesen/articles/aibuilt-rsm-claude-concurrency",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T01:30:15Z",
+      "description": "家の機械で動く Claude Code を、スマホから何本も並べて回す画面を作りました。最初は5〜15本を同時に回すつもりでした。メモリは余裕（1本約287MB、15本でも4.3GB、空き13.7GB）。足りなかったのは利用枠の方で、本気で回すと1本半で5時間の枠を食い切る計算でした。残りを見る計器は103時間前の数字のまま「正常」と出ていて、使用率4%の表示は本当は41%。DeepSeekに向け...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Tagless Final の由来を圏論と Lean 4 で検証してみた",
+      "url": "https://zenn.dev/nextbeat/articles/tagless-final-initial-algebra",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T01:19:13Z",
+      "description": "友人から副作用をドメインから分離する方法として Tagless Final を勧められました。Tagless Final は DSL の書き方の一つですが、やたらカッコいい名前をしています。Tagless Final がどのような手法でなぜ有益なのか調べると同時に、その名前の由来について雑に AI に聞いてみたところ、興味深い返答をしてきました（回答の一部を抜粋、強調は筆者）。 2. なぜ「Fin...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Sysmac Studio STをClaudeに書かせるスキルの見本が、スキルの規約に反していた——型付きリテラルと接頭辞を調べるスクリプト",
+      "url": "https://zenn.dev/kensho_ya/articles/sysmac-st-skill-sample-literal-prefix-check",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T01:13:19Z",
+      "description": "Claude に Sysmac Studio の ST を書かせるとき、自分は規約と見本のコードを入れたスキルを読ませている。規約には、数値リテラルに型を付けること、変数名の接頭辞で型を表すことが書いてある。 2026-12-26 に、スキルと指示ファイルの食い違いを Claude に洗い出させた。すると、このスキルの見本のコードが、同じスキルの規約を守っていなかった。規約の節では USINT の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "目標画像で行動はどれだけ変わるか？VLA「Ψ0.1（Psi0.1）」を 12 GB GPU で単体検証",
+      "url": "https://zenn.dev/atokiwa/articles/psi01-planner-goal-ablation",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T01:00:05Z",
+      "description": "USC Physical Superintelligence Lab のヒューマノイド基盤モデル Ψ0.1 は、言語指示を「Δt 秒先の頭部カメラ画像 1 枚」へ変換して VLA に入力し、長期タスクを外から誘導する手法です。前半では課題と三層アーキテクチャ、他手法との位置づけを図とともに整理し、後半では 12 GB GPU 上でアクションプランナー単体を動作させて目標画像の寄与をアブレーション検...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code のスキル154本を正規表現で点検したら、警告の約3割は誤検出だった",
+      "url": "https://zenn.dev/kamatec/articles/29edb895dde8ec",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:41:01Z",
+      "description": "Claude Code のスキルやプラグインは、他人が書いたファイルを自分のパソコンに入れる仕組みです。入れる前に中身を点検したくなります。 そこで、公開されているスキル・プラグイン154本のファイルを正規表現で点検し、反応した箇所を生成AIに読ませて、当てはまるかを分けました。すると、反応の約3割は誤検出でした。 この記事では、集計の結果、誤検出の実例、入れる前に自分で流せる grep のコマン...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Codeのスキル作り方：SKILL.mdの書き方・置き場所と、月次レポートの実例",
+      "url": "https://zenn.dev/aizangyobu/articles/claude-code-agent-skills-teigata",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:28:47Z",
+      "description": "月次レポートの下書き、週次の集計、リリース前の確認作業。月に一度か二度、同じ手順をClaude Codeに頼んでいるなら、その手順はスキルの形にできます。スキルは SKILL.md というファイルに指示を書いたもので、Claudeは必要になったときだけその中身を読み込みます。CLAUDE.mdに手順を書き足していくやり方と違い、普段の文脈を圧迫しない。呼び出しは /スキル名 と打つだけです。 この...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Chronos-3を無料Colab CPUで試してみた：注記で予測が平均+2.05上がり、8ステップ目で元に戻った",
+      "url": "https://zenn.dev/shibatamago_dev/articles/chronos-3-hands-on",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:19:39Z",
+      "description": "Amazonの時系列基盤モデル、Chronos-3を試しました。2026年12月4日に発表されたもので、自然言語の注記で予測を操れるのが特徴です。今回はBase（473Mパラメータ、947MB）を使い、無料のColab CPUランタイムで動かしました。T4は使っていません。ライセンスはApache-2.0です。 出典： モデル： 公開名義はshibatamago_devです。 合成の時系列（120...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MacBook の蓋を閉じて Claude Code を夜間稼働させると何が止まるか — pmset と承認待ちの実測まとめ",
+      "url": "https://zenn.dev/dawon/articles/0669d005c11f56",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:16:36Z",
+      "description": "制作者としての開示: 私は記事の最後に紹介する macOS メニューバーアプリ Lidnight（買い切り有料アプリ・無料体験あり）の開発者です。この記事の前半にある pmset の確認コマンド、読み取り専用スクリプト、および PermissionRequest フックの最小構成は、Lidnight を入れなくても単体で使えます。記載の数値はすべて手元の Apple Silicon MacBook...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Evaluating Browser-Based 18+ AI Video Generators: Practical Checklist",
+      "url": "https://zenn.dev/sarabuilds/articles/661e3b9e01f204",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:14:36Z",
+      "description": "Creators exploring browser-based 18+ video tools such as dreemy ai often run into vague marketing claims. A quick three-point checklist helps separate practical workflows from guesswork before spendin...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自作の脆弱性監査スキル vs Cloudflareの監査スキル、同じコードで殴り合わせた",
+      "url": "https://zenn.dev/daishiro/articles/vsat-vs-cloudflare-audit",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:12:49Z",
+      "description": "こんにちは。普段はLLMエージェントに社内の雑多な作業をやらせる仕組みづくりをしている者です。コードベースから脆弱性を多角的に洗い出す監査を、スキルとして育てたうえでサービス化して運用しています(sec-audit)。 先日Cloudflareがsecurity-audit-skillというものを公開しました。コードを読んで脆弱性を洗い出す、エージェント非依存の監査スキルです。これを見た瞬間に思っ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "claude -pをスクリプトから呼ぶとき、何が読み込まれ、成功をどう判定するか",
+      "url": "https://zenn.dev/ryuyanishino/articles/eec6bec6b74f43439eda91e9abb7184d",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:11:14Z",
+      "description": "夜間のジョブから claude -p を呼んで、結果をファイルに保存する。終了コードが0なら成功とみなして次の工程へ進む。この書き方で足りるかどうかは、claude -p が何を読み込み、どんな形で失敗を返すかで決まります。読み込まれるものと --bare、成功判定に使う出力の順に整理します。 claude -p \"プロンプト\" は非対話で実行します。--bare を付けない場合、フック、スキル、...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Agent Sprite Forge v1.1.0 検証メモ：AI絵とPython品質管理の分離設計",
+      "url": "https://zenn.dev/purple_maple/articles/agent-sprite-forge-v110-windows-audit-2026",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:03:42Z",
+      "description": "AI で 2D ゲーム用スプライトを作るとき、プロンプトをどれだけ練っても「背景のピンクや緑が残る」「モーションごとに身長が伸び縮みする」「足元が滑る」「左右の腕や武器が入れ替わる」という壁にぶつかります。画像生成モデルは幾何レイアウトエンジンではないため、ここを気合いで解決しようとすると破綻します。 MIT ライセンスのオープンソース 0x0funky/agent-sprite-forge（v1...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "安いLLMへ切り替えると逆に高い？キャッシュ崩壊とオーケストレーションの落とし穴を16モデルで試算",
+      "url": "https://zenn.dev/kawanova/articles/llm-cache-reset-vs-orchestration",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:02:55Z",
+      "description": "Antigravity や Claude Code、Codex などの AI コーディングツールを使っていると、多くの人が一度はこう悩みます。 「ずっと高額な上位モデルを使うのはコストが重い。かといって、作業に合わせて安いモデルへ頻繁に切り替えるとプロンプトキャッシュがリセットされるし、オーケストレーション任せにしても結局司令塔モデルが動きがちで本当に得なのか分からない」 そこで、OpenAI・A...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントを使うなら知っておきたい、ハーネスの基本",
+      "url": "https://zenn.dev/hyuunyackman/articles/harness-basics",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:00:12Z",
+      "description": "AIエージェントは、モデルと、それを動かすハーネスでできています。同じ間違いを何度もするときや、触ってほしくないファイルがあるときは、ハーネスを見直すと、AIが思いどおりに作業しやすくなります。 今回はClaude Codeを例に、ハーネスの基本をあらためておさらいします。 ハーネス（harness）は、もともと馬具という意味の英語です。AIでは、モデルがうまく作業を進められるように、環境を整える...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "アーキテクチャ手法が多すぎるので、\"依存の方向\"と\"境界\"の2軸で整理してみた",
+      "url": "https://zenn.dev/tomo_study/articles/code-architecture-dependency-boundary",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:00:10Z",
+      "description": "こんにちは。 今回はコードのアーキテクチャ手法について書いていきます。 AIにコードを書かせる時代だからこそ、アーキテクチャを学びAIに指示することで\"きれいな\"コードが出来上がると考えています。 この記事では、アーキテクチャ手法の概要を「依存の方向」と「境界」の2軸で整理してみます。 はい、私は必要だと思います（少なくとも今は！！）。 ただし、きれいなコードを書くこと自体が目的ではありません。 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Codexに一言お願いするだけで、Blenderでフォトリアルな3Dモデルを作れるようにした話",
+      "url": "https://zenn.dev/lime_ivy/articles/codex-blender-aaa",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:00:06Z",
+      "description": "はじめまして！ らいむと言います！ 趣味でゲーム開発とWebアプリケーション開発をしている大学生です！ 最近、CodexとBlenderを使って、指示を1つ出すだけでフォトリアルな3Dモデルを作れるワークフローを構築しました。フォトリアルとは、簡単に言うと「まるで実写のように見える」ということです。 フォトリアルな3Dモデルを作ってみたくて、最初は参考写真を渡して「これをAAA級の品質でモデリング...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「聞いて、待つ」を1行書いたら、AI社員が勝手に進めなくなった｜AI社員の雇い方 1/7",
+      "url": "https://zenn.dev/stock_inc/articles/ai-employee-one-inbox",
+      "site": "Zenn(AI)",
+      "published": "2026-12-29T00:00:05Z",
+      "description": "弊社では12月から、開発部門で2人のAI社員を試験的に導入しています。AIを「新しく入った社員」として迎えるには、何を決めておけばよいのか。この連載では、手元で試せる見本を使いながら、全7回で紹介します。第1回は席づくりです。分からないことは勝手に進めず、聞いて待つ。そんなAI社員の席を作ります。 見本のAI社員「はじめ」に、「申込フォーム公開の案内文を作ってください」とだけ頼みました。はじめは案...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Laravel RustのためのRust入門",
+      "url": "https://zenn.dev/kawax/books/laravel-rust-tutorial",
+      "site": "Zenn(AI)",
+      "published": "2026-12-28T23:53:07Z",
+      "description": "PHPとLaravelには慣れているがRustはAI任せ、という人向けの入門書。PHPとRustのコードを並べて対比しながら、AIが生成したLaravel for Rustのコードを読んで、自分で直せるようになることを目指します。所有権・トレイト・async/await・マクロから、ハンドラとモデルの実例までを扱います。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "強化学習の表現で用いられるベルマン作用素とは",
+      "url": "https://zenn.dev/yoshinn/articles/bellman_optimality_operator",
+      "site": "Zenn(AI)",
+      "published": "2026-12-28T23:37:12Z",
+      "description": "強化学習の文献を読むと頻繁に出てくるベルマン作用素。 このベルマン作用素とは実際のところ何かについて今回扱っていきます。 ベルマン最適作用素（Bellman Optimality Operator）は、強化学習において「最善の行動価値関数 」を求めるためのコアとなる数学的道具です。 状態 で行動 を選んだときの「真の価値」とは、 まずもらえる即時報酬 その後、最善の行動を選び続けたときの将来報酬の...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "〇〇駆動とAI駆動を整理してみた",
+      "url": "https://zenn.dev/dairab001/articles/driven-dev-map",
+      "site": "Zenn(AI)",
+      "published": "2026-12-28T23:33:31Z",
+      "description": "DDD、SDD、BDD、TDD。「〇〇駆動」がいくつもあり、そこに AI 駆動も加わりました。それぞれの説明は見かけますが、並べたときにどう関係するのかが気になり、図にして整理してみました。 唯一の正解というより、私はこう並べると分かりやすかった、という話です。 「〇〇駆動」と聞くと、その〇〇さえ決めれば、あとは全部それを軸に回るように聞こえます。実際には、1 つで全部は決まりません。 そこで「迷...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "AIエージェントの先回りを空回りさせないための4点点検とOK制",
       "url": "https://zenn.dev/equalmuse/articles/muse-proactive-thinking-protocol",
@@ -34,16 +234,6 @@
       "image_url": ""
     },
     {
-      "title": "螺旋するテクノロジー――企業AIの二つの基盤、二つのサイクル、業務基盤と顧客接点の2027年",
-      "url": "https://zenn.dev/mstmt/articles/2026-12-31-technology-in-a-spiral-2",
-      "site": "Zenn(AI)",
-      "published": "2026-12-28T13:20:31Z",
-      "description": "前の記事「螺旋するテクノロジー――クラウドの黎明から生成AIの先へ」では、テクノロジーは同じ場所を巡るのではなく、似た課題を異なる資源と社会条件で解き直しながら高い位置へ進む、という見方を提示した。本稿ではその考えを企業の二つの基盤へ当てはめる。社員が働くための「業務基盤」と、顧客が企業と関係を結ぶ「対顧客基盤」である。 2026年12月時点での私の仮説は、AI導入の次の競争は「どのモデルを選ぶか...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "解約アンケートの理由トップ3を AI に出させると、どこを読み違える？ 分析の手順書あり・なしの比較結果",
       "url": "https://zenn.dev/itoken_lab/articles/ai-churn-survey-top3-base-rate",
       "site": "Zenn(AI)",
@@ -59,16 +249,6 @@
       "site": "Zenn(AI)",
       "published": "2026-12-28T12:47:40Z",
       "description": "Google DeepMind の公式音楽生成モデル lyria-4（v1beta/interactions、2026年12月15日公開）を Web スタジオに組み込む中で見えてきた、Turn 1 の構造化プロンプト設計と**インストゥルメンタル音声リファレンス（Style Conditioning / Direct Arrangement）**の使い分けをまとめます。 lyria-4 は自由記述...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その1）結論と全体像",
-      "url": "https://zenn.dev/zuck3r/articles/a22b4661363d77",
-      "site": "Zenn(AI)",
-      "published": "2026-12-28T12:45:41Z",
-      "description": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第2回は、オープンソースの AI ペンテストツール Strix の診断エンジンで、4本に分けています。その1では結論と全体像を、その2では起動してから検出が始まるまでの流れを、その3では何を検出し、何を報告するかを、その4では Claude Code などか...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -94,16 +274,6 @@
       "image_url": ""
     },
     {
-      "title": "長い資料をAIに渡す前にやる、下ごしらえ3点",
-      "url": "https://zenn.dev/ai_kowaza_lab/articles/aeb9fb1fa68935",
-      "site": "Zenn(AI)",
-      "published": "2026-12-28T12:21:05Z",
-      "description": "会議メモ、議事録、長いメール、調べものの資料。AIに「これ読んで要約して」と丸ごと渡すのは手軽ですが、渡し方次第で答えの質はかなり変わります。長ければ長いほど、AIは大事な所とどうでもいい所の区別がつきにくくなるからです。 渡す前に1分だけ下ごしらえをすると、要約も質問への回答も一段正確になります。 資料を貼る前に、知りたいことを一文で宣言します。 悪い例：「この議事録を要約して」 良い例：「この...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "AIを組み込む側の実況。メインはClaude、レビューとチェックはCodex",
       "url": "https://zenn.dev/78k/articles/9b458d6a72a43a",
       "site": "Zenn(AI)",
@@ -119,16 +289,6 @@
       "site": "Zenn(AI)",
       "published": "2026-12-28T12:05:34Z",
       "description": "Claude Codeは、作業フォルダより上にあるCLAUDE.mdも起動時に全部読みます。自分は複数のプロジェクトを入れた親フォルダのCLAUDE.mdに「テストはまだ無い」と書いたまま、テストを入れたあとも22日間気づいていませんでした。 CLAUDE.mdがいつ読まれるのかを、親フォルダ・作業フォルダの直下・サブフォルダに別々の合言葉を書いて確かめました。起動時に渡っていたのは親と直下の2つ...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Muse Glimmer 15とフロンティアモデルの比較検証",
-      "url": "https://zenn.dev/mamezou/articles/muse-glimmer-15-frontier-showdown",
-      "site": "Zenn(AI)",
-      "published": "2026-12-28T12:04:08Z",
-      "description": "TODO: この下書きは骨子です。根拠資料のresearch/muse-glimmer-15-frontier-showdown/がこのブランチに存在しないため、性能値、バージョン、検証条件、モデル名の正式表記はすべてTODOにしています。根拠資料を追加したうえで、記載のある範囲だけを転記してください。 TODO: 背景と動機を1〜2文で書く。根拠資料に記載のある検証の目的だけを使う。 この記事で...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -159,26 +319,6 @@
       "site": "Zenn(AI)",
       "published": "2026-12-28T11:32:20Z",
       "description": "3行まとめ チェックポイントは、Claudeが編集したファイルの復元ポイントです。ターンを開始するプロンプトごとに自動で作られ、セッション内の直近100件分が保持されます 巻き戻しは /rewind（別名 /undo）でメニューを開き、「コードと会話の両方」「会話のみ」「コードのみ」から戻す範囲を選べます。要約で文脈だけを圧縮する使い方もあります Bashだけで変更されたファイルやサブエージェント...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "FDEの実践を製造業向けにまとめた本を出版しました",
-      "url": "https://zenn.dev/xxyc/articles/d5bc6bed0b8b50",
-      "site": "Zenn(AI)",
-      "published": "2026-12-28T11:26:07Z",
-      "description": "『FDE実践 製造業のAI本番導入』という本を、Amazonで出版しました。 書籍はこちらからご覧いただけます： 昨年出版した『AI・LLMの実務で使える RAG精度改善』は、おかげさまで多くの方に読んでいただき、Amazonの人工知能カテゴリの新着ランキングで一時1位になりました。ご購入いただいた皆さん、本当にありがとうございました。 今年は1年間、FDE（Forward Deployed En...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "Codexの利用枠が朝に尽きたので、32億トークンの中身を測ってみた",
-      "url": "https://zenn.dev/haluyuki/articles/a3de71581b15d1",
-      "site": "Zenn(AI)",
-      "published": "2026-12-28T11:25:42Z",
-      "description": "この記事は、AIと一緒に測定と下書きをし、内容は自分で確認しています。 個人開発で、Codexに長い作業を任せていました。 ところがある朝、利用枠を使い切って止まっていました。 「AIに頼みすぎた」で終わらせず、利用記録を集計して、どこで使っていたのかを調べました。 使用量の大部分は、新しく考えた分ではなく、保存済みの入力を読み直した分でした。 一番多かったのは、ずっと続けていた最初の長い会話（こ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
