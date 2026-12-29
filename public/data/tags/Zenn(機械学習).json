@@ -1,8 +1,48 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2026-12-29T08:53:02.982402",
-  "total_articles": 2633,
+  "last_updated": "2026-12-29T17:00:52.914565",
+  "total_articles": 2636,
   "articles": [
+    {
+      "title": "なぜTransformerは非可解群S_5​で11%止まりなのにGRUは95%解けるのか？＆ 教師なし層選択の「浅層吸引の罠」みたいな話",
+      "url": "https://zenn.dev/hakaba_channel/articles/bdc816d9bb5057",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T03:57:19Z",
+      "description": "Transformer（特に自己注意ベースの因果デコーダ）は、系列長や計算深さに対して「何でも表現できそう」と思われがちです。しかし、群論（有限群の語積評価：、対照比較の は seq_len = 12、基準の は seq_len = 16）という 極めてシンプルな合成状態追跡タスク を解かせると、群の「可解性（Solvability）」の境界を境に、アーキテクチャ間で劇的な断絶が起きます。 個人研...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "OWL-ViT・Create ML・Faster R-CNNでマンホールの蓋の検出精度を比べた",
+      "url": "https://zenn.dev/nishiokya/articles/17f3fc71430812",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T03:14:59Z",
+      "description": "趣味で作っているポケふた写真館では、投稿されたポケふた（ポケモンマンホール）の写真を、一覧で正方形に切り抜いて表示しています。蓋が中央に来るように切り抜くには、写真のどこに蓋があるかを示す矩形が必要です。矩形を求める方法を3つ試し、同じ正解データで比べました。 OWL-ViT（Hugging Face の google/owlvit-base-patch32）：学習なしで使う。「a manhole...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ロジスティック回帰のpairwiseランキングで代表写真を選ぶ",
+      "url": "https://zenn.dev/nishiokya/articles/0c873c0d507af5",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T03:14:39Z",
+      "description": "趣味で作っているポケふた写真館では、同じポケふた（ポケモンマンホール）に複数の写真が投稿されます。一覧で最初に見せる代表写真を選ぶために、同じ蓋の写真を人が2枚ずつ比べ、その記録から並べ方を学習させました。このように2枚の比較から順位を学ぶ方法を、pairwise（ペアワイズ）ランキングと呼びます。 以下は、2026年10月24日の写真データを使い、10月25日に保存した導入時の記録です。現在の代...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Attentionの共著者は、なぜ東京でサカナAIを創業したのか——巨大化の設計図を書いた人の、別の賭け",
+      "url": "https://zenn.dev/chotto_bit/articles/7ff665c645613d",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-29T03:00:45Z",
+      "description": "2017年6月、機械学習の国際会議NeurIPSに向けた一本の論文がarXivに投稿されました。『Attention Is All You Need』。著者は8人で、全員が「等しく貢献した」と注記され、並びはランダムだったといいます。その5番目に、Llion Jonesの名前があります。 この論文が提案した「Transformer」という構造は、その後の大規模言語モデル（LLM）のほぼすべての土台...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "手のサイン認識、反対の手だと41%。座標を「距離」に変えたら100%になった",
       "url": "https://zenn.dev/eight_blog/articles/6fa5b5993d9751",
@@ -189,16 +229,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-27T07:25:39Z",
       "description": "Fusicのレオナです。 今回はKaggleの「Google - The Gemma 4 Developer Agent Competition」に参加しました。最終結果は7,139チーム中118位、スコア0.18で銀メダルでした。Public LBでは1,976位だったので、Private LBで大きく順位が上がりました。 先に結論を書くと、このコンペは運ゲーでした。同じ構成をseedだけ変えて...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "公開データセット（GSM8K・日本語MGSM）で3シード検証＋電卓連携してわかった、内部ループ推論の本当の強みと限界",
-      "url": "https://zenn.dev/shakebenn/articles/09c9e8bfb15dc1",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-27T06:11:13Z",
-      "description": "TL;DR（30秒でわかるこの記事のまとめ） これまで自作の合成タスク（経路探索や多段計算）で効果を確認してきた「普段は元モデルのまま動き、必要なときだけ中間層を繰り返し通す仕組み」を、公開データセット（英語の算数文章題 GSM8K と、学習に一切使っていない日本語 MGSM）で検証しました。さらに「1シードの偶然ではないか」「電卓を付けたらどうなるか」「同じ中間8層・ループなしと比べて本当に勝っ...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
