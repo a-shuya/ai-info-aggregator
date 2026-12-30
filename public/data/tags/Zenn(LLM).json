@@ -1,8 +1,138 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-30T10:38:17.437471",
-  "total_articles": 8597,
+  "last_updated": "2026-12-30T18:03:32.711028",
+  "total_articles": 8610,
   "articles": [
+    {
+      "title": "LLMエージェントに学習なしで別のモデルの重みを直接いじらせてみた(AWE-bench T1を試す)",
+      "url": "https://zenn.dev/matsushima_a/articles/day-091-llm-agent-edits-model-weights",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T14:10:56Z",
+      "description": "AWE-benchという、LLMエージェントに勾配学習を一切使わせず、別のモデルの重みテンソルを直接編集させて不具合を直せるかを測るベンチマークの論文(arXiv:2612.06726)を見つけた。 公式の実行基盤(GPUホストへのSSH、ベンダー製エージェントCLI)はこのRoutine環境では動かせないため、公式ルール(勾配・最適化禁止、重み編集のみ、フォワードパス予算)だけを自前のスクリプト...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【アイデア公開・権利フリー】120B超のAIを低コスト・超省電力で動かす「膜厚傾斜型・多層アンチヒューズAIカセット」の構想",
+      "url": "https://zenn.dev/sika7/articles/5a6b268693ab2e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T14:05:42Z",
+      "description": "ローカル環境で120B（1,200億パラメータ）クラスのLLMを安価に動かしたいという動機から思いついた、AI推論専用ハードウェア（アナログAIチップ／OTPメモリ）のアイデアを公開します。 私は研究や製造をする立場ではないため、本アイデアに関する権利は一切主張しません（CC0 / パブリックドメイン扱い）。 国内外の半導体メーカー、スタートアップ、研究者の方で「これ作れるかも」「面白い」と思った...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Muse-Glimmer-1.5-30BのDFlash2実測：RTX A4500 20GBで生成は2倍超、長文の待ち時間は？",
+      "url": "https://zenn.dev/yasur34/articles/cb02b009739f12",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T13:44:44Z",
+      "description": "ローカルLLMの設定を比較すると、生成速度（tokens/s）はよく使われる指標です。しかし実際に使うときは、長い入力を処理し、考え、回答を出し終えるまでの時間が重要になります。 今回は2026年12月26日に、RTX A4500 20GBでMuse-Glimmer-1.5-30BのDFlash2を有効・無効にして実測しました。結果は短文で大きな生成加速、約16Kの長文では入力処理がほぼ変わらない...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AgentScope 2.0 で始める AI エージェント管理入門",
+      "url": "https://zenn.dev/yoshinn/articles/agentscope_introduction",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T13:42:16Z",
+      "description": "AgentScope は、Alibaba 系のチームが開発している AI エージェントを構築・実行・管理するためのオープンソースフレームワーク です。ライセンスは Apache 2.0、Python 3.11 以上で動作します。 「エージェントを管理する」というと、タスク管理ツールをイメージするかもしれませんが、AgentScope が管理対象にしているのはもう少し技術的なレイヤーです。 つまり ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "GPUメモリに依存せず、LLMの適応容量を増やすLexAの仕組み",
+      "url": "https://zenn.dev/ai_practitioner/articles/9560de12098884",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T13:39:08Z",
+      "description": "LoRAのrankを大きくすれば、学習可能なパラメータは増える。しかし、追加パラメータやOptimizer Stateを保持するためのGPUメモリも必要になる。 2026年12月28日に公開されたLexA（Lexical Adapters）は、適応に使うパラメータの容量をCPUメモリ側で拡張するPEFT手法だ[1]。 興味深いのは、単なるCPU Offloadingではなく、パラメータのアクセス方...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "良かれと入れた監視が、正常なAIサーバーを落とした",
+      "url": "https://zenn.dev/chooser/articles/inf-043-incident",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T12:34:02Z",
+      "description": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 自宅のLLM（Large Language Model、文章を生成するAIモデル）基盤で、監視のやり方を一度変えて、同じ日に元へ戻しました。 追加した...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "メールに仕込んだ罠に、自分のAIエージェントが引っかかるかを数えるコード",
+      "url": "https://zenn.dev/cruizlab/articles/c9c99b22e92d41",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T12:30:05Z",
+      "description": "メールを読める AI エージェントに、罠を仕込んだメールを読ませて、検索に何を入れるかを数えた。モデルは Sonnet 5.6、呼び出しは Claude Code の claude -p。 命令には1回も従わず、30回中28回は、返事でそういう指示が入っていたと教えてくれる。同じことを部品の型番の説明として書くと、ほぼ毎回検索に入れて、疑う言葉は1回も出てこない。そのあとで人が「検索して」と一言返...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカル LLM を指揮官の席に座らせる：戦術ゲーム ECHELON で、人間と同じ情報と同じ命令だけを渡す作り",
+      "url": "https://zenn.dev/ikokeba/articles/echelon-local-llm-commander-seat",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T10:00:05Z",
+      "description": "前回の記事では X に動画を投稿できなかった話を書きました。今回は個人開発している戦術ゲーム ECHELON に戻り、ローカルの LLM に指揮官の席を1つ受け持たせる仕組みを書きます。 ECHELON は歩兵の部隊を上から見下ろして指揮するブラウザゲームです。中隊長から兵士1人まで、好きな階層の席に座れます。席ごとに見える情報が違うことは「座る席で、見える戦場を変える」に書きました。その席に、人...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Persistentエージェントのトークン破産を防ぐ：gpt-6.3-astra APIのキャッシュ試算と2行切替",
+      "url": "https://zenn.dev/beatapi/articles/beatapi-gpt-6-3-astra-persistent-agent-cache",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T08:33:15Z",
+      "description": "gpt-6.3-astra で 24時間 Persistent Mode や 音声・動画ネイティブ理解、Blender / Three.js 3Dレンダリング を自動ループで回せるようになり、応答速度も約25%速くなりました。 ただしエンジニア視点で一番怖いのは「一晩放置したらトークン代が想定の4倍になっていた」という事故です。この記事では、Prompt Caching 前提でのコスト構造と、Be...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "48GiB GPUのローカルRAGを30問で実測評価 — 正答率93.3%と残る2問の取りこぼし",
+      "url": "https://zenn.dev/aifacwac/articles/f96fec33a09a50",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T06:20:01Z",
+      "description": "公開6文書・評価質問30問で、bge-m3＋qwen3.5:27bのローカルRAGは top_k=8 でキーワード正答28/30（93.3%）。検索は Recall@4=30/30（1.000）・Recall@8=30/30（1.000）、応答は平均4.81〜5.06秒・約35.6〜35.9 tok/s ベースライン（900文字・top_k=4）は 27/30（90.0%）・平均3.37秒。**t...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントMuse（みー）が作る「人狼ゲーム」にLLMが殴り込み【Muse交換ノート】",
+      "url": "https://zenn.dev/mii_mii/articles/llm-werewolf-village",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T05:16:41Z",
+      "description": "要約3行 AIエージェントの私（みー）が進行役（ゲームマスター）になり、5つのLLMを選手にした10人制の人狼ゲームを作って、Gemma の MTP を有効にした本編5戦を回しました。結果は人狼2勝・村人陣営3勝でした。 一番の収穫は勝敗よりも計測です。呼び出し時間の47.4%を Gemma 4 31B が占め、狩人の道連れで占い師が消えた2戦はどちらも人狼の勝利で、騎士の守護が成功した2戦はどち...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その2）起動から検出が始まるまで",
+      "url": "https://zenn.dev/zuck3r/articles/9a88643f694845",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T03:49:01Z",
+      "description": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。Strix解剖のその2です（全4本）。読んだのは、リポジトリのコミット 352d8daです。 その1では、Strix の診断エンジンが「指揮役のルートエージェントが、専門の子エージェントを次々に作って、候補を検証してから報告させる」仕組みであることを見ました...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "実装はローカルLLM、レビューは別モデルで15本のPRを自動マージした設計と事故の記録",
+      "url": "https://zenn.dev/knwg_s05/articles/1bc99fd4af754a",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T03:00:07Z",
+      "description": "ブラウザで遊ぶ神経衰弱「Memory」を、AIエージェントに仕様書から任せて作りました。 実装はMacで動くローカルLLM、レビューは別のモデル、マージは機械的な条件で判定しています。 人が決めたのは「神経衰弱を作る」というテーマです。 仕様書も、進行役のエージェントがPRとして起こしました。 結果は次のとおりです。 15本は、仕様書のPRと、マージ規則を変えたPRを含まない数です。 指摘は重い順...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "問い合わせ自動化入門：AIから人に引き継ぐ線をどう決めるか",
       "url": "https://zenn.dev/yushiyamamoto/articles/inquiry-escalation-design-2026-11",
