@@ -1,14 +1,74 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-30T03:01:52.799311",
-  "total_articles": 9106,
+  "last_updated": "2026-12-30T10:38:17.437471",
+  "total_articles": 9114,
   "articles": [
     {
-      "title": "問い合わせの担当を1件間違えると落ちて、2件間違えると通るテスト",
+      "title": "役員社宅の月額目安を分数で検算する：21,040円と次の1円",
+      "url": "https://zenn.dev/yuiuni/articles/8912b32b9f64c6",
+      "site": "Zenn(Python)",
+      "published": "2026-12-30T02:49:30Z",
+      "description": "YUIUNI運営チームです。会社が借りて役員に貸す、小規模で豪華社宅に該当しない住宅に限って使う照合ツールを作りました。ここでは、課税標準額も面積も確認済みである場合の、整数円への変換とチェックの実装を説明します。給与課税額、源泉税額、法人の節税額は扱いません。 62㎡は6200、按分した共用4㎡は400。合計は6600です。JavaScriptで小数に100を掛けるのではなく、入力文字列を整数部...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Obsidian のリンク候補を、意味の近さと2ホップで出す。隠した1,000本で採点",
+      "url": "https://zenn.dev/kaz_hira/articles/obsidian-link-candidates-two-hop",
+      "site": "Zenn(Python)",
+      "published": "2026-12-30T02:33:29Z",
+      "description": "前の記事で、Obsidian の Vault を意味で検索する87行の Python を載せました。そのとき作った索引には全ノートの埋め込みが入っているので、「このノートからリンクを張るならどこか」の候補も、検索と同じファイルから出せます。 (5件出たうちの3件です) 「近さ」は埋め込みの近さ、「経路」は、間にノートを1つ挟んでつながっている道の本数です。すでに張ってあるリンクを1本隠して、元の相...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "DuckDBの集計をPolarsに書き換えたら3円ずれた。丸め・NULL・割り算の違い",
+      "url": "https://zenn.dev/chando_ra/articles/duckdb-polars-semantics",
+      "site": "Zenn(Python)",
+      "published": "2026-12-30T02:16:42Z",
+      "description": "DuckDBで書いた売上集計を、Polarsに書き換えます。どちらもエラーなく終わりました。ところが、本店の売上は229円と226円。金額が届いていない駅前店は、片方が空欄でもう片方は0円です。 書き間違いではありません。丸め、合計、整数の割り算で、初期設定の動きが違うためです。 この記事では、架空の文具店の注文5件を使ってずれを再現します。そのうえで、どちらかにそろえる書き方と、書き換えたあとに...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "青空文庫のデータを集計すると、2018年著作権法改正の「断崖」がくっきり見える",
+      "url": "https://zenn.dev/kreutzer000/articles/49d919417d21f6",
+      "site": "Zenn(Python)",
+      "published": "2026-12-30T00:34:15Z",
+      "description": "2027年1月1日は「パブリックドメインの日」です。米国法では1931年公表の映画『フランケンシュタイン』『街の灯』や小説『大地』などが解禁されますが、日本の青空文庫には1968年以降没の著作権なし作家が原則として2039年1月1日まで加わりません。 本当にオープンデータ上でも境目がはっきり分かれているのか、青空文庫の公式「作家別作品一覧CSV」（2026年12月10日取得）をPythonで没年別...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "国土地理院の標高タイル（DEM1A）で、約1m間隔の標高をPythonから取得する",
+      "url": "https://zenn.dev/bonchan0171/articles/0f265a1df73f62",
+      "site": "Zenn(Python)",
+      "published": "2026-12-30T00:21:51Z",
+      "description": "日本国内のルートの勾配を測ろうとすると、標高データの解像度が効いてきます。世界規模のDEM（Copernicus DEM GLO-30など）は約30m間隔で、短い坂や斜面の変化はならされてしまいます。 国土地理院は、航空レーザ測量による約1m間隔の標高データ（DEM1A）を、タイル形式のPNGとして無料公開しています。この記事では、標高タイルの仕様と、Pythonでの取得・デコード・フォールバック...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "国の大きさ比較の地図、経度だけずらすと日本に重ならなかった",
+      "url": "https://zenn.dev/ai_hacchu/articles/map-overlay-country-size-rotate-on-sphere",
+      "site": "Zenn(Python)",
+      "published": "2026-12-30T00:00:06Z",
+      "description": "国の形を経度だけずらして日本に重ねる描き方は、日本と緯度の帯がずれる国では重なりません。「○○を日本に重ねると？」の Short 30 本のうち 7 本がそうでした 緯度の違う国は、形を球の上で回して運ぶ（ロドリゲスの回転公式）と、大きさを保ったまま日本の上に置けます。運ぶと傾くので、北を上に戻す補正を足しました 重なりを緯度の帯で数える検査を足しました。最初の判定式は 10 本を NG にしすぎ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIに実装もテストも任せたら、人間は何を確認する？",
       "url": "https://zenn.dev/student_blog/articles/ai-test-ticket-counts",
       "site": "Zenn(Python)",
       "published": "2026-12-29T23:15:40Z",
-      "description": "「A班の緊急の問い合わせ、1件だけあるから引き取ってもらえる？」 AIに作ってもらった問い合わせ一覧を開くと、たしかにA班の「緊急」は1件。クリックすると、問い合わせ番号101が出てきます。 このまま101番の対応を始めていいでしょうか。 元の台帳と照らし合わせて、A班もB班も、緊急も通常も、件数は全部合っているとします。それでも、いまA班を手伝うなら、開くべきなのは103番かもしれません。 なぜ...",
+      "description": "AIに機能の実装を頼んで、そのままテストも書いてもらう。最後に「すべてのテストが通りました」と返ってきたら、どこを見て「これで大丈夫」と判断しますか。 テストが一つでも失敗していれば、そこから調べられます。むしろ迷うのは、全部通ったときです。 私ならまず、この機能を使う人が次に何をするかを考えます。 その人が困る間違いを一つ挙げて、二つのことを確かめます。 本来どう動くべきかを、実装を見ずに説明で...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
@@ -74,11 +134,31 @@
       "image_url": ""
     },
     {
+      "title": "AI の見張りをわざと壊したら「エラーは出ていません」と返ってきた。足りなかったのは設定の1行",
+      "url": "https://zenn.dev/aiworkcanvas/articles/broken-hook-says-no-error",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T16:54:07Z",
+      "description": "Claude Code には、コマンドを打つ直前に割り込んで、危ない物を止める仕組みがあります。フックといいます。私はこれを「見張り」と呼んで、入り口に立つ係のように使っています。 では、その係が倒れたら、ドアはどうなるでしょう。閉まってほしいですよね。 開いたままです。しかも倒れ方によっては、だれも教えてくれません。 先に結論です。フックの設定に \"onFailure\": \"block\" を1行...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
       "title": "「Opus 5.6 は断る」は本当か。ふつうの開発で6日間数えた",
       "url": "https://zenn.dev/xblacktea/articles/488d548ee56204",
       "site": "Zenn(Python)",
       "published": "2026-12-29T16:52:56Z",
       "description": "「Opus 5.6 は、危なくない頼みまで断る」と聞いて、替えるのをためらっている人もいると思う。 先に結果を書く。ふつうの開発では、6日のあいだに断られた記録は1つも見つからなかった。自分の Claude Code の記録で、5.6 を使い始めた12/22の朝から12/28の朝までの応答 38,932回を数えた。claude.ai の画面で話した分は入っていない。 ほかの Opus に引き継がれ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Seedance 2.6 Flash API 完全ガイド：720p $0.088/秒・1080p $0.176/秒の料金と実装",
+      "url": "https://zenn.dev/cliprelayai/articles/e46f7142d171c4",
+      "site": "Zenn(Python)",
+      "published": "2026-12-29T16:52:21Z",
+      "description": "ByteDance の seedance-2.6-flash は、単一テイクで 4〜30秒 の同期音声付き動画を 720p（$0.0880/秒）・1080p（$0.1760/秒） で生成できる動画生成モデルです。開始／終了フレーム指定、動画編集・延長、最大 20個 のマルチモーダル参照にも対応しており、標準版 seedance-2.6（720p $0.2190/秒、1080p $0.5390/秒、...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""

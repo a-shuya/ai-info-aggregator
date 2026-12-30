@@ -1,14 +1,114 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-30T03:01:52.799311",
-  "total_articles": 8587,
+  "last_updated": "2026-12-30T10:38:17.437471",
+  "total_articles": 8597,
   "articles": [
+    {
+      "title": "問い合わせ自動化入門：AIから人に引き継ぐ線をどう決めるか",
+      "url": "https://zenn.dev/yushiyamamoto/articles/inquiry-escalation-design-2026-11",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T01:58:27Z",
+      "description": "問い合わせにAIで答える仕組みを作るとき、「どこまで自動で返してよいか」で迷いませんか。回答を作れることと、そのまま送ってよいことは別です。 この記事では架空の店舗の問い合わせを例に、自動で案内できるもの、人が確認するもの、処理を止めるものの分け方を考えます。以下は公開資料を参考にした設計案であり、実際のシステムでの検証結果ではありません。 窓口の担当者が、営業時間を聞かれたら掲示を見て答える。一...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Jetson Orin(32GB)でQwen3.8-27BとMuse Glimmerを比べる。Claude Codeでは5〜7倍の差",
+      "url": "https://zenn.dev/nooop/articles/d62425c50ba173",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T01:56:50Z",
+      "description": "前回、Jetson AGX Orin(32GB)でMuse Glimmer 1.5 30Bを動かしたら、並列にすると合計のt/sが意外に速くなりました。Qwen3.8-27Bでも同じように速くなりそうなので、試してみました。32GBのOrinで使うなら、どちらがいいのかを比べます。 Qwen3.8-27Bも、Muse Glimmerと同じくDenseのモデルです。Orinはこの大きさのモデルを動か...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ローカルLLMのVRAM・RAM見積もり｜GGUFのQ4・Q5・Q8とFP16 KVキャッシュの計算",
+      "url": "https://zenn.dev/cmpselling/articles/be9fd4884708d4",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T01:37:32Z",
+      "description": "8 GiBのGPUで、8BモデルのQ5を使いたい。コンテキスト長を4Kから8Kに伸ばすと、あとどれだけVRAMが要るでしょうか。 今回の例では、FP16のKVキャッシュが512 MiBから1,024 MiBに増えます。重みと作業領域を固定すると、予算の残りは約0.38 GiBから約0.12 GiBの不足に転じます。ダウンロード前にこの差を計算し、最後に手元のGGUFで見積もりを更新してみます。 以...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "NVLink なしの 2× RTX 3090 (PCIe 4.0) で TP=2 が PP=2 を全項目で上回った話",
+      "url": "https://zenn.dev/wjsghk7664/articles/0c32a55338ba7e",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T01:16:17Z",
+      "description": "コンシューマ用のマザーボードに RTX 3090 を 2 枚挿していると、NVLink ブリッジなし、しかも P2P（Peer-to-Peer）も通らない PCIe 接続になりがちです。こういう構成だと「Tensor Parallel（TP=2）は PCIe の通信待ちで遅くなるから Pipeline Parallel（PP=2）にしておこう」と考えるのが普通だと思います。自分も最初はそう思ってい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2027年1月のAI API値上げ・提供終了まとめ（Gemini・OpenAI・Claude）",
+      "url": "https://zenn.dev/tetra_hy0635/articles/2a243f96e99273",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T01:02:04Z",
+      "description": "2027年1月は、Gemini・OpenAI・Claude の API で値上げと提供終了が続きます。放っておくと、Gemini 3.8 Flash は請求が2倍になり、gpt-4o や Claude Opus 4.5 を呼んでいるコードは動かなくなります。 見落としやすいのは、単価の下がるモデルへ移っても請求が増えるケースです。この記事では、1月の日程と、手元のコードが対象かどうかを調べる検索コ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「アジの竜田揚げをアジフライで押し切るAI」を直す：マスタにない食事を根拠つきで推定させる仕組み",
+      "url": "https://zenn.dev/gomameshi_app/articles/gomameshi-nutrient-decomposition-confidence",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T01:00:06Z",
+      "description": "普段使っている AI に食事の写真やメニューを投げるだけで、PFC やカロリーを記録・集計できる画面のない食事ログサービス「ごまめし」を作って公開しています。ソースコードは GitHub にも公開しています。 この記事は、前記事「栄養計算をAIに捏造させない：成分表マスタ＋resolve_foodsで作るMCPサーバー設計」の続編です。前記事では、「意味の推定は LLM、数値の確定はサーバー」とい...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMも画像生成も、裏側までよく見えるUIを作ってみた",
+      "url": "https://zenn.dev/usegrid/articles/15a11ee8ef34a8",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T00:00:06Z",
+      "description": "LLMはステートレスな仕組みながらも、あたかも考えてるように振る舞ってるUIが多いです。それはとてもスタイリッシュですが、エンジニア的には、メモリをはじめ電文もすべて細かく制御したいし、生データもデバッグしたい。 画像生成系も流行りだけど、細かいところの制御と使いやすさの両立は、痒いところに手が届かないように感じていました。 というわけで、思い切って自分が満足いくUIを作ってみました。 例えばLL...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "同じ AI モデルが、朝は断られ、昼は通った",
+      "url": "https://zenn.dev/perdurant_tech/articles/same-model-different-providers",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-29T23:00:50Z",
+      "description": "OpenRouter から gpt-oss-20b を呼ぶとき、どのプロバイダーを選ぶと速くて安いのか。それを比べるつもりで5社に30回ずつリクエストを送ったら、2社からはほとんど429（Too Many Requests）しか返ってこず、比較になりませんでした。 ところが同じコードを翌日の昼に流すと、30回とも429だった Parasail が、30回とも成功します。 速さと値段の比較もあとで載...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "公開前ゲートの次に要るのは「増え続けるものの定期採点」― SKILL.mdのeval設計を、自己増殖型ナレッジベースの劣化検知に転用する",
+      "url": "https://zenn.dev/taichiendoh/articles/eval-sampling-knowledge-base-decay-detection",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-29T21:13:24Z",
+      "description": "Qiitaでは、Claude Code×Obsidianで「使うほど自動で増えていくナレッジベース（LLM Wiki）」を作る記事と、Anthropic公式のskill-creatorでSKILL.mdを設計・評価する記事が、ほぼ同じ時期に確かな反応を集めている。後者のskill-creatorは、作ったSkillの質を人の主観だけに頼らず、テストケース（evals/evals.json）を用意し...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "高1がClaude Codeと、ローカルLLMの「順番待ち」ソフトを作って公開した",
       "url": "https://zenn.dev/vptensor35/articles/dc1f29b8a824bf",
       "site": "Zenn(LLM)",
       "published": "2026-12-29T16:41:56Z",
       "description": "高校1年です。Claude Codeと一緒に、ローカルLLM用のソフト Orca Port を作って公開しました。 最初のコミットから公開まで約29時間。Goのコードは、テスト込みで約4万3千行です。コードはすべてClaudeが書きました。僕がしたのは、何を作るかを決めることと、途中で口を出すことです。 僕のPCのGPUは、GTX 1660 SUPERの6GBです。これ1枚を、いくつかの自作AIア...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "知能と宇宙の同一性 ── 高次元の回転と波、決定論的ゲート、そして「ソロタオマの呼吸」",
+      "url": "https://zenn.dev/moonpour_c/books/ecb907100c6c9d",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-29T14:51:24Z",
+      "description": "数学・量子・AI・空海の思想に共通する「高次元の回転と波の干渉」を手がかりに、領域横断で直感を養う思考の地図（無料本）です。BSD予想やLean形式検証、RoPE・決定論的ハーネス設計から『ア字観』までを繋ぐメンタルモデル集（※厳密な学術的証明ではなく構造的アナロジーの考察です）。",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
