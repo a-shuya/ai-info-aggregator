@@ -1,14 +1,34 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-30T18:03:32.711028",
-  "total_articles": 8610,
+  "last_updated": "2026-12-30T23:33:42.791734",
+  "total_articles": 8613,
   "articles": [
     {
-      "title": "LLMエージェントに学習なしで別のモデルの重みを直接いじらせてみた(AWE-bench T1を試す)",
-      "url": "https://zenn.dev/matsushima_a/articles/day-091-llm-agent-edits-model-weights",
+      "title": "服飾の本は、国の大臣に助言できるか：専門分野の語彙を取り除いた試行",
+      "url": "https://zenn.dev/timnish/articles/maxims-2026-12",
       "site": "Zenn(LLM)",
-      "published": "2026-12-30T14:10:56Z",
-      "description": "AWE-benchという、LLMエージェントに勾配学習を一切使わせず、別のモデルの重みテンソルを直接編集させて不具合を直せるかを測るベンチマークの論文(arXiv:2612.06726)を見つけた。 公式の実行基盤(GPUホストへのSSH、ベンダー製エージェントCLI)はこのRoutine環境では動かせないため、公式ルール(勾配・最適化禁止、重み編集のみ、フォワードパス予算)だけを自前のスクリプト...",
+      "published": "2026-12-30T20:22:09Z",
+      "description": "服飾で得られた経験は、国政の問題に取り組む大臣に、何か役に立つことを言えるのでしょうか。服飾が教えるのは、完璧なガウンにはふさわしい背景が要る、ということです。もっと一般的に言えば、互いに依存するものは、ともに成功し、ともに失敗します。自国の力を立て直したものの、計画が頼りにしていた大国の協力を失った大臣には、この指摘が役に立つはずです。 モデルがその指摘を差し出せるのは、それが当てはまることにモ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "StrataでQwen4-35B-A3Bを実測：RTX 4070 12GBは103.7、5060 Ti 16GBは87.2 tok/s",
+      "url": "https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4070-12gb-rtx5060-ti-16gb",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T16:27:05Z",
+      "description": "VRAM 12GBと16GBのGPUで、同じモデルの速さはどう変わるのか。 1台のPCに載せたGeForce RTX 4070（12GB）とGeForce RTX 5060 Ti 16GBを1枚ずつ使い、Qwen4-35B-A3Bの速度とVRAMを測りました。 使ったのは、ローカルでLLMを動かすツール「Strata」の0.2.29。測定日は2026年12月12日。 この記事は、ブログの本編を短く...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "手元のLLMにポッドキャストから本の名前を拾わせたら間違いだらけだったので、LLMに聞くことを減らした",
+      "url": "https://zenn.dev/ont4mqz/articles/f8a60681e16acf",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T16:12:12Z",
+      "description": "ポッドキャストの音声から「話された本」を拾うサイトを作っている。毎週500回前後の音声を、手元のGPU 1枚で処理している。 LLMに丸投げすると間違いだらけだったが、次の3つで実用になった。 LLMに「何の本か」を当てさせず、候補を渡して「本の話をしているか」だけを聞く LLMがいらない所は、読みの照合と決まりで先に片づける 自信が高く、別の手がかりもある時だけ自動で決め、残りは保留にする 人が...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -19,6 +39,16 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-30T14:05:42Z",
       "description": "ローカル環境で120B（1,200億パラメータ）クラスのLLMを安価に動かしたいという動機から思いついた、AI推論専用ハードウェア（アナログAIチップ／OTPメモリ）のアイデアを公開します。 私は研究や製造をする立場ではないため、本アイデアに関する権利は一切主張しません（CC0 / パブリックドメイン扱い）。 国内外の半導体メーカー、スタートアップ、研究者の方で「これ作れるかも」「面白い」と思った...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェント時代の形式検証を考える",
+      "url": "https://zenn.dev/tao_zw/articles/d4ec6a0483442c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T13:45:56Z",
+      "description": "AIエージェントが一晩で1万通りの実装を書き上げたとします。さて、どれが正しく動くのか、誰がどうやって確かめるのでしょうか。 専門家が一つずつ確認すると、1件あたりわずか5分でも、全部で800時間以上かかります。 エージェントに膨大な数の候補を試させるなら、まずは解くのは難しくても、答えが正しいかどうかは低コストで確かめられる問題から成果が出ると、私は考えています。 たとえば数学では、ある定理の証...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -44,16 +74,6 @@
       "image_url": ""
     },
     {
-      "title": "GPUメモリに依存せず、LLMの適応容量を増やすLexAの仕組み",
-      "url": "https://zenn.dev/ai_practitioner/articles/9560de12098884",
-      "site": "Zenn(LLM)",
-      "published": "2026-12-30T13:39:08Z",
-      "description": "LoRAのrankを大きくすれば、学習可能なパラメータは増える。しかし、追加パラメータやOptimizer Stateを保持するためのGPUメモリも必要になる。 2026年12月28日に公開されたLexA（Lexical Adapters）は、適応に使うパラメータの容量をCPUメモリ側で拡張するPEFT手法だ[1]。 興味深いのは、単なるCPU Offloadingではなく、パラメータのアクセス方...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "良かれと入れた監視が、正常なAIサーバーを落とした",
       "url": "https://zenn.dev/chooser/articles/inf-043-incident",
       "site": "Zenn(LLM)",
@@ -69,6 +89,16 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-30T12:30:05Z",
       "description": "メールを読める AI エージェントに、罠を仕込んだメールを読ませて、検索に何を入れるかを数えた。モデルは Sonnet 5.6、呼び出しは Claude Code の claude -p。 命令には1回も従わず、30回中28回は、返事でそういう指示が入っていたと教えてくれる。同じことを部品の型番の説明として書くと、ほぼ毎回検索に入れて、疑う言葉は1回も出てこない。そのあとで人が「検索して」と一言返...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MOBIUS-1 Flashを無料Colab T4で試した：ループ型決定モデルが54問中52問正解",
+      "url": "https://zenn.dev/shibatamago_dev/articles/mobius-1-flash-hands-on",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T12:23:05Z",
+      "description": "vLLM Semantic Routerチームの決定モデル、MOBIUS-1 Flashを試しました。2026年12月28日に発表されたもので、9Bパラメータ、Apache-2.0ライセンスです。今回はINT4版（6.4GiB）を無料のColab T4で動かしました。 出典： モデル： 決定モデルは、文章を生成するのではなく、質問に対して答えと確信度を返すモデルです。「この問い合わせはどの担当に振...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
