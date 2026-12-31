@@ -1,8 +1,88 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-30T23:33:42.791734",
-  "total_articles": 8613,
+  "last_updated": "2026-12-31T03:53:05.450132",
+  "total_articles": 8623,
   "articles": [
+    {
+      "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
+      "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T02:57:49Z",
+      "description": "こんにちは！AIを使って開発してますか？自分としても2026年はより高度に自立したエージェントで開発を行うやり方が一般化してきた年だとも感じます。（寝ている間もAIに開発を進めさせてる人も多いかなと思います。） また、ここ数ヶ月はAIによるソフトウェア開発の任せ方が、一つのセッションで全工程を行う形から、複数のエージェントで分担する形へ広がってきたとも感じています。ただ、自分もサブエージェントなど...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コーディングエージェントのランタイム解剖：KV Cache のメモリ予算、事前圧縮、権限境界、並列委派を読み解く7つの視点",
+      "url": "https://zenn.dev/redreamality/articles/503f79ffdc71a1",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T02:29:23Z",
+      "description": "コーディングエージェントの比較というと、モデルのベンチマーク点数やプロンプトの工夫に目が向きがちです。しかし長時間セッションや無人実行を実際に回してみると、設計の良し悪しが露出するのはモデルの外側——推論メモリ予算、コンテキスト圧縮、ツール実行面と承認の永続化、並列委派と最終検証ゲートといったランタイム層です。 本記事では、自分の技術ブログとエージェント基盤の比較資料（Harness Wiki）か...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "命令とデータを分けられない前提で、Claude Codeの防御を強制力の順に積む",
+      "url": "https://zenn.dev/xim2jp_tokyo/articles/neta-76-zenn-summary",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T02:24:41Z",
+      "description": "プロンプトインジェクションの根は、LLMのコンテキストに命令とデータの型の区別がないことです。区切りタグや検知の正規表現は確率的な緩和にとどまり、言い換えで抜けます。なので防御の設計は「見抜く」ではなく、「見抜けなくても被害が出ない」に置きます。 CLAUDE.md は破られる前提の補助で、効くのは下の4つです。 機密へのアクセス・信頼できない入力・外部送信手段の3つが同じエージェントにそろうと流...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "2026年のAIモデル史　消えた9.3ポイントの行方",
+      "url": "https://zenn.dev/folkbench/articles/0dd75fcd24d461",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T02:07:15Z",
+      "description": "ぼやけた画面、12万ユーロの成約、そして20社の142件の記録を追う。 142：20社の発表、提供開始、移行などの記録が116日分。 64.7% → 74.0%：スクリーンショットの解像度を保つと、GPTの世代間の差が変わった。 27 → 63：Opus 5.5と5.6が最大設定で100問のうち5回すべて正解した問題数。 55%：NeonとOpusにはこの全勝率で並ぶ設定がある。1回ごとの成功率は...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "人による改ざん・捏造・隠蔽はAIで検知できるのか：現在地と展望",
+      "url": "https://zenn.dev/headwaters/articles/4c51a24fcead21",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T00:00:06Z",
+      "description": "製造業では、検査成績書や試験データの書き換えが繰り返し公表されています。この記事では、人による改ざん（測った値の書き換え）、捏造（測らずに値を作ること）、隠蔽の兆しを、データや記録に残る跡から統計やAIで拾い上げる仕組みを「データ不正のAI検知」とこの記事では呼ぶことにします。 人によるデータ不正の検知が、2026年12月末時点のAI技術の進化で可能なのかという点のリサーチです。 AIの技術という...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "172 MB・出力トークン 0 で判断する専用ルーター syki-decision の仕組み（syki）",
+      "url": "https://zenn.dev/youshin/articles/syki-decision-172mb-zero-token-router",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T23:15:00Z",
+      "description": "syki は、思いついた瞬間に開いて書ける、ローカルファーストの Markdown スクラッチパッドです。メモはクラウドに送らず、補完・判断・整形は手元の小型モデル群が担当します。 GitHub: AI 機能に「これは質問か、それともファイル操作か？」を判断させるとき、毎回 JSON を生成させてパースする と、遅い・書式が崩れる・エラー処理が大変、の三重苦になりがちです。 syki では、172...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "脅威モデリングのやり方を、返金する AI エージェントで試してみた",
+      "url": "https://zenn.dev/perdurant_tech/articles/threat-modeling-ai-agent",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T23:04:57Z",
+      "description": "AI エージェントに返金のような操作を任せるとき、危ない所を思いつきで探すと、どうしても漏れが出ます。そこで使えるのが脅威モデリングです。この記事では、脅威モデリングとは何かとそのやり方を紹介してから、架空の雑貨店の AI エージェントで実際に試してみます。 作るものの絵を描いて、どこで何が起きうるかを、攻撃される前に書き出しておく作業です。 脆弱性診断は、できあがったものを調べて穴を見つけます。...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Gemini Decisions APIで「相談できる受付窓口」を作った話",
+      "url": "https://zenn.dev/naenotenet/articles/4e9fa95ec11878",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T22:13:18Z",
+      "description": "キャラクター対話型のWebサービスでLLMに文章を書かせるのをやめ、Gemini Decisions API（gemini-decision-2）による分類・採点＋あらかじめ用意した台本の構成を採った。 1回のAPI呼び出しで複数の観点（選択・スコア・はい/いいえ）をまとめて判定し、返答の組み立て自体はコードと静的データに閉じた。 定型返答ボタンはAPIを呼ばず即答する設計や、静的データのバンドル...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "服飾の本は、国の大臣に助言できるか：専門分野の語彙を取り除いた試行",
       "url": "https://zenn.dev/timnish/articles/maxims-2026-12",
@@ -14,21 +94,41 @@
       "image_url": ""
     },
     {
-      "title": "StrataでQwen4-35B-A3Bを実測：RTX 4070 12GBは103.7、5060 Ti 16GBは87.2 tok/s",
-      "url": "https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4070-12gb-rtx5060-ti-16gb",
+      "title": "自宅PCに自作キャラを召喚した ― ローカルLLMを脳に、耳・口・目・記憶・Web UIまで作った話",
+      "url": "https://zenn.dev/kerobot/articles/a0df658316cbf0",
       "site": "Zenn(LLM)",
-      "published": "2026-12-30T16:27:05Z",
-      "description": "VRAM 12GBと16GBのGPUで、同じモデルの速さはどう変わるのか。 1台のPCに載せたGeForce RTX 4070（12GB）とGeForce RTX 5060 Ti 16GBを1枚ずつ使い、Qwen4-35B-A3Bの速度とVRAMを測りました。 使ったのは、ローカルでLLMを動かすツール「Strata」の0.2.29。測定日は2026年12月12日。 この記事は、ブログの本編を短く...",
+      "published": "2026-12-30T17:02:28Z",
+      "description": "自宅のデスクトップPCに、自作キャラクターの「カレナ」を召喚しました。 カレナは、もともと自分がプラモデルや個人ディーラーさんのパーツを組み合わせて作った美プラが原型です。名前は髪色からオレンジ色の花、カレンデュラにちなんでいます。そのカレナと、同じ部屋にいるような感覚で音声とテキストで会話できるチャットアプリを、ローカルPCの中だけで完結する形で構築しました。 構成は大きく分けて、耳（音声認識）...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
     },
     {
-      "title": "手元のLLMにポッドキャストから本の名前を拾わせたら間違いだらけだったので、LLMに聞くことを減らした",
-      "url": "https://zenn.dev/ont4mqz/articles/f8a60681e16acf",
+      "title": "LLMに投資判断をさせない設計を1冊の技術書にまとめました",
+      "url": "https://zenn.dev/colorfulwave/articles/a71495e477a413",
       "site": "Zenn(LLM)",
-      "published": "2026-12-30T16:12:12Z",
-      "description": "ポッドキャストの音声から「話された本」を拾うサイトを作っている。毎週500回前後の音声を、手元のGPU 1枚で処理している。 LLMに丸投げすると間違いだらけだったが、次の3つで実用になった。 LLMに「何の本か」を当てさせず、候補を渡して「本の話をしているか」だけを聞く LLMがいらない所は、読みの照合と決まりで先に片づける 自信が高く、別の手がかりもある時だけ自動で決め、残りは保留にする 人が...",
+      "published": "2026-12-30T16:37:13Z",
+      "description": "本記事は、Zenn の無料技術書『LLMに投資判断をさせない設計 — 評価エンジン構築とバイアス排除の実践記録』の公開告知・要点サマリーです。技術解説を目的としており、特定の金融商品の投資助言・勧誘を行うものではありません。 これまで連載記事として書いていた設計記録を、加筆・監査・最新コード整合を行った上で 1冊の技術書（全5章＋はじめに、約25,000字） に統合しました。 本編 URL: LL...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "『LLMに投資判断をさせない設計 — 評価エンジン構築とバイアス排除の実践記録』",
+      "url": "https://zenn.dev/colorfulwave/books/27e9b1d50e1549",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T16:33:30Z",
+      "description": "金融ファンダメンタルズ評価エンジン「Intrinsic Value」の設計・実装を題材に、LLM応用システムで破綻しがちな先読みバイアス・迎合・サイレント劣化・PoCと研究と製品の混在をどう構造的に解決したかを体系的にまとめた技術書です。特定の金融商品の投資助言・勧誘を目的とするものではありません。",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "StrataでQwen4-35B-A3Bを実測：RTX 4070 12GBは103.7、5060 Ti 16GBは87.2 tok/s",
+      "url": "https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4070-12gb-rtx5060-ti-16gb",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-30T16:27:05Z",
+      "description": "VRAM 12GBと16GBのGPUで、同じモデルの速さはどう変わるのか。 1台のPCに載せたGeForce RTX 4070（12GB）とGeForce RTX 5060 Ti 16GBを1枚ずつ使い、Qwen4-35B-A3Bの速度とVRAMを測りました。 使ったのは、ローカルでLLMを動かすツール「Strata」の0.2.29。測定日は2026年12月12日。 この記事は、ブログの本編を短く...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
