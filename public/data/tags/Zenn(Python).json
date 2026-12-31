@@ -1,8 +1,98 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-31T03:53:05.450132",
-  "total_articles": 9148,
+  "last_updated": "2026-12-31T12:00:24.770045",
+  "total_articles": 9157,
   "articles": [
+    {
+      "title": "色つきアニメの可逆圧縮を改良して、負けた相手との差を調べた",
+      "url": "https://zenn.dev/shiba_prog/articles/4b8f8d6b22ecaa",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T07:25:03Z",
+      "description": "前回の記事では、自作の可逆コーデック linecodec を色つきアニメに広げました。公開後に比較相手を増やしたところ、圧縮率を最優先するpaq8pxには5本とも負け、容量は約1.5倍でした。 今回は、その負けの原因を調べて改良した第4版の結果です。 調整に使わなかった新しい5本すべてで、第3版より小さくなりました(平均−13.8%)。動画モードを持つ可逆形式FLIFと比べても、5本とも小さくなり...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "openpyxlは数式を計算しない。AIが作ったExcelを検算して気づいたこと",
+      "url": "https://zenn.dev/heki1224/articles/openpyxl-formula-check",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T07:13:04Z",
+      "description": "AIエージェントにExcelファイルを作らせることが増えてきました。集計表を作って、数式も入れておいて、という頼み方です。画面で開けば数字が出るので、一見すると出来上がっているように見えます。 ただ、最近Zennのタイムラインで「AIが作ったExcelの数式を、openpyxlとPythonで検算する」という記事のタイトルを見かけて、少し引っかかりました。タイトルしか見ていないので中身には触れませ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Obsidian で同じ説明を2か所に書いていないか、埋め込みで探す。15組のうち11組が同じ内容だった",
+      "url": "https://zenn.dev/kaz_hira/articles/obsidian-duplicate-sections-embedding",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T07:07:05Z",
+      "description": "ノートが増えると、前に書いたのを忘れて、同じ説明をもう一度書いていることがあります。片方だけ直すと食い違うので、私の Vault では、説明は1か所に書いて、ほかからはリンクで指すことにしています。 11月から、同じ説明が2か所にないかを埋め込みで探しています。意味検索の記事で、ノートを見出しごとの節に切って、意味を数字の並びにしたもの(埋め込み)を SQLite のファイル1つに入れました。その...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LeRobotの公開データセットから怪しいデモを外すと、予測誤差は減るのか調べてみた",
+      "url": "https://zenn.dev/aungkaung1928/articles/310d7734109cb8",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T06:43:39Z",
+      "description": "Hugging Face で公開されている SO-100 のデータセット lerobot/svla_so100_stacking から、3つのエピソードを並べた画像です。左から開始、中間、終了のフレームです。 赤いキューブを青いキューブに積むタスクなのに、中段と下段ではアームが止まったままです。下段に至っては、最初から積んであったキューブが途中で崩れています。録画を止め忘れたのか、片付けの場面が入...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ボラティリティ指標Volの計算が学習と本番で違った話（AI自動売買）",
+      "url": "https://zenn.dev/yoru_build/articles/5a9c1b4120fb48",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T05:42:16Z",
+      "description": "前回の第17回では、フォルダ整理と判断ログの列追加を書きました。 今回はその直後の記録です。バックテストと本番で、同じ名前の指標が別の計算になっていました。証券会社名、銘柄、戦略の閾値、成績は書きません。 学習側は2本の足の終値同士の差、本番側は1本の足の高値と安値の差でした。 きっかけは、バックテストではそれなりの頻度で売買されているのに、実際に稼働させるとほとんど取引がないことでした。判断ログ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "無期限先物Taker手数料0.05%×狭損切りスキャルの罠：勝率56%でも300回後に資金半減率74.9%へ崩れる数理",
+      "url": "https://zenn.dev/kelly_risk_lab/articles/aca6c3b467cc64",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T05:05:34Z",
+      "description": "TradingViewのバックテストでは勝率56%・損益比1.15の綺麗な右肩上がりだったのに、無期限先物（Perp）で成行（Taker）注文を回し始めた途端、300トレードも持たずに証拠金が半分以下に削られていく——。 ロジックが相場に合わなくなったのではありません。損切り幅 s = 0.35% の短期スキャルピングに対して、片道 0.05%（往復 k = 0.10%）のTaker手数料をぶつけ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "構造予測モデルのアンサンブル手法 SoupFoldとDynamicSoupFoldの紹介",
+      "url": "https://zenn.dev/mionoyui/articles/f755ff48601eec",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T04:57:00Z",
+      "description": "創薬 (dry) Advent Calendar 2026の12/16の記事です。（12/31日掲載） こんにちは！ バイオインフォVTuberの澪乃ゆいです。 普段は配信を中心に最新研究を紹介しています 今回は、ブログでの紹介とします。（来年配信で紹介するかもしれません） SoupFoldに関連したDynamicSoupFoldというmrzzmaさんの記事が面白かったので、、複数の生体分子構造予...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIにコードを書かせていて、コミット前のフックに約5日で45回止められた。カバレッジ99%の個人開発",
+      "url": "https://zenn.dev/naga1021/articles/precommit-ci-ai-code",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T04:09:09Z",
+      "description": "こんにちは、「なが」です。バス釣りの記録サイト FishTrack を個人開発しています。1本目の記事にも書いたとおり、FishTrack のコードは Grok Build などの AI エージェントに書いてもらっていて、私は書いていません。 2026年11月25日から11月30日の昼までの約5日間に、コミット前のフックが、コミットを45回止めました。記録に残った工程名で数えると、そのうち33回は...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LOG_LEVEL=DEBUG にしたら、boto3 がパスワードをログに残していた",
+      "url": "https://zenn.dev/peishim/articles/57db4a419282d9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T03:55:01Z",
+      "description": "FastAPIで作ったアプリを、STGや開発環境では LOG_LEVEL=DEBUG で動かしていました。ところがCloudWatchのログを見てみると、生のパスワードがそのまま残っていることに気づきました。 パスワードを出していたのは自分で書いたコードではなく、boto3が内部で使っているbotocoreというライブラリです。以下のような、よくあるログの設定で起こります。 アプリのログを詳しく見...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Soccermaticsで学ぶサッカーデータ分析 第17回｜ボールを運ぶプレーを評価してみる（発展）",
       "url": "https://zenn.dev/winuim/articles/soccermatics-17-carries",
@@ -44,16 +134,6 @@
       "image_url": ""
     },
     {
-      "title": "需要予測の精度を wMAPE で測ると、売れない日が多い品目は 0% になる: 理由と測り直し方",
-      "url": "https://zenn.dev/onocchi0037/articles/0d22c980327ab6",
-      "site": "Zenn(Python)",
-      "published": "2026-12-31T02:04:12Z",
-      "description": "新栄Ｉ株式会社で、販売実績から品目ごとの需要を予測する機能を作っています。予測には「精度 ○%」という数字を付けて画面に出しています。 ところが、売れない日が多い品目では、この精度がほぼ 0% になります。計算の誤りではなく、物差し (wMAPE) の性質でした。この記事では、なぜそうなるかを小さな実験で確かめ、どう測り直すかを書きます。 この記事で分かること: 精度の物差しに wMAPE を使う...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "Muse AI ログの集計前に Python の空リストで all を試す",
       "url": "https://zenn.dev/museaiinvite/articles/7b3d180f616899",
       "site": "Zenn(Python)",
@@ -84,11 +164,21 @@
       "image_url": ""
     },
     {
-      "title": "検証ログ96本と「0件の朝」が変えた、理由を残す仕組み｜ALPHA FORGE 年末総決算 2026",
-      "url": "https://zenn.dev/charge0315/articles/alpha-forge-2026-yearend",
+      "title": "廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検",
+      "url": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
       "site": "Zenn(Python)",
-      "published": "2026-12-31T00:35:10Z",
-      "description": "本記事は note に公開した年末総決算記事（元記事はこちら）を技術ブログ向けに整理したものです。 扱うのは 2026年9月12日〜12月30日大引け後までに台帳へ残った実測データと開発記録であり、株価の先行きを予想する記事や売買を案内するものではありません。 2026年12月31日、個人開発しているアルゴリズム検証端末「ALPHA FORGE」の今年の歩みを実測データで振り返ります。 結論から書...",
+      "published": "2026-12-31T00:33:53Z",
+      "description": "ネットでの物販と記事の販売をしている小さな会社で、報告を出す前の確かめを、Claude Code のサブエージェントに任せています。読むだけの確認役です。 その確認役の指示に、もう廃止した決まりが1行残っていました。12月25日に架空の報告2種類で6回ずつ試したところ、その1行のせいで、合格のはずの品を12回中12回「基準に届かない」と指摘しました。資料に新しい決まりを書いておいたほうの試験でも、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "強いエンジンは、まだ盤上にいない。876局の記録",
+      "url": "https://zenn.dev/azally/articles/63333e127059f5",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T00:12:43Z",
+      "description": "12月15日から12月30日までの2週間は、2つに割れた。オフラインで作った新しいRust製エンジンは、自己対局の測定で合計およそ250 Elo分強くなった。オンラインで指しているLichessのボットAZALLYは、同じ期間に1行も変えていない。レーティングはまた下がった。12月30日10時27分時点で通算876局、283勝45分548敗である。Blitzは412局で1543、Rapidは291...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""

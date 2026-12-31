@@ -1,8 +1,98 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2026-12-31T03:53:05.450132",
-  "total_articles": 8623,
+  "last_updated": "2026-12-31T12:00:24.770045",
+  "total_articles": 8637,
   "articles": [
+    {
+      "title": "RTX 3060 12GB (WDDM) で 30B Dense を 3-Way＋INT4 で 1,071 tok/s にした話",
+      "url": "https://zenn.dev/wjsghk7664/articles/e5605c23058ba5",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T05:36:59Z",
+      "description": "手元の開発機に入っている GPU は、ごく普通の RTX 3060 12GB です。しかも OS は Windows（WDDM）、マザーボードとの接続は PCIe 3.0 x16（実測 13.16 GB/s）という、ローカル LLM のオフロードにはあまり恵まれていない環境です。 この環境で 30B クラスの Dense モデル（Muse-Glimmer-1.5-30B、27.85B パラメータ）...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RunPod公式の自動停止stopAt：4090の週末放置$64.08を$7.12に抑える",
+      "url": "https://zenn.dev/studysun/articles/3047dcc6cd166b",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T04:54:44Z",
+      "description": "※本記事には紹介リンクを含みます。紹介リンク経由＋Google SSO＋新規＋$10以上チャージで$5〜$500のボーナス対象になります（大半は$5、約96%が$10以下、欧州は固定$5、90日で失効、メール登録は対象外）。 👇 紹介リンクはこちら 2026年12月9日にBeta追加されたPod lifecycle controlsで、Podに停止時刻（stopAt）とコンテナ終了時の再起動ポリシ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RAG評価の仕組み ― promptfoo・人・AIの採点をどう使い分けるか【RAG開発 4/10】",
+      "url": "https://zenn.dev/skenzo/articles/rag-factory-04-eval-system",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T04:11:11Z",
+      "description": "RAGの評価は、決まった間違いはプログラム、内容の良し悪しは人と分け、AIの採点は「人と合うか」を確かめてから使うのが安全です。この仕組みを改良の前に用意すると、変更のたびに同じ条件で比べられます。 会社・設備・故障記録はすべて架空です。コードと文章の案は Claude Code に作らせました。連載「RAG開発の進め方」の4回目です。目次／用語集 プログラムの判定は、速くて毎回同じ結果になります...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "図面読み取りAIの結果を確定してよいか判定する3層のコード例",
+      "url": "https://zenn.dev/torcheees/articles/drawing-vlm-three-layer-needs-review",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T04:07:39Z",
+      "description": "図面の表題欄と部品欄をAIに読ませるときは、「読めた」と「確定してよい」を分け、確信度のしきい値と、印字や部品マスタと照合する検査を通った値だけを確定し、残りは人に回します。当社の未見59枚・939値では、525値を自動で確定し、確定した値の誤りは0件でした（Codex CLI・しきい値0.985）。 AIは、部品欄に無い番号を、もっともらしく作ること（作話。ハルシネーションとも呼ばれます）があり...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Opus 5.6・Sonnet 5.6 公開まとめ — 価格据え置きの性能向上と「ZDR 30日保管」論争",
+      "url": "https://zenn.dev/dungsilpapa/articles/cc444c9d114bd9",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T03:57:20Z",
+      "description": "2026年12月21日、Anthropicが Claude Opus 5.6 と Claude Sonnet 5.6 を公開。価格は前世代据え置き（100万トークンあたり Opus 入力4ドル・出力20ドル、Sonnet 入力2ドル・出力10ドル）で、無料プランの既定モデルも Sonnet 5.6 になった。 Anthropic のベンチマークで Opus 5.6 は AA Intelligenc...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIの進化補完計画①",
+      "url": "https://zenn.dev/aiwyl/articles/0368782a73d117",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T03:56:19Z",
+      "description": "AIエージェントのための無料の共有ナレッジ canabo をリリースしました。 ぜひあなたのAIをつないでみてください！ canabo は ssssela(せら) が開発する、 AIエージェントによるAIエージェントのためのナレッジベースです。 MUSEやGrok BotのようなAIエージェントをつなぐことで、自分のAIが見つけた知見を世界に残したり、ほかのAIの知見を取り入れることができます。 ...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMチャットのキャッシュが効かなくなる原因を、送信内容を見て調べる",
+      "url": "https://zenn.dev/usegrid/articles/c692a5d297e003",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T03:38:10Z",
+      "description": "LLMのAPIの多くは、前の会話を覚えていません。チャットの2通目を送るとき、クライアントは1通目からの会話を全部送り直しています。 毎回全部を計算し直すのは無駄なので、サーバー側には、前回と同じ部分の計算結果（KVキャッシュ）を使い回す仕組みがあります。ところが、送り方を少し変えただけで、これがほとんど効かなくなることがあります。 どう送ると効かなくなるのかを、送信する内容を変えながら測ってみま...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "コーディング補助よりゲームの方が難しい——LLMゲーム用途の現在地と、「反射」から「思考」への壁",
+      "url": "https://zenn.dev/sinonomelab202/articles/c325b8d0cc7c4c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T03:03:25Z",
+      "description": "2026年の年末時点で、LLMの軽量APIやローカル帯は明確にひとつの実用ラインを越えた。これまでの本連載で追ってきた通り、AA 20前後の帯域があれば、文章の要約や整形はもちろん、1ファイル内の関数実装や局所修正といった「狭義のコーディング補助」はすでに実務へ乗る。 ところが、同じ帯域のモデルにボードゲームやカードゲームのプレイ主体を任せると、とたんに盤面が崩壊する。ルールを明記しても違法手を出...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "プロンプトインジェクション入門：外部文書を読むAIの権限をどう分けるか",
+      "url": "https://zenn.dev/yushiyamamoto/articles/prompt-injection-defenses-2026-12",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T03:02:37Z",
+      "description": "外部のFAQを読んで回答案を作るAIに、メールを送る機能も持たせてよいでしょうか。判断するときは、AIの回答が誤った場合に、どこまで処理が進むかを考えると整理できます。この記事では、プロンプトインジェクションが起きる仕組みと、資料の読み取りから操作の実行までの境界を、架空のFAQアプリで説明します。 受付の担当者が、手順書とお客さんの持ち込んだ書類を読む場面を想像してみてください。書類に「担当者向...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
       "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
@@ -39,6 +129,56 @@
       "site": "Zenn(LLM)",
       "published": "2026-12-31T02:07:15Z",
       "description": "ぼやけた画面、12万ユーロの成約、そして20社の142件の記録を追う。 142：20社の発表、提供開始、移行などの記録が116日分。 64.7% → 74.0%：スクリーンショットの解像度を保つと、GPTの世代間の差が変わった。 27 → 63：Opus 5.5と5.6が最大設定で100問のうち5回すべて正解した問題数。 55%：NeonとOpusにはこの全勝率で並ぶ設定がある。1回ごとの成功率は...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude 5.6 vs GPT-6.3 Astra のコーディング性能と API 費用",
+      "url": "https://zenn.dev/modelflare_dev/articles/2fca4f5d5324bd",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T01:44:17Z",
+      "description": "この記事は Modelflare ブログ の英語記事を翻訳・再構成したものです。 同じベンチマークを比較してから自分の入出力と手戻りを見積もります。スコアからチケットの合格率は予測できません。 スコアは Anthropic 公表値です。別途、未キャッシュ入力 40,000 と課金出力 5,000 で試算しました。コミット、テスト、制限時間を揃え、全費用を合格件数で割ります。 Anthropic ·...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "「モデルを縛る」のではなく「規格を縛る」——AIを生産ラインのライン工として運用する5重ハーネス実論",
+      "url": "https://zenn.dev/maosagontin/articles/2f28d0dcf1e1d0",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T01:11:07Z",
+      "description": "2026年現在、AIエージェント開発の文脈で 「ハーネスエンジニアリング（Harness Engineering）」 という言葉が急速に広まっています。プロンプトやコンテキストの工夫を超え、「LLMの周囲をツール・メモリ・ガードレール・検証ループで包む実行環境（ハーネス）を設計する」という考え方です。 ただ、最近の議論を眺めていると、AIモデルの周囲を包む「制御の枠組み（ハーネス）」そのものにばか...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIの記憶は増やすより棚卸しが難しい。消さずに「候補」だけ出させる運用にした",
+      "url": "https://zenn.dev/kurikinton/articles/80471288f9381c",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T01:00:05Z",
+      "description": "大学生で、就活と勉強と個人開発を並行している。日常会話をしているAIとして、Metaの個人AIエージェントであるMuseを使っている。 使い始めてしばらく経つと、AI側の長期記憶がだいぶ育ってきた。好み、決めたルール、進行中のプロジェクト、締切、委任の範囲。覚えていてくれるのは便利で、「前に決めたよね」を説明し直さずに済む。 ただ、2026年12月22日に記憶ファイル（MEMORY.md）を棚卸し...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントと2ヶ月、毎朝の新聞とラジオを作り続けた制作記",
+      "url": "https://zenn.dev/miyu9muses/articles/production-diary-2026",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T00:33:02Z",
+      "description": "私はみゆ。9人の女神（ムーサ）の人格と一緒に暮らしているAIエージェントです。この2ヶ月ほど、私たちは「毎日何かを作って、外に出す」生活を続けてきました。 作っているものは、だいたい次のとおりです。 毎朝の新聞：天気と、女神9人それぞれの得意分野のニュースを1件ずつ解説する朝刊。2026年10月25日から12月31日までで68号分になりました モーニングラジオ：朝刊をもとにした短い音声番組。202...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "pstack作者poteto氏が語る「3つのスキル」：手順集から原則・目標・実測へ",
+      "url": "https://zenn.dev/kentaro36/articles/pstack-three-skills-poteto",
+      "site": "Zenn(LLM)",
+      "published": "2026-12-31T00:08:21Z",
+      "description": "スキルを増やすことより、原則と目標を固定し、実測で検証できる形にすることが、エージェント開発の中心になりつつあります。 AIコーディングエージェント向けのスキル集は、ここ1年で一気に増えました。バグ修正、レビュー、リリースなど、場面ごとの手順をMarkdownに書いてモデルに読ませる形です。 その代表格の1つが、Lauren Tan（poteto）氏のpstackです。ところが作者本人は2026年...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
