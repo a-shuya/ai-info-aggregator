@@ -1,8 +1,178 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2026-12-31T12:00:24.770045",
-  "total_articles": 9157,
+  "last_updated": "2026-12-31T19:46:25.110851",
+  "total_articles": 9173,
   "articles": [
+    {
+      "title": "Ollamaの埋め込みで長い入力が黙って切り詰められる件を /api/embed の truncate で確かめた",
+      "url": "https://zenn.dev/aimodelstart/articles/c8c77f18a0dcd9",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T17:52:57Z",
+      "description": "ローカルの埋め込みモデルで文書検索のインデックスを作っていると、長いメモをそのまま渡してもエラーにならず、それらしいベクトルが返ってきます。返ってきた以上、全文が処理されたと思いがちですが、実際はそうとは限りません。/api/embed の truncate はデフォルトで true なので、コンテキスト長を超えた入力は切り詰められたうえで成功扱いになります。 手元で確かめたので、その手順と結果を...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自作の計測ツールが、何もしていないサーバーを「遅い」と言った話(犯人は Nagle)",
+      "url": "https://zenn.dev/windex/articles/bb3c3583f65fc0",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T16:34:18Z",
+      "description": "「サイトが遅い」と言われたとき、遅いのはサーバーなのか回線なのか。それを分ける小さな計測ツールを Python で作りました。 ところが、試験用に用意した「何もしていないサーバー」を、ツールは「遅い」と判定しました。悪かったのは私のコードでした。 最後に、この計測ツールを含む有料の商品(英語、9 ドル)を紹介しています。記事の内容は、買わなくてもすべて試せます。実験コードと文章の下書きには AI(...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "人が描いたアニメで負けたので、もっと前のコマも見るようにした",
+      "url": "https://zenn.dev/shiba_prog/articles/363d5aa4951e1e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T16:11:18Z",
+      "description": "自作の可逆コーデック linecodec を色つきアニメに使い、少しずつ改良しています。前回の第4版は、AIで生成した素材では、可逆形式の FLIF より平均29.3%小さくなりました。ところが、人が描いたアニメで測ると差は1.7%しかなく、5本中2本で負けました。 今回は、その弱点を調べて改良した第5版の結果です。 調整に使わなかった、人が描いたアニメ5本で測りました。5本とも、第4版と FLI...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "TOPIXは暴落前に売れば儲かるのか？ Pythonで11種類のテクニカル戦略を検証したら、現金を30%持つ方が優秀だった話",
+      "url": "https://zenn.dev/hir0/books/0727db82bc9ec4",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T16:09:48Z",
+      "description": "検証目的\n\nテクニカル指標を使って暴落を回避すれば、TOPIXの買い持ちよりも効率的に資産を増やせるのか。\n\n検証方法\n\nPythonで11種類のテクニカル戦略をバックテストし、TOPIXの買い持ち、現金30%のポートフォリオと比較した。\n\n評価指標は年率リターンと最大ドローダウン。\n\n結果\n\n今回の検証では、テクニカル戦略で暴落を回避するよりも、現金を30%保有する方がリスクとリターンのバランス...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Isaac Labではじめるロボット学習 基礎編",
+      "url": "https://zenn.dev/kei_ninja/books/isaaclab-robot-learning",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T16:06:32Z",
+      "description": "ロボットに興味はある。でも、なんだか難しそう。\n\nそんな人のために、二人のエンジニアが半年間の試行錯誤を一冊にまとめました。\n\n40点以上の図解と、ブラウザで試せるPython演習で、ロボット学習の世界をのぞいてみませんか？",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "再起動が終わらない：asyncio.to_thread は cancel しても asyncio.run() を止めてくれない",
+      "url": "https://zenn.dev/harumi_mk/articles/asyncio-to-thread-shutdown-hang",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T15:36:39Z",
+      "description": "※ 雇用先とは無関係の、個人の実験環境での記録です。 asyncio.to_thread() のタスクを cancel() すると、待っている側はすぐ戻る。スレッドは動き続ける。 asyncio.run() は終了時にそのスレッドを待つ。上限（既定 300 秒）を超えても、インタプリタ終了時にもう一度待つ。 systemd 配下の常駐プロセスでこれが起きると、systemctl reboot がユ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "IT開発学習ログ#14 | Pythonのループ応用と比較演算",
+      "url": "https://zenn.dev/nagi_441/articles/d5ff0b7c591479",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T15:36:06Z",
+      "description": "こんばんは、椥（ナギ）と申します。 年の瀬ですね。年納めに今日も学習やっていきますよ。 ▼▼▼▼前回の記事▼▼▼▼ for文を書くときに、よく行う処理を賢く書くいくつかのテクニックを学びたいと思います。 辞書型では、キーと値の2つを持つため、 for x in dictionなどとすると、キーの値だけが取られます。もし、値を取りたいのであれば、values()メソッド、両方をまとめて取得したい場合...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "電圧で傾けて瞬間だけ読む確率的MTJは乱数回路より安いか：p-bitの損益分岐の見積もり",
+      "url": "https://zenn.dev/mst_design2020/articles/47ad732aa07835",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T15:23:52Z",
+      "description": "前回の記事（確率的MTJのp-bitで粒子フィルタを動かすと消費エネルギーは減るか）では、熱で揺れる確率的磁気トンネル接合（sMTJ）の p-bit を粒子フィルタの予測ステップに使うハイブリッドが、同じ精度のデジタルの粒子フィルタより、コストモデルの中央値で22倍の消費エネルギーになりました（事前登録 osf.io/3ymfd）。原因の約9割は、セルのバイアス電流を動作中ずっと流しておくことでし...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "NDLOCR-LiteにH-XYCut++と結合セル表復元を組み込み、WindowsアプリとしてMS Storeに公開した話",
+      "url": "https://zenn.dev/espevo/articles/pageautoflow-ms-store-launch",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T15:18:33Z",
+      "description": "スキャンされた技術書や論文・資料の PDF を、Obsidian や NotebookLM、ローカル RAG に読ませたいと思ったことはありませんか？ クラウドの高精度 OCR API を使えばある程度解決できますが、以下の壁にぶつかります。 プライバシー・機密性: 手元の資料や私的・社内文書を外部サーバーへアップロードできない。 コスト: 数百ページ単位で処理すると API 課金がかさむ。 素の...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "国会会議録APIとSudachiで「今年の新語」を見つける。前年比だけでは、上位20語のうち15語が新語ではなかった",
+      "url": "https://zenn.dev/yellowback/articles/kokkai-api-sudachi-new-words",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T15:15:52Z",
+      "description": "「今年、初めて使われた言葉」を文章データから見つけたいとします。今年と前年を比べ、前年になかった言葉を選べばよさそうです。 国会の発言 約22万件で試すと、この方法では足りませんでした。前年にほぼなかった言葉の上位20語を過去の会議録で確かめると、15語は前から使われていた のです。 この記事では、国会会議録の API と形態素解析の Sudachi を使い、取得、候補の切り出し、前年との比較、過...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "孫プロセスを逃さず回収し安全に巻き戻す実装（自己修復ランナー設計 #2）【Python / Linux】",
+      "url": "https://zenn.dev/kanso/articles/20261231-subreaper-rollback-runner-02",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T14:56:30Z",
+      "description": "前回（自己修復ランナー設計 #1）では、CLIエージェントの自動修復ループを壊れにくくするための「SHA-256凍結テスト」と「ASTベースの品質採点」を扱いました。 しかし、ローカル環境でAIエージェントにコマンド実行やファイル編集を任せると、テストの合否以前にもう一つの現実的な問題に直面します。それは、タイムアウト時に裏側で生き残る孫プロセス(孤児プロセス)と、中途半端な編集や権限変更で壊れた...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "型と値を式で表す ~ 定理証明支援系を作ってみる",
+      "url": "https://zenn.dev/kumo01/articles/20261231_typed-lambda-expressions",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T14:38:44Z",
+      "description": "前回、定理証明支援系ってなんぞで、定理証明支援系がやってることを絵で説明した。型にぴったりはまる値を持ってくることが証明で、はまるかどうかは機械が確認できる、という話だ。 今回は、その型と値が何で書かれているか、という話をする。型も値も『型付きラムダ計算式』で表せる。なぜそうなるかは「カリー＝ハワード同型対応」で検索すれば説明があるので、ここでは省く。 型付きラムダ計算式は、以下の3つだけを組み合...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Stripeで支払い済みなのに注文が「未払い」。Webhookの原因を3つに切り分ける【Django】",
+      "url": "https://zenn.dev/rt_jouer/articles/730e3c5a388514",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T14:34:02Z",
+      "description": "「支払ったのに、注文が未払いになっている」とお客様から連絡が来る。Stripe の画面を見ると、たしかに支払いは成功している。 このとき最初に見るのは、コードではなく、Stripe に残っている Webhook の配信記録です。支払いが終わると、Stripe はサイトに Webhook を送ります。その記録を見れば、どこで止まったのかを3つに絞れます。 先に結論 配信記録にイベントがない → St...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "HTMLのタグを消すとき、改行まで消えて単語がくっつくのを直した",
+      "url": "https://zenn.dev/kishimin/articles/d71a26e54582f2",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T14:22:06Z",
+      "description": "対象バージョン Python：3.13 Beautiful Soup：4.15.0 SudachiPy：0.7.0 SudachiDict-core：20260723.1 ブログの本文からワードクラウドを作るアプリで、改行の直後にあるハッシュタグが、前の行の記号とくっついてしまうのを直すためです。 このアプリでは、ブログの本文をHTMLで受け取り、タグを取り除いてから形態素解析をしています。 修正...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Google ADK × Codexで構築するマルチリポジトリ型AIエージェント｜Qiita・Zenn・note",
+      "url": "https://zenn.dev/zhao_xinyou/articles/a2b44993f028bc",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T14:07:48Z",
+      "description": "生成AIを使えば、技術記事の初稿を短時間で作成できる場合があります。しかし、Qiita・Zenn・noteのように、読者や編集方針が異なる媒体に継続して記事を作る場合、単にLLMを呼び出すだけでは十分ではありません。 調査の根拠を確認する 媒体ごとの記事構成や編集ルールを守る 既存記事との重複を防ぐ 執筆とレビューの責任を分ける 障害発生時に、すべてを最初から実行し直さない 未承認の記事を意図せず...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "正答率を最小にすると、エントロピーは最大になる？ PythonとLeanで追った境界",
+      "url": "https://zenn.dev/shinyahayakawa/articles/30244f0040c450",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T13:00:45Z",
+      "description": "行と列の集計だけを見せて、あるマスの中身を当ててもらう。そんなゲームで、私は出題する側の問題を研究しています。 相手が一度で当てる確率を最小にすれば、答えの不確かさも最大になるでしょうか。 調べてみると、表を作るコストがある区間に入ったときだけ、二つの目標を両立できませんでした。ところが、その区間内で実際に二つの設計を比べてみると、差はごくわずかです。ある例では、小数第3位まで表示すると、どちらも...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Python米国株オプション収集設計：株・ETF・SPX共通ページング実装",
+      "url": "https://zenn.dev/8493/articles/5c1d10c29f1e1e",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T12:40:41Z",
+      "description": "Python で米国株オプションのデータ収集パイプラインを設計する際、yfinance からの移行で本当に大事なのは「1回データを取るコード」ではなく、個別株・ETF・欧州型指数オプションを壊れずに定期収集し続ける正規化レイヤーの設計です。 自前で Black-Scholes（BSM）を計算しようとすると、無リスク金利・配当利回り・アメリカン型の早期行使補正まで保守する必要が出てきます。本メモでは...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "色つきアニメの可逆圧縮を改良して、負けた相手との差を調べた",
       "url": "https://zenn.dev/shiba_prog/articles/4b8f8d6b22ecaa",
@@ -29,16 +199,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-31T07:07:05Z",
       "description": "ノートが増えると、前に書いたのを忘れて、同じ説明をもう一度書いていることがあります。片方だけ直すと食い違うので、私の Vault では、説明は1か所に書いて、ほかからはリンクで指すことにしています。 11月から、同じ説明が2か所にないかを埋め込みで探しています。意味検索の記事で、ノートを見出しごとの節に切って、意味を数字の並びにしたもの(埋め込み)を SQLite のファイル1つに入れました。その...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "LeRobotの公開データセットから怪しいデモを外すと、予測誤差は減るのか調べてみた",
-      "url": "https://zenn.dev/aungkaung1928/articles/310d7734109cb8",
-      "site": "Zenn(Python)",
-      "published": "2026-12-31T06:43:39Z",
-      "description": "Hugging Face で公開されている SO-100 のデータセット lerobot/svla_so100_stacking から、3つのエピソードを並べた画像です。左から開始、中間、終了のフレームです。 赤いキューブを青いキューブに積むタスクなのに、中段と下段ではアームが止まったままです。下段に至っては、最初から積んであったキューブが途中で崩れています。録画を止め忘れたのか、片付けの場面が入...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
