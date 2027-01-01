@@ -1,8 +1,58 @@
 {
   "site": "Zenn(機械学習)",
-  "last_updated": "2027-01-01T00:58:37.961098",
-  "total_articles": 2660,
+  "last_updated": "2027-01-01T08:01:48.018806",
+  "total_articles": 2664,
   "articles": [
+    {
+      "title": "LoRAを入れる層は、モデルの重要な層と同じとは限らない",
+      "url": "https://zenn.dev/ai_practitioner/articles/5064c96acef682",
+      "site": "Zenn(機械学習)",
+      "published": "2027-01-01T03:35:05Z",
+      "description": "LLMを特定のタスクに適応させるとき、LoRAをどの層に入れるべきか迷うことがあります。モデルの出力に強く影響する層を特定し、その層だけを更新するという方針は合理的に見えます。 しかし、ある層を壊すと性能が落ちるという事実は、その層を少し更新すれば性能が上がることを保証しません。2026年12月30日の論文「Locating is not repairing」[1]は、この違いを小型LLMの医学試...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Transformerの「思考操作」はAttentionのないMambaへゼロショット移植できるのか？",
+      "url": "https://zenn.dev/hakaba_channel/articles/2965c877a8e7d2",
+      "site": "Zenn(機械学習)",
+      "published": "2027-01-01T03:33:59Z",
+      "description": "前回、個人研究 Project Ghostの実LLM 表現顕微鏡（ghost.probe）を用いて、因果 Transformer 2 機体——Qwen2.5-1.5B（Qwen Team, 2024）、SmolLM2-1.7B（Ben Allal et al., 2025）——と、Self-Attention を持たない選択的状態空間モデル Mamba-1.4B（Gu & Dao, 2023）の全...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "時系列MLの「未来リーク」をpytestで自動摘発する軽量フレームワーク 「ChronoGuard」 を公開",
+      "url": "https://zenn.dev/kias7410/articles/1e643878bbedef",
+      "site": "Zenn(機械学習)",
+      "published": "2027-01-01T03:00:05Z",
+      "description": "時系列の機械学習パイプライン（金融・需要予測・異常検知・センサーデータ等）で最も厄介なバグは、例外を出さずに、検証スコアだけを静かに引き上げるバグです。 特徴量に紛れた shift(-1) や bfill()、rolling(center=True) 分割前にデータ全体へかけてしまった StandardScaler().fit_transform(X) タイムゾーンが抜けた時刻や、判断時点より後に...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "KVキャッシュ約1/60。2K学習で32Kまで外挿する新型LLM「Nova mid-MLA」",
+      "url": "https://zenn.dev/nova_ai/articles/7ed209e5a566c3",
+      "site": "Zenn(機械学習)",
+      "published": "2027-01-01T03:00:05Z",
+      "description": "• やったこと：標準TransformerのKVキャッシュ肥大化（O(L)）を突破するため、完全有界（定数メモリ）ブロックとMLAを組み合わせた半有界アーキテクチャ「Nova mid-MLA」を個人開発しました。 • 実験環境： Tesla T4 × 2枚 のみ。50Mパラメータ・2Kコンテキスト学習という極小PoCでの検証です。 • 起きたこと：32Kコンテキスト時のキャッシュを標準Transf...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "VAE入門：できるだけ少ない文字数で解説してみる",
+      "url": "https://zenn.dev/orivanai/articles/vae-variational-autoencoder-basics",
+      "site": "Zenn(機械学習)",
+      "published": "2026-12-31T23:00:06Z",
+      "description": "この記事では、画像生成AIの部品として使われているVAE（変分オートエンコーダ、Variational Autoencoder）を、図で解説します。「変分」は、学習に使う変分推論という統計の方法から来ています。 VAEは、画像を表すたくさんの数を、少ない個数に縮め、そこから画像に戻すモデルです。 [1] 画像を作るStable Diffusion [2]、動画を作るWan [3]、音楽や効果音を作...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "December 2026 Research Record / 2026年12月の研究記録",
       "url": "https://zenn.dev/irisworlds/articles/5974eaa956fd46",
@@ -149,16 +199,6 @@
       "site": "Zenn(機械学習)",
       "published": "2026-12-30T11:26:54Z",
       "description": "AKANEアーキテクチャという、p-bit（確率的ビット）を使って推論や計画を行うAIの構想を研究しています。アーキテクチャ全体はまだ実装できていません。今回の5つの実験も、AKANEアーキテクチャ自体の実装や評価ではなく、CPU上のギブスサンプラーを使った経路選択問題のシミュレーションです。 前回の記事では、道路ネットワークの混雑状態に空間的な相関がある設定で、事後分布からサンプルを1つ引いて経...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "BigQuery MLで請求額を溶かさないための3つの習慣",
-      "url": "https://zenn.dev/ml_joshibu/articles/5_cost_management",
-      "site": "Zenn(機械学習)",
-      "published": "2026-12-30T11:07:34Z",
-      "description": "BigQuery ML(BQML)はSQLだけで機械学習ができて超便利！なのですが、 導入を検討している人の中には「で、いくらかかるの?怖くない?」という疑問を持っている方もいると思います。 いくらコストが安いBigQueryとはいえ、機械学習モデルの学習や推論コストは見えにくいのでどうなるのか心配になりますよね。 この記事では、コスト面で注意する点やBQMLを安心して回すための3つの習慣を紹介し...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""

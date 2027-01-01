@@ -1,8 +1,178 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2027-01-01T00:58:37.961098",
-  "total_articles": 9175,
+  "last_updated": "2027-01-01T08:01:48.018806",
+  "total_articles": 9191,
   "articles": [
+    {
+      "title": "字幕の翻訳が終わる前に議事録が届くまで。Pythonで「待つ場所」を変えた話",
+      "url": "https://zenn.dev/lili2121/articles/037560289619e5",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T07:47:26Z",
+      "description": "10.77秒で中国語の議事録に「甘さ控えめ」という結論が出ました。日中の対訳字幕がすべてそろったのは12.11秒。柚子入りのコールドブリューの甘さが、字幕より先に決まったように見えます。 日中会議の文字起こしツール MOMO を開発しています。48秒の架空の会議を合成音声にして処理したときのログです。以前の実装では、この順番で結果が届くことはありませんでした。 以前は要約モデルに渡す発言を、次の形...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "将棋AIは長く考えた側が勝つのか？　自作AIの2,000局をMicrosoft Fabricで分析した",
+      "url": "https://zenn.dev/keison8864/articles/fabric-shogi-ai-time-usage",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T07:28:05Z",
+      "description": "私は個人で「binbo」という将棋AIを開発しています。先の手を読む探索は、公開されている将棋エンジン「やねうら王」に任せ、局面の良し悪しを判断する評価関数（NNUE）を自作の学習器で作っています。学習には、公開されているデータや、ディープラーニング系のモデルの蒸留を使っています。 開発では、設定を1つ変えては数百〜数千局の対局を流し、勝率で良し悪しを決めてきました。その対局の記録には、1手ごとの...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "uvとは：何が出来るかと導入",
+      "url": "https://zenn.dev/shugorun/articles/22ee81a65b1777",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T06:30:33Z",
+      "description": "こんにちは、東大でLLMの研究をしているshugorunと申します。こちらの記事は、最近Claudeに任せているプロジェクトでパッケージ管理はuvを使いますと言われ、なにそれ？ってなったのでそれの調査記録になります。 本記事はuvのドキュメント：https://docs.astral.sh/uv/を見ながら執筆しています。 「Rustで書かれた、めっちゃ早いパッケージとプロジェクトマネージャー」で...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "第5話｜launchdで動かすプログラムが止まり、8時間36分気づかなかった：エラーのログが出ない停止を見つける",
+      "url": "https://zenn.dev/kyomodokka/articles/74419406091364",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T05:16:25Z",
+      "description": "私のMacでは、AIに仕事を渡すプログラムを、launchd でずっと動かしていました。 launchd は、Macでプログラムを自動で起動する仕組みです。 ある日、そのプログラムが8時間36分止まりました。 その間、だれも気づきませんでした。 エラーのログは、1行もありませんでした。 仕事の一覧には、その間も「作る役の番」（コードを書くAIの番）という印が出ていて、仕事が進んでいるように見えまし...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Hyperliquidの隔離マージン清算価格と1時間ごとのFunding DriftをPythonとMCPでリアルタイム計算する",
+      "url": "https://zenn.dev/neuroboy/articles/hyperliquid-liquidation-funding-drift-mcp",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T04:51:33Z",
+      "description": "無期限先物（Perps）のポジションを持つとき、多くの人はエントリー直後に表示される清算価格（Liquidation Price）だけを確認して終わります。 しかし、1時間ごとにFunding（資金調達率）が精算されるHyperliquid では、年率40%クラスの過熱相場になると Fundingの支払側（例：正のFunding時のロング）ではMark価格が1ドルも動かなくても、毎時間あなたの清算...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "日経225の始値をETFに替えたら平均損益が61.4bps変わった",
+      "url": "https://zenn.dev/ai_tools_memo/articles/nk225-backtest-61bps-illusion",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T04:44:42Z",
+      "description": "バックテストでは安定して利益が出るはずだったのに、実際に売買できる商品の価格で計算し直すと赤字になりました。トレード分析でよく起き、しかも見落としやすいこの問題を一次データで確かめました。 米国株が急落した翌日の東京市場で、寄りから引けまでの値下がりを正の損益として集計しました。2018〜2026年の対象日は65日。参照先の価格を「指数」から「実際に売買できるETF」へ替えただけで、平均の符号が反...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "インタビュー音声の audio to text から WebVTT チャプターと引用インデックスを作る（Python標準ライブラリ）",
+      "url": "https://zenn.dev/joy_research/articles/32c364906a340f",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T04:07:57Z",
+      "description": "インタビューやポッドキャストを文字起こししても、あとから困るのは「引用したい発言が何分何秒にあったか」と「話題の切れ目がどこか」です。全文を上から読むより、チャプターと引用候補だけを抜き出した索引がある方が、原稿を書くときに探しやすくなります。 この記事では、タイムスタンプ付きの文字起こしから WebVTT のチャプターファイルと、引用候補の JSONL を作る手順を、Python 標準ライブラリ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "FastAPI で外部検索 API を叩くときの Singleflight と TTL キャッシュ設計",
+      "url": "https://zenn.dev/336/articles/776d320ac2ad62",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T04:03:48Z",
+      "description": "FastAPI で検索プロキシや RAG 用の内部検索エンドポイントを立てると、同じ話題のキーワードに複数ユーザーから同時アクセスが集中した瞬間、まったく同じクエリを上流の検索 API へ 10 本同時に投げてしまう（キャッシュスタンピード） 現象が起きます。 これに対して単純な TTL キャッシュだけを置いても、キャッシュが切れた直後の数秒間に到着したリクエストはすべてキャッシュミスになり、上流...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Outlook なしで .msg ファイルと winmail.dat を開く方法（Python／添付ファイルも取り出せる）",
+      "url": "https://zenn.dev/frankxie/articles/mail-open-msg-without-outlook",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T03:53:07Z",
+      "description": "開示: 記事の最後で紹介する Mail File Viewer は筆者が開発している Windows アプリです（基本機能は無料、Pro は買い切り 4.99 ドル）。アプリの画面は英語です。また、本記事は生成 AI の支援を受けて執筆しています。コードは実際に実行して確認しています。Python の方法はアプリなしで使えます。 取引先から 見積書.msg が転送されてきたのに、Outlook が...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "60,000 B上限の112×112×10フレーム透過GIFにおけるパレット色数(255〜32色)×ディザの容量・PSNR実測",
+      "url": "https://zenn.dev/quanxs/articles/89206647fec0a6",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T02:58:37Z",
+      "description": "配信用アニメーションスタンプ（112×112px・10フレーム透過GIF）には、プラットフォームによって 60 KB 上限（2進 61,440 B または 10進 60,000 B）という厳しい容量制約があります。 本記事では、2Dセル画調の配信スタンプ9種（560×560 フルカラーRGBA原画およびブラウザ出力済みの64色GIF）を実測データとして使い、以下2つの観点から容量と画質（PSNR）...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "峠検出とカテゴリ分けのアルゴリズム — GPXの標高列から「HC級」を切り出す",
+      "url": "https://zenn.dev/bonchan0171/articles/f517c5af7e76b9",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T02:43:11Z",
+      "description": "自転車で峠を登った記録を見返すとき、「あの登りは何級だったんだろう？」と気になることがあります。ツール・ド・フランスの山岳カテゴリ（HC・1級〜4級）は公式の格付けですが、自分のルートにも同じ考え方で目安を付けることはできます。 道路勾配解析ライブラリ WRGD では、GPXルートの標高列から登り区間を自動検出し、カテゴリ分けしています。この記事ではそのアルゴリズムを紹介します。 まず標高列を走査...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "自動テストPASSでも実画面は壊れていた——「見せかけの合格」を止める外部ハーネス設計",
+      "url": "https://zenn.dev/kotiyoko_lab/articles/fake-green-external-harness-design",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T02:08:18Z",
+      "description": "前回の記事（常時読み込みを軽く保つ3層設計）では、60日間・1,474セッション のログ棚卸しから「指示書31件中28件が休眠していた」実測を示し、ルール保護を文章のお願いから第3層（0トークン の実行前フック・スクリプト検査）へ移す3層設計を書きました。 ただ、スクリプト検査へ移しただけでは安心できない場面がすぐに出てきます。 自動チェックが終了コード 0 で通過しているのに、実際の画面や集計結...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "会社のサイトが開けるかを httpx で確かめる：HEAD と GET、転送、時間切れの扱い",
+      "url": "https://zenn.dev/sales_list/articles/4f4735697f7580",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T01:48:41Z",
+      "description": "営業リストに「会社のサイトの URL」の列があると、送る前に、そのサイトがいま開けるかを確かめたくなります。この記事では、Python の httpx で URL を 1 件ずつ確かめる関数を作り、200・転送・404・HEAD を受け付けないサイト・時間切れ・接続できないサイトを、手元で動かして出力で確かめます。 HEAD で確かめ、HEAD を受け付けないサイト（405）だけ GET でやり直...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "FHマクロの無手順TCPでCRを付けるかをClaudeに決めさせない——マニュアルの本文と使用例が合わないとき、スキルに書くこと",
+      "url": "https://zenn.dev/kensho_ya/articles/fh-macro-sendstring-tcp-cr-manual-conflict",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T01:13:54Z",
+      "description": "オムロンの画像センサ FH シリーズのマクロを Claude に書かせるとき、自分は規則をまとめたスキルを読ませている。その中に、無手順TCPで文字列を送るときは末尾に CR が必要だ、と言い切った行があった。 2026-12-26 に、この行を「マニュアルからは決まらないので、実機で確かめる」に直した。マニュアルの説明文には CR が必要だと書いてあるのに、同じ節の使用例は CR を付けずに送っ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Pythonの動画書き出しが遅いときの4つの直し方",
+      "url": "https://zenn.dev/hitori_pm/articles/4f183d52fd9b8d",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T01:00:05Z",
+      "description": "動画の冒頭を0.5秒延ばすだけ。直した箇所はわずかでも、書き出しでは全コマを作り直します。PythonとPillowで組み立てた63秒の縦長動画では、その待ち時間が約7分ありました。背景や字幕の処理を見直し、保存済みの元絵を使って組み立てを並列にしたところ、修正時の書き出しは2分8秒になりました。 30fpsで約1,900コマ。横長の元絵を引き伸ばし、ぼかして暗くしたものを背景にします。中央に元絵...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PDFにURLが見えてもリンクとは限らない。配布前にPythonで確かめる",
+      "url": "https://zenn.dev/pohoda/articles/d25cb71d6a823f",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T23:57:24Z",
+      "description": "筋トレの計画表を2枚のPDFにして配っています。どちらのページにも、下の余白に記入例のアドレスを書きました。ところが、PDFからリンクの一覧を取り出してみると0件でした。 この状態で「アドレスが書かれていること」をテストしても成功します。そこで、検査を二つに分けました。 アドレスを文字として取り出せるか。印刷した紙からでも記事を探せるようにするためです。 その文字の位置に、目的の記事を開くリンクが...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "インターネットの発言が購買行動に及ぼす影響の天気予報化 ― Microsoft Fabric を用いて",
+      "url": "https://zenn.dev/oikko/articles/buzz-tenki-yohou-fabric",
+      "site": "Zenn(Python)",
+      "published": "2026-12-31T20:58:49Z",
+      "description": "作った物は2つある。1つ目が、「バズ天気予報」という画面である。この画面は、ここから触れる(登録もログインも要らない)。 ネットの話題を1つ押すと、関係する品目がふだんより多く買われそうかを、晴れ・くもり・雨で返す。過去の話題なら、本当に増えたかどうかも見られる。 つまり、「これ、バズってるけど、売れるの?」に答える天気予報だ。 「バズったから売れた」は、よく聞く話である。では、数字で見るとどうな...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Ollamaの埋め込みで長い入力が黙って切り詰められる件を /api/embed の truncate で確かめた",
       "url": "https://zenn.dev/aimodelstart/articles/c8c77f18a0dcd9",
@@ -129,16 +299,6 @@
       "site": "Zenn(Python)",
       "published": "2026-12-31T14:22:06Z",
       "description": "対象バージョン Python：3.13 Beautiful Soup：4.15.0 SudachiPy：0.7.0 SudachiDict-core：20260723.1 ブログの本文からワードクラウドを作るアプリで、改行の直後にあるハッシュタグが、前の行の記号とくっついてしまうのを直すためです。 このアプリでは、ブログの本文をHTMLで受け取り、タグを取り除いてから形態素解析をしています。 修正...",
-      "category": "開発",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話",
-      "url": "https://zenn.dev/matsushima_a/articles/day-092-reverse-api-engineer-hidden-api",
-      "site": "Zenn(Python)",
-      "published": "2026-12-31T14:11:55Z",
-      "description": "GitHubで14,000star超、GitHub Trending Pythonで連日上位の kalil0321/reverse-api-engineer(MIT license、CLI名 reverse-api-engineer)を実際に動かした。 「ブラウザ操作の裏側で発行される通信を観測し、AIエージェントに型付きAPIクライアントを生成させる」ツールだが、検証対象に選んだHugging ...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
