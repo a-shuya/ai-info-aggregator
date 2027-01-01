@@ -1,28 +1,8 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2027-01-01T16:37:57.472051",
-  "total_articles": 8665,
+  "last_updated": "2027-01-01T22:28:04.017302",
+  "total_articles": 8667,
   "articles": [
-    {
-      "title": "AIエージェントの「実行してよい」を誰が決めるのか？ ― VERITAS OSの設計思想",
-      "url": "https://zenn.dev/veritas_fuji/articles/74155b89f84d7b",
-      "site": "Zenn(LLM)",
-      "published": "2027-01-01T15:35:38Z",
-      "description": "AIエージェントは、単に質問に回答する存在から、外部システムを操作し、業務を実行する存在へと変化しています。 APIの呼び出し、データベースの更新、送金、アクセス権限の変更など、AIの判断が現実のシステムに直接影響を与える場面が増えています。 そこで、私は一つの技術的な課題に注目しています。 AIが「実行すべき」と判断することと、その操作を「実行してよい」ことは、本当に同じなのでしょうか。 私は2...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "なぜRAGは推理ゲームで破綻したのか？AIウミガメのスープで2層アーキテクチャ＋Context Cachingでコスト90%削減した話",
-      "url": "https://zenn.dev/yuikij/articles/d7bfaf6bf466ca",
-      "site": "Zenn(LLM)",
-      "published": "2027-01-01T15:07:18Z",
-      "description": "LLMアプリを設計するとき、議論はつい「プロンプトをどう工夫するか」か「RAG（検索拡張生成）を入れるか」の二択に偏りがちです。 個人開発でAI司会の水平思考クイズ（いわゆる「ウミガメのスープ」）ゲーム Turtle Noir を作ってみて痛感したのは、厳密な論理と情報の非対称性が求められるゲームでは、素朴な1層プロンプトもRAGキャッシュもそのままでは破綻するという現実でした。 この記事では、実...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
     {
       "title": "Claude Code用MD変換：欠落0でも誤情報を疑う検証設計",
       "url": "https://zenn.dev/miyan/articles/claude-code-faithful-markdown-verification",
@@ -44,11 +24,31 @@
       "image_url": ""
     },
     {
+      "title": "AIに還元率を推定させたら、4/20件で数字が合わなかった話",
+      "url": "https://zenn.dev/tachibanana0/articles/ai-return-rate-estimation",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T11:49:21Z",
+      "description": "ふるさと納税ランキングサイトで、返礼品の「還元率」（寄付額に対する返礼品の市場価値の割合）をLLMに推定させています。自治体は還元率を公表しないので、商品名・容量・寄付額から推定するしかありません。 ある日、上位20件を検算したら、4件で還元率 ≠ 推定市場価格 ÷ 寄付額でした。20%の不一致です。 LLMには「推定市場価格」と「還元率」の両方を出させていました。人間が計算すれば還元率＝市場価格...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
       "title": "70万リクエスト実測で学ぶ X (Twitter) API 設計：レイテンシ・twitterapi.io移行・MCP連携",
       "url": "https://zenn.dev/jqzdev/articles/f742f749d9fe64",
       "site": "Zenn(LLM)",
       "published": "2027-01-01T11:47:14Z",
       "description": "著者：Kai Jiang（XFeedAPI 開発者）。計測期間：2026-12-02〜2026-12-31（確認日：2026-12-31）。 twitterapi.io が 2026-12-19 に HTTP 410 で提供を終了したあと、多くの開発者・AI エージェント開発チームが代替 X（Twitter）データ API の選定と移行に追われています。 本記事では、XFeedAPI の本番ゲート...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIエージェントのためのソフトウェア開発スキル集「agent-skills」を公開しました",
+      "url": "https://zenn.dev/naoyoshinori/articles/b51b4a9e805209",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T11:34:44Z",
+      "description": "AIコーディングエージェントに実装やリファクタリングを任せると、ドメインの責務を考慮しないファイル分割や、テストを通すためだけの場当たり的な修正が発生することがあります。こうした問題に対して、モデルや開発ツールごとの細かなプロンプト調整ではなく、ソフトウェア開発における判断基準そのものを再利用できる形にしたいと考え、スキル集 naoyoshinori/agent-skills を公開しました。 収...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
@@ -99,6 +99,26 @@
       "site": "Zenn(LLM)",
       "published": "2027-01-01T08:24:14Z",
       "description": "手書きの ¥32,480 を、AIが 732,480 円と読んだ。先頭の「¥」が 7 に見えたからだ。 読み違い自体は、まあ起きる。困ったのは、間違いを見つけるための検算が「一致」で通していたことだった。 調べると、検算の相手もAIの答えから作った値だった。答案を、その答案から作った模範解答で採点していたことになる。「この検算はどれくらい効くか」を測った数字にまで、同じ間違いが入っていた。 自分は...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "32K で KV を量子化しても検索結果は落ちるのか",
+      "url": "https://zenn.dev/harkbox/articles/ca104499fda445",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T07:53:09Z",
+      "description": "ローカル LLM を 32K まで伸ばすと、重みより KV キャッシュのほうが大きくなることがあります。 Tesla T4 で Qwen2.5 14B Q4_K_M を測ると、4K のピークは 9,361 MiB、32K で KV が F16 のときは 14,749 MiB でした。同じ 32K で KV を Q8_0 にすると 11,863 MiB まで下がりましたが、生成は 9.76 tok/...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI Agent Development: What CTOs Need Before Production",
+      "url": "https://zenn.dev/vincent_dev/articles/95e8a011f4a711",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T07:02:05Z",
+      "description": "AI agents are becoming an important part of enterprise technology strategies. However, building a working prototype and deploying a reliable production-ready agent are two very different challenges. M...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
