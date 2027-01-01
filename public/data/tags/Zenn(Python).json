@@ -1,7 +1,7 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2027-01-01T08:01:48.018806",
-  "total_articles": 9191,
+  "last_updated": "2027-01-01T16:37:57.472051",
+  "total_articles": 9193,
   "articles": [
     {
       "title": "字幕の翻訳が終わる前に議事録が届くまで。Pythonで「待つ場所」を変えた話",
@@ -114,6 +114,16 @@
       "image_url": ""
     },
     {
+      "title": "AI要約の前にURLの表記ゆれをまとめる｜Pythonで消す差を決めて重複排除",
+      "url": "https://zenn.dev/yunisuta/articles/ai-url-python-llm-automation-cdpdzt",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T02:33:55Z",
+      "description": "複数の収集元からニュースを集めてAIに要約させるバッチでは、同じ記事が少し違うURLで届くことがあります。そのまま流すと、同じ記事の要約にLLMの呼び出しを何度も使い、要約の一覧にも同じ話が並びます。 たとえば次の3つは文字列としては全部違うので、素朴な set() では3件とも残ります。 この記事の主張は1つです。要約前の重複排除では、消すと決めた差を列挙し、それ以外は残します。 Python ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
       "title": "自動テストPASSでも実画面は壊れていた——「見せかけの合格」を止める外部ハーネス設計",
       "url": "https://zenn.dev/kotiyoko_lab/articles/fake-green-external-harness-design",
       "site": "Zenn(Python)",
@@ -149,6 +159,16 @@
       "site": "Zenn(Python)",
       "published": "2027-01-01T01:00:05Z",
       "description": "動画の冒頭を0.5秒延ばすだけ。直した箇所はわずかでも、書き出しでは全コマを作り直します。PythonとPillowで組み立てた63秒の縦長動画では、その待ち時間が約7分ありました。背景や字幕の処理を見直し、保存済みの元絵を使って組み立てを並列にしたところ、修正時の書き出しは2分8秒になりました。 30fpsで約1,900コマ。横長の元絵を引き伸ばし、ぼかして暗くしたものを背景にします。中央に元絵...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Ollamaのformat=jsonで構造化出力を安定させる：実測と検証の書き方",
+      "url": "https://zenn.dev/warrobotsxyz/articles/ollama-structured-output-json",
+      "site": "Zenn(Python)",
+      "published": "2027-01-01T00:00:23Z",
+      "description": "LLMの出力をそのままプログラムで使うと、前置きやMarkdownのコードフェンスが混ざって json.loads() が失敗します。Ollamaの format: \"json\" は、JSONだけを返すようモデルに制約できます。 この記事では、実際に構造化出力を生成し、パースと検証の書き方を確認します。 時短向けショートカット: 手元の PC で VRAM 占有や生成速度をすぐ確認したい場合は無料...",
       "category": "開発",
       "rss_category": "",
       "image_url": ""
