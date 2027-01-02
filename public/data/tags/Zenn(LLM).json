@@ -1,8 +1,148 @@
 {
   "site": "Zenn(LLM)",
-  "last_updated": "2027-01-01T22:28:04.017302",
-  "total_articles": 8667,
+  "last_updated": "2027-01-02T02:52:43.320584",
+  "total_articles": 8679,
   "articles": [
+    {
+      "title": "StrataでQwen4-35B-A3Bを実測：RTX 4070 12GB＋RAM 32GBで約100 tok/s",
+      "url": "https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4070-12gb",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-02T01:15:30Z",
+      "description": "12GBのGPUとRAM 32GBのPCで、35B級のMoEモデルはどのくらいの速さで動くのか。 GeForce RTX 4070 12GBで、Qwen4-35B-A3Bを動かして測りました。 使ったのは、Windowsネイティブの推論ランタイム「Strata」の0.2.28。CompactとBalancedの2つのパックのうち、主にCompactパックでの記録です。 この記事は、ブログの本編を短...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AIは単価を計算できても、最安の商品を選ぶとは限らない",
+      "url": "https://zenn.dev/paxdare_labo/articles/coffee-ai-unit-price",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-02T01:12:00Z",
+      "description": "おはようございます。 今日気になった論文です。 4.99ドルで10オンスのコーヒーと、5.00ドルで11オンスのコーヒー。袋の価格なら前者、重量あたりの価格なら後者が安くなります。買い物エージェントに「お得な方を選んで」と頼んだとき、どちらを比較してほしいのかは、指示からは決まりません。 Davood WadiとYu Maは、コーヒーを選ぶ模擬実験で、AIがどの商品情報を取得し、最後に何を選ぶかを...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "0.6B のオンデバイス LLM に日本語を書かせない。番号を選ぶ係にした設計",
+      "url": "https://zenn.dev/herosoundiy/articles/fd8e6e44c55e71",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-02T00:08:05Z",
+      "description": "喫茶店のマスターに話しかけたら、こう返ってきました。端末の中で動く小さな LLM に、返事を書かせていたときの出力です。 作っているのは「純喫茶ラルゴ」という、プロジェクトマネージャー向けの Android / iOS アプリです。カウンター席に座って仕事の話をすると、ジンベエザメのマスターが返事をしてくれます。アプリの成り立ちは note に書きました。 いまのマスターは、おかしな日本語を話しま...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "LLMの「ランダム」はなぜ偏るのか。min_pと温度の順番を、llama.cpp・Ollama・vLLM・Transformersで比べる",
+      "url": "https://zenn.dev/yellowback/articles/llm-random-sampling-engines",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T23:39:41Z",
+      "description": "手元の LLM（Muse Glimmer 1.5 30B、4bit、llama.cpp）におみくじを500回以上引かせたところ、凶と大凶は 0回 でした。サイコロは100回のうち75回が4です。 「温度を上げれば直るのでは」「エンジンが違えば変わるのでは」と思い、確率の中身を見て確かめました。 主な原因は モデルの確率の偏り。凶の確率は平均 0.06% しかない llama.cpp と Ollam...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "小型モデルに仕事をさせると出力が崩れる。172 MB判断モデルと510 MB図解モデルの失敗と回避策",
+      "url": "https://zenn.dev/youshin/articles/syki-decision-diagram-model-story",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T23:35:00Z",
+      "description": "syki は、思いついた瞬間に開いて書ける、ローカルファーストの Markdown スクラッチパッドです。メモはクラウドに送らず、補完・判断・整形は手元の小型モデル群が担当します。 GitHub: 小型のローカル LLM を実用アプリに組み込むと、「賢さ」より先に「出力フォーマットが崩れる問題」 に必ずぶつかります。 会議メモを図にしたいのに、図の構文が壊れてプレビューに出ない。入力の行き先を分類...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "行と列の集計だけで8割当たる？ Pythonで評価問題の抜け道を再現する",
+      "url": "https://zenn.dev/shinyahayakawa/articles/799e38e0849ed2",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T23:15:15Z",
+      "description": "「正解は、アオイですか？」 「違います。もう一度だけ答えていいですよ」 このとき、次のどちらの問題を引いていたらうれしいでしょうか。表の数字は、最初に答える直前の、各人が正解である確率です。 最初にアオイを選ぶのは、どちらの問題でも最善の手です。正答率も同じ50%です。 でも、外れた瞬間に差が出ます。Aなら、もうレンしかいません。Bでは、まだレンとソラの二択が残っています。 1回目の正答率だけを記...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "家の書類を AI に読ませると月いくらかかる？ 処理ごとの単価と、費用の 9 割を占めた一括処理",
+      "url": "https://zenn.dev/hiroyamayu/articles/ai-nas-running-cost",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T23:00:05Z",
+      "description": "家の書類やお便りを AI に読ませる仕組みを作ろうとして、いちばん気になったのは「毎月いくらかかるのか」でした。 わが家では、スキャンした書類を自宅の NAS に集め、Gemini に名付け・予定の取り出し・カレンダーの判定をさせています。この記事は、Gemini の請求と NAS の実行記録を突き合わせて、何にいくらかかったかを機能ごとに数えた記録です。自分の家の月額を見積もるときの材料にしてく...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MCPの出力全文をLLMに読ませない：固定手順JSON＋要約返却のシーケンスランナーを作った",
+      "url": "https://zenn.dev/semjin/articles/d545ef8e1360de",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T22:45:48Z",
+      "description": "MCP（Model Context Protocol）経由でブラウザなどを操作させるとき、今回のように LLM がツールを一手ずつ対話型で呼ぶ構成では、そのたびに出力全文が文脈に入ります。MCP だから常にそうなるわけではありませんが、ページのスナップショットのような大きな出力が何度も返ってくる進め方では、繰り返し読む量がそのままコストになります。 試行錯誤の過程で得た結論は、「コストの正体は M...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 3090×2で552BのMoEを動かす:効いた設定、効かなかった設定、45秒止まった原因",
+      "url": "https://zenn.dev/wattoken/articles/ce133c54db5e1c",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T19:16:50Z",
+      "description": "RTX 3090を2枚積んだPCで、DeepSeek V4.1 Flash 1214とMistral 5 Nanoを動かし、設定を1つずつ変えて測りました。結論は次のとおりです。 DeepSeekでいちばん効いたのは、モデルの重みをSSDに残さないことと、投機的デコードです。 電力上限の引き上げ、CPUの性能優先、gpu-unlockは、手元では差が小さく、採用しませんでした。 同じコード生成の課...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "RTX 3060 12GB の Nemotron Cascade-3：Q3は15問中8問で答えが出ず, Q4は1問だけ",
+      "url": "https://zenn.dev/bpf/articles/e8ffddc9bd0ac6",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T18:53:19Z",
+      "description": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Nemotron-Labs Cascade-3-30B-A3B は, NVIDIA が2026年12月に重みを公開したモデルです（ライセンスは OpenMDW 1.1）....",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "MinerUでPDF→Markdown変換を検証したら、日本語フォント混植の英単語が勝手に分割された",
+      "url": "https://zenn.dev/matsushima_a/articles/day-093-mineru-pdf-markdown-ja-font",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T18:02:12Z",
+      "description": "GitHub Trending Pythonで89,000star超の opendatalab/MinerU(ライセンスはApache License 2.0ベースの「MinerU Open Source License」。個人の技術検証用途では追加条件に抵触しない)を、GPU・有料APIキーなしのCPU推論で実際に動かした。 見出し・表・箇条書きの構造保持は良好だった一方、デフォルトの auto...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "AI専用言語NX-Sを作った（人間が読めない言語で、ゲームまで書いた話）",
+      "url": "https://zenn.dev/shikumiatorie/articles/640481d6e7e6cd",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T16:51:35Z",
+      "description": "NX-S というプログラミング言語を作りました。特徴はひとつだけ、「人間が読むための言語ではない」ことです。 人間可読性は設計目標から明示的に外しました。代わりに最適化したのは次の2点です。 生成コスト：LLM が正しいコードを何トークンで書けるか 機械検証可能性：壊れたプログラムを実行前に落とせるか 土台には、協力者が以前に設計した AI / Executor 向け言語 CHA-X/PL があり...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "滑舌悪め×ごにょごにょ話者が gemini-transcribe-live-1 に乗り換えたリアル使用感",
+      "url": "https://zenn.dev/nqnqce/articles/eee7ac503d9f1f",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T16:49:00Z",
+      "description": "この記事は、自分の音声メモや実体験をもとに AI を使って下書き・構成を作成したものです。 滑舌悪め×ごにょごにょ話者＆M4 MacBook Air（16GB）の低スペック環境で、音声入力を gemini-transcribe-live-1（SMART モード）に切り替えた AquaVoice にはわずかに及ばないものの十分実用的な精度で、長めに喋っても体感 5 秒くらいで整形されて返ってくる G...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "【LLMステガノグラフィ】ゴイゴイスーを日本語チャットに隠してみた",
+      "url": "https://zenn.dev/kinnkinn/articles/dd68cb80dc8708",
+      "site": "Zenn(LLM)",
+      "published": "2027-01-01T16:35:40Z",
+      "description": "相手「着いたら最初にどこ行きたい？」 自分「小町通りかな！」 相手「そこってどんなところ？」 自分「昔の街並みが残ってて歩きまわれるし、いいよね！」 相手「歩くなら何か持ってくものある？」 自分「歩きやすい靴と、お菓子でも。」 鎌倉に遊びに行く相談です。個人的には、歩きやすい靴と同じくらいお菓子も大事ですが笑。 実はこれ、今回開発したプログラムで実際に生成した会話の一部です。「自分」の返信をすべて...",
+      "category": "AI・技術",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Claude Code用MD変換：欠落0でも誤情報を疑う検証設計",
       "url": "https://zenn.dev/miyan/articles/claude-code-faithful-markdown-verification",
@@ -34,31 +174,11 @@
       "image_url": ""
     },
     {
-      "title": "70万リクエスト実測で学ぶ X (Twitter) API 設計：レイテンシ・twitterapi.io移行・MCP連携",
-      "url": "https://zenn.dev/jqzdev/articles/f742f749d9fe64",
-      "site": "Zenn(LLM)",
-      "published": "2027-01-01T11:47:14Z",
-      "description": "著者：Kai Jiang（XFeedAPI 開発者）。計測期間：2026-12-02〜2026-12-31（確認日：2026-12-31）。 twitterapi.io が 2026-12-19 に HTTP 410 で提供を終了したあと、多くの開発者・AI エージェント開発チームが代替 X（Twitter）データ API の選定と移行に追われています。 本記事では、XFeedAPI の本番ゲート...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
       "title": "AIエージェントのためのソフトウェア開発スキル集「agent-skills」を公開しました",
       "url": "https://zenn.dev/naoyoshinori/articles/b51b4a9e805209",
       "site": "Zenn(LLM)",
       "published": "2027-01-01T11:34:44Z",
       "description": "AIコーディングエージェントに実装やリファクタリングを任せると、ドメインの責務を考慮しないファイル分割や、テストを通すためだけの場当たり的な修正が発生することがあります。こうした問題に対して、モデルや開発ツールごとの細かなプロンプト調整ではなく、ソフトウェア開発における判断基準そのものを再利用できる形にしたいと考え、スキル集 naoyoshinori/agent-skills を公開しました。 収...",
-      "category": "AI・技術",
-      "rss_category": "",
-      "image_url": ""
-    },
-    {
-      "title": "stream-jsonの過去エラー残骸で正常回答が上書きされる問題とPython中継デーモンの修正",
-      "url": "https://zenn.dev/df_blogger/articles/daemon-error-masking-ai-response-quota-trap",
-      "site": "Zenn(LLM)",
-      "published": "2027-01-01T11:14:04Z",
-      "description": "AI実行CLIの標準出力（stream-json 形式）を受け取るPython製の中継デーモンにおいて、error フィールドの文字列部分一致でエラー判定を行うと、同一セッション内の過去ターンで発生したエラー残骸により正常な回答本文（response）まで上書きされてしまう問題が発生した。 解決策として、以下の3点を実施した。 transcript.jsonl を別プロセスで監視する外付け方式を廃...",
       "category": "AI・技術",
       "rss_category": "",
       "image_url": ""
