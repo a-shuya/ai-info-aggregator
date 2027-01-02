@@ -1,8 +1,178 @@
 {
   "site": "Zenn(Python)",
-  "last_updated": "2027-01-02T02:52:43.320584",
-  "total_articles": 9210,
+  "last_updated": "2027-01-02T10:01:00.798576",
+  "total_articles": 9227,
   "articles": [
+    {
+      "title": "月額0円で回すコンプラCI付きAI自律運営ブログ＆Webツール基盤 実装ガイド",
+      "url": "https://zenn.dev/petitbull/books/ai-blog-ops-ci",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T05:53:44Z",
+      "description": "GitHub Actions × はてなブログAtomPub × Cloudflare Workers Static Assets を使い、サーバー費0円・公開リポジトリ0個・7項目コンプラ自動検査付きで記事とインタラクティブWebツールを安全に自動運用する実稼働アーキテクチャと全コードを解説します。",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "はてなブログの公開前コンプラ検査と自動下書き投稿をGitHub Actionsで完全自動化した話",
+      "url": "https://zenn.dev/petitbull/articles/hatena-atompub-compliance-ci",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T05:53:43Z",
+      "description": "ブログ記事を Git で管理しながら AI やエディタで執筆していると、便利な反面「うっかり事故」のリスクが上がります。 メールアドレス・ローカルのホームディレクトリパス・APIキーの誤混入 景品表示法（ステマ規制）の PR 表記漏れや rel=\"sponsored\" 抜け Amazon / 楽天の商品画像直リンク（規約違反） HTML コメントや TODO の消し忘れ、免責事項の書き忘れ この記...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "PDFのOCRは「前処理を足す」「新しいモデルにする」で良くなるのか — 実データ47ページで4案を比べたら直感と違った",
+      "url": "https://zenn.dev/fumofumo3/articles/c15113ef26ea91",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T04:50:57Z",
+      "description": "個人で運用している RAG 基盤の取り込み処理を見直したところ、スキャンした PDF は200 DPI のまま、傾き補正なども無効で、正解データでの精度測定もしていませんでした。「最高精度」と呼べる根拠は無かったのです。 まず抽出を作り直しました。拡張子ではなく先頭のバイト列で形式を見分け、PDF はネイティブ文字と画像領域の OCR を組み合わせ、スキャンページは300 DPI にしました。実デ...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "終了コード0・件数一致なのに有効チャンクの45%が文字化けしていた — MCPの文字コード対策と入力整合性ガード（v0.11.0）",
+      "url": "https://zenn.dev/fumofumo3/articles/a65950f329f895",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T04:49:26Z",
+      "description": "夜間の RAG 取り込みバッチは終了コード0で、文書件数もチャンク件数も合っていました。ところが中身を調べると、有効チャンクの約45%（534,564 / 1,197,481）に置換文字 U+FFFD が入っていました。原因は、CP932 の文書を UTF-8 固定＋errors=\"replace\" で読んでいたことです。 同じ読み方のままになっている箇所が、systemone-pathfinde...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code でブログを自動化する品質ゲートの作り方｜AIの合格だけに頼らない確認と直し方つき",
+      "url": "https://zenn.dev/minoryorg/books/blog-autopilot-quality-gate",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T03:40:43Z",
+      "description": "Claude Code に記事を書かせ、WordPress に下書きを送る所までは動いている個人のブロガー向けの本です。AI の採点で公開判定に合格し、別のモデルが点検した17本のうち5本に、あとから重大な誤りが見つかった記録をもとに作り直した仕組みを渡します。手に入るのは、決まりに違反した下書きを公開の前に止める判定のコード（gate.py）、WordPress に保存した本文を取り直して照らし...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "見かけの指標（Var > 1）ではなく、真の支配変数（展開パラメータ a）が相転移境界を決めていた ── ローカルLLM×決定論的ゲートによ",
+      "url": "https://zenn.dev/moonpour_c/articles/d1ab59985f212a",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T03:36:05Z",
+      "description": "生成AIやローカルLLMを用いた数理モデリング・数値検証が身近になった一方で、最も陥りやすい罠は**「AIがもっともらしい近似式や数値を出し、人間がそれを鵜呑みにしてしまうこと」**です。 本記事では、Mac Studio（64GB RAM）上のローカルLLM環境（Glimmer 1.5 ＋ Mistral 5 Nano）と決定論的検証ゲートを組み合わせ、非線形自己無撞着方程式における高次摂動展開...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "IT開発学習ログ#15 | スクリプトとモジュールの基本：.pycによるコンパイル",
+      "url": "https://zenn.dev/nagi_441/articles/4f8d457aace945",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T03:33:42Z",
+      "description": "あけましておめでとうございます！椥（ナギ）と申します。 今年も相変わらずPythonの学習から始めていきます！よろしくお願いしますー ▼▼▼▼前回の記事▼▼▼▼ 今まで、ファイル(〜.py)として、実行処理をファイルに残していましたね。対話モード(#2参照)ではなく、ファイルに入力して、それを実行する、という形を取ることをスクリプト(script)の作成というようです。 コード全体が長くなるなら、...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Excel方眼紙の設計書を git diff で読めるようにするツールを作った",
+      "url": "https://zenn.dev/nanda/articles/ac1ef4d2d2ee64",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T03:12:30Z",
+      "description": "Excel 方眼紙の設計書を、表・見出し・項目名｜値 の構造を保ったまま Markdown に変換する CLI「sekkei2md」を作りました sekkei2md git-setup を 1 回実行すると、git diff で .xlsx の変更点が読めるようになります LLM も API キーも不要。オフラインで、同じ入力なら必ず同じ出力です SI の現場では、設計書はだいたい Excel で...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "処理エラー0件。それでもPER・PBRの評価結果が1,278件すべてで欠落していた話",
+      "url": "https://zenn.dev/marukusu/articles/silent-data-quality-failure-2026",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T03:00:06Z",
+      "description": "20営業日分の処理結果を集計した。 素晴らしい。 ところが、そのうちの1営業日について処理の中身を調べてみると、5つある株価評価ロジックのうち、2つが全銘柄で評価結果を出していなかった。 1,278件中、1,278件である。 ちなみに、処理は正常終了している。 私は現在、AI4人と日本株の投資判断支援システムを個人開発している。 本業ではシステム開発の管理をしているのだが、休日もAIの開発チームを...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "簡単！これであなたも VTuber? 3D モデルを動かしてみよう（Blender × MediaPipe）",
+      "url": "https://zenn.dev/r4ynode/articles/blender-mediapipe-realtime-mocap",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T03:00:05Z",
+      "description": "年末年始の遊びで、カメラの前で動くと 3D のキャラクターも一緒に動く、というのを作ってみました。こんな感じです。 ※ 動画は原神の二次創作で、公式とは関係ありません。モデルは、原神の公式が配布しているフリーナの MMD モデルです（モデル提供: miHoYo、モデル改造: 观海）。 信頼性向上委員会という YouTube チャンネルを運営していて、ここで VTuber っぽいことができたら面白い...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "話題は1日で冷める。でも、7日後に戻ってくる話題がある ― ウィキペディア1年分をMicrosoft Fabricで調べた",
+      "url": "https://zenn.dev/lunacast/articles/0e6c5e08cb2ded",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T02:53:48Z",
+      "description": "2026年8月21日の夜、『となりのトトロ』がテレビで放送されました。その日、ウィキペディアの「となりのトトロ」は91,803回読まれています。前の日は1,572回でした。 翌日は18,284回。1日で2割に減りました。 放送を見て「これは書ける」と思っても、翌日にはもう波が引いています。 2週間後の9月4日、『タイタニック』も同じ道をたどります。放送の日に97,470回、翌日は22,796回。3...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "カメラを低くしたら人が浮きました。浅草寺の初詣ドット絵動画の作り方",
+      "url": "https://zenn.dev/53able/articles/3c5d8633a789b3",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T02:21:42Z",
+      "description": "浅草寺の初詣をドット絵で描いて、20秒の縦長の動画を作りました。大きな提灯に明かりがついて、雪と鶴が空中で止まって、そのまわりをカメラがぐるっと回ります。 これが完成した20秒の動画です（くり返し再生・音はありません）。 作っている途中で、困ったことがありました。カメラを低くしたら、奥にいる参拝客の足が地面から浮いて見えたんです。絵は平らなのに、カメラは立体の中を動きます。このずれをどうやって直し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "日付で検索するAPIで、日本時間の朝の記事が漏れるのを直した",
+      "url": "https://zenn.dev/kishimin/articles/267fc8257431ef",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T02:13:29Z",
+      "description": "対象バージョン Python：3.14 SQLAlchemy：v2系 slope-collectorのAPIで、ブログの記事を日本の日付で検索できるようにするため、日付とタイムゾーンの扱い方を調べました。 このAPIは、2026-10-01 のような日付を2つ受け取り、その期間に公開されたブログの記事をすべて返します。 DBには、記事の公開日時をUTCで保存しています。 修正前は、検索する範囲もU...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "ChatGPTとClaudeを行き来するとき、osFoundryの共有ノートでトークンは減るのか測ってみた",
+      "url": "https://zenn.dev/bbt/articles/08ca51ab03131f",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T01:57:57Z",
+      "description": "ChatGPTやClaudeの会話をosFoundryのプロジェクトにつなぐツールは次の2つである。tools/list はサインインしていないクライアントにもこれを返す(関係するフィールドだけ残した)。 「両方のアプリが同じノートを読むから、前提を貼り直さなくていい」。ここまではよく聞く話で、実際その通りである。気になるのはその次、では安くもなるのか、だ。結論から書くと、トークンは減らない。慎重...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "町丁・字のベクトルタイルを1枚抜いたら、6,678件消えても元の件数を上回った",
+      "url": "https://zenn.dev/penguin_2026/articles/cfd2ac36d8fb8b",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T01:20:51Z",
+      "description": "全国の町丁・字から「新田」「ヶ丘」などの地名を探せる地図を作っています。広域では代表点を、拡大すると町丁・字の境界を表示します。 ここで気になったのが、検索で見つかる町に、拡大したときのポリゴンもちゃんとあるのかという点です。代表点と境界を別ファイルで配信しているので、片方だけ欠けても、もう片方は動きます。 そこで、配信用のベクトルタイルを全部読み直しました。さらに、欠落を検出できるか確かめるため...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "Claude Code と Codex に、同じ会話のまま相談できるプラグインを作った",
+      "url": "https://zenn.dev/khakis73/articles/328f18dcd404f0",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T01:10:10Z",
+      "description": "はじめまして、カーキと申します。Zenn 初投稿です。 仕事は別分野の研究開発ですが、生成 AI の力を借りて個人開発でツールを作ってみたので、その話を書きます。 設計を考えたり文章を書いたりするとき、Claude と ChatGPT に交互に読んでもらうことがよくあります。片方が見落としたことに、もう片方が気づいてくれることがあるからです。指摘がいつまでも終わらなかったり、何度も直した末に一周し...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
+    {
+      "title": "公式APIで断られたエアコンを、ラズパイからECHONET Liteで操作する(Python標準ライブラリのみ)",
+      "url": "https://zenn.dev/j_modoki/articles/panasonic-aircon-echonet-lite",
+      "site": "Zenn(Python)",
+      "published": "2027-01-02T00:51:25Z",
+      "description": "自宅のパナソニックのエアコン(エオリア)をRaspberry Piから操作しようとしたところ、公式API経由での操作は拒否されました。そこで、家の中だけで通信するECHONET Liteに切り替えたところ、状態の取得も操作もできました。 この記事では、そのとき使ったコードを最小版にまとめました。外部ライブラリもクラウドも使わずに操作できます。また、そのときに詰まった5点も紹介します。 応答が返って...",
+      "category": "開発",
+      "rss_category": "",
+      "image_url": ""
+    },
     {
       "title": "Macのcronがスリープで飛ぶ時はlaunchd：plistの書き方とlaunchctl 4コマンドを実機で確認",
       "url": "https://zenn.dev/sekaitools/articles/cbdb62e1b5db39",
